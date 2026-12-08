@@ -1,0 +1,544 @@
+{
+  "F4": "PENDING_RESEARCHER_APPROVAL",
+  "accounting_validation": {
+    "all_passed": true,
+    "identities_checked": 13
+  },
+  "analytical_coverage": "QCC-specific post-selection extension; not additional eligibility exclusions",
+  "canvas_inches": [
+    8.5,
+    7.85
+  ],
+  "code_sha256": {
+    "paper/figures/fig01_study_selection.py": "9233731f004e4bdf56d96ec3c79bd3a4faa1615662a626e6e816ad9a05f78fd3",
+    "src/qcc/figure_data.py": "3346de83428962561c112bc6eba13ecfd123d6a88f45c77d732d40cb9bfcff2a",
+    "src/qcc/figure_utils.py": "46c02819b21d17911cd8ffac5f8372acae43df05a195e3b7292ad180647cf8fb",
+    "src/qcc/manuscript_figures.py": "f55ad46fd157dbabaab2de80cd876cb1f57e8a5856eb22839e3de9cd9f9ea024",
+    "src/qcc/methodology.py": "d4d26532262a45551feed5e9603ee840b38fd4fc70d04d937ec11b99a437681d",
+    "src/qcc/pipeline.py": "ee1099a55d1e4a12d1a136e8bc8c1b2e30945fe49f36785eedeed7369ba5444f"
+  },
+  "display_nodes": {
+    "analysis": {
+      "detail": "LC0193: source-provenance hold; outside analytical inventory.\nLC0234 and LC0299: inventoried without normalized RQ items.\nNot additional eligibility exclusions.",
+      "kind": "retained",
+      "title": "242 analytical publications; 240 with normalized RQ items"
+    },
+    "candidates": {
+      "detail": "549 occurrences; 206 duplicates/overlaps removed",
+      "kind": "retained",
+      "title": "343 unique candidate records"
+    },
+    "decisions": {
+      "detail": "12 pilot + 241 main-assessment records",
+      "kind": "retained",
+      "title": "Scientific eligibility decisions: 253"
+    },
+    "ft_excluded": {
+      "detail": "Includes LC0297: E8",
+      "kind": "excluded",
+      "title": "Excluded: 10"
+    },
+    "fulltext": {
+      "detail": "Retrieval and identity checked",
+      "kind": "retained",
+      "title": "Full-text records considered: 256"
+    },
+    "primary": {
+      "detail": "508 retrieved occurrences\n188 duplicate occurrences\n320 retained unique records",
+      "kind": "retained",
+      "title": "Primary searches S1\u2013S3"
+    },
+    "retrieval": {
+      "detail": "2 not found\n1 bibliographic issue\nNo eligibility decision",
+      "kind": "exception",
+      "title": "Retrieval / identity"
+    },
+    "screening": {
+      "detail": "After reconciliation: 255 included;\n1 uncertain advances",
+      "kind": "retained",
+      "title": "Title-and-abstract screening: 343"
+    },
+    "selected": {
+      "detail": "Included after full-text assessment",
+      "kind": "retained",
+      "title": "Selected publication records: 243"
+    },
+    "supplementary": {
+      "detail": "41 retrieved occurrences\n15 within-S4 duplicates\n26 unique publications\n3 primary overlaps; 23 additions",
+      "kind": "retained",
+      "title": "Supplementary search S4"
+    },
+    "ta_excluded": {
+      "detail": "Screening decisions",
+      "kind": "excluded",
+      "title": "Excluded: 87"
+    }
+  },
+  "effective_amendment": "QCC-FT-1.1-ADD-01",
+  "generator": "paper/figures/fig01_study_selection.py",
+  "geometry_validation": {
+    "box_intersections": 0,
+    "corner_ports": 0,
+    "diagonal_segments": 0,
+    "orthogonal_segments": 13,
+    "unjoined_crossings": 0
+  },
+  "historical_decisions_preserved": true,
+  "independent_studies_consolidated": false,
+  "inputs": {
+    "data/items.csv": "c1eda17d240ec33b3a2b78d79f242b62dae6f51969b4604cdbde4600262e58c6",
+    "data/publications.csv": "9ef9bd06141e12831ffdf4bd18030d6500e2764c41d694b9e89e4fba106d6cb4",
+    "docs/methodology/SHA256_MANIFEST.json": "81651f0f71f2c78d0a9a5129d2ffbc545a2803096ce3b0cc678f8c18a3f6b4b2",
+    "docs/methodology/addenda/QCC-FT-1.1-ADD-01/FT_I2_NO_precedence_review.json": "65c58282f4d06c7cf0fe8e4fd846e5a4061d90afba1d7c043099c052b6532936",
+    "docs/methodology/addenda/QCC-FT-1.1-ADD-01/LC0297_resolution.json": "4da4deaafc9bf556a66d2a51771d0489f0b51b290b5385c7d8f3bc649d20487d",
+    "docs/methodology/addenda/QCC-FT-1.1-ADD-01/addendum.md": "e6986e800bb65f7d49c205ffe77d0f1c2c023d6f672649b6f9c10ba1cde4b109",
+    "docs/methodology/addenda/QCC-FT-1.1-ADD-01/authority_manifest.json": "e0bfc4eb08f13d5e4e5de2f8ae6f8577cf1cacb213ad6411acc4b0a68d4c3980",
+    "docs/methodology/addenda/QCC-FT-1.1-ADD-01/historical_evidence.json": "907c7f4243a14c09dc4c3fac406398b6eb28891cd4b7f2935f2b841fb7a4dad3",
+    "docs/methodology/addenda/QCC-FT-1.1-ADD-01/original_authority_verification.json": "91ddd447f70b2ee5f810cc5de60fa530455af77f1055c9706b6497f7530eb0b3",
+    "docs/methodology/addenda/QCC-FT-1.1-ADD-01/protected_before.json": "637f3a628ee77efc1f0ee3b33573c035cbd2037babe0b27938061195fe82a646",
+    "docs/methodology/records/fulltext.csv": "7517637d7935b9183ae20ffe4aef77d48c2a52434c4fc6004921bd6c23bb0c7f",
+    "docs/methodology/records/historical_accounting.json": "2b4c0adcb8e8248649ab1f0837db3b9351aaad6fa33f47eb6b17be5363d2effb",
+    "docs/methodology/records/search_runs.csv": "eb7da18f5a7ab94ad7c9ffcf83734ac53fba148ab404250f8a619afc18514420",
+    "docs/methodology/records/selection_inventory_bridge.csv": "d9c52f2ffcd50005b180c9161e254d950b1961fd1798c5ae3f37a645254e7887",
+    "docs/methodology/records/title_abstract.csv": "c53ae1aac6bb4e4e616a78f5d3416ec5349ef34569524a514f2d040493a5db37",
+    "results/effective_screening/fulltext_effective_256.csv": "ac2de85e402635179b551bdd712b421e28f88acf18256e9eb2ccb37a88c30d79",
+    "results/effective_screening/provenance.json": "4dfc385c2ad6fd59e6b9565fd05a9fae4e24c935786343b20eaec69a80822807",
+    "results/effective_screening/study_selection_statistics.json": "6a72b57bffc07c2b0bd8f4a6824ac7d9a80bf5823a0812f8f141b1dcb257c472",
+    "src/qcc/effective_screening.py": "b19c6df3ac9e44bbf8c91b70d40ee7b4e6a5ae3d74973da8b6430fd564a0cd90"
+  },
+  "matplotlib_version": "3.10.8",
+  "output_sha256": {
+    "study_selection.pdf": "427522a90bc336445ec6bdc6f2241dab4ff6b1b487d86d25b14a251d4a4170f0",
+    "study_selection.png": "bb9473b524cebb19b95ff914289e7eb8017d0128f571bcced19ff28c248e7b88",
+    "study_selection.svg": "65e568cea6c1d2ca04fdfb52f6eb4e7109fc666145ce076ecb2dd2bad3732865"
+  },
+  "scientific_decisions_changed": 0,
+  "scientific_statistics": {
+    "amendment": "QCC-FT-1.1-ADD-01",
+    "assessed": 253,
+    "candidates": 343,
+    "duplicate_occurrences": 206,
+    "ft": {
+      "EXCLUDE": 10,
+      "INCLUDE": 243,
+      "NO_DECISION": 3,
+      "UNCERTAIN": 0
+    },
+    "fulltext_input": 256,
+    "held_ids": [
+      "LC0193"
+    ],
+    "historical_ft": {
+      "EXCLUDE": 9,
+      "INCLUDE": 243,
+      "NO_DECISION": 3,
+      "UNCERTAIN": 1
+    },
+    "inventory": 242,
+    "item_publications": 240,
+    "main_assessed": 241,
+    "main_ft": {
+      "EXCLUDE": 7,
+      "INCLUDE": 234,
+      "UNCERTAIN": 0
+    },
+    "no_item_ids": [
+      "LC0234",
+      "LC0299"
+    ],
+    "pilot": 12,
+    "primary_duplicates": 188,
+    "primary_occurrences": 508,
+    "primary_records": 320,
+    "resolution_event_id": "LC0297-E8-RESOLUTION-001",
+    "resolution_exclusion_code": "E8",
+    "resolution_paper_id": "LC0297",
+    "retrieval": {
+      "AVAILABLE": 253,
+      "BIBLIOGRAPHIC_ISSUE": 1,
+      "NOT_FOUND": 2
+    },
+    "retrieved_occurrences": 549,
+    "s4_additions": 23,
+    "s4_duplicates": 15,
+    "s4_occurrences": 41,
+    "s4_overlap": 3,
+    "s4_unique": 26,
+    "screening_authority": "RESEARCHER_AUTHORIZED_EFFECTIVE_LAYER",
+    "selected": 243,
+    "ta": {
+      "EXCLUDE": 87,
+      "INCLUDE": 255,
+      "UNCERTAIN": 1
+    }
+  },
+  "text_validation": {
+    "label_overlap": 0,
+    "panel_overflow": 0
+  },
+  "visual_organization": "PRISMA-inspired; no independent PRISMA 2020 compliance assessment asserted",
+  "visualization_parameters": {
+    "arrow": {
+      "color": "muted",
+      "head_scale": 10.0,
+      "head_style": "-|>",
+      "linewidth": 1.05
+    },
+    "bbox_inches": "tight",
+    "boxes": {
+      "analysis": [
+        1.3,
+        6.72,
+        5.5,
+        0.97
+      ],
+      "candidates": [
+        2.1,
+        1.72,
+        3.9,
+        0.65
+      ],
+      "decisions": [
+        2.1,
+        4.5,
+        3.9,
+        0.75
+      ],
+      "ft_excluded": [
+        6.35,
+        4.5,
+        2.0,
+        0.75
+      ],
+      "fulltext": [
+        2.1,
+        3.57,
+        3.9,
+        0.62
+      ],
+      "primary": [
+        1.3,
+        0.12,
+        2.6,
+        1.25
+      ],
+      "retrieval": [
+        6.35,
+        3.38,
+        2.0,
+        1.0
+      ],
+      "screening": [
+        2.1,
+        2.62,
+        3.9,
+        0.7
+      ],
+      "selected": [
+        2.1,
+        5.7,
+        3.9,
+        0.62
+      ],
+      "supplementary": [
+        4.2,
+        0.12,
+        2.6,
+        1.25
+      ],
+      "ta_excluded": [
+        6.35,
+        2.62,
+        2.0,
+        0.7
+      ]
+    },
+    "colors": {
+      "fill": "#f1f7fa",
+      "ink": "#233442",
+      "muted": "#53616d",
+      "phase_fill": "#f0f2f4",
+      "primary": "#176582",
+      "rule": "#cbd1d6",
+      "warning": "#946419",
+      "warning_fill": "#fbf6eb"
+    },
+    "corner_radius": 0.035,
+    "dpi": 300,
+    "font_family": "DejaVu Sans",
+    "font_sizes": {
+      "base": 10.5,
+      "detail": 10.4,
+      "node": 11.2,
+      "phase": 10.2
+    },
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ],
+    "height": 7.85,
+    "kind_borders": {
+      "exception": [
+        0,
+        [
+          1,
+          2
+        ]
+      ],
+      "excluded": "solid",
+      "retained": "solid",
+      "unresolved": [
+        0,
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    "limits": {
+      "x": [
+        0,
+        8.5
+      ],
+      "y": [
+        0,
+        7.85
+      ]
+    },
+    "linespacing": 1.12,
+    "node_linewidth": 1.0,
+    "padding": 0.04,
+    "panel_padding": 0.075,
+    "phase_padding": 0.06,
+    "phases": [
+      {
+        "label": "Identification",
+        "rect": [
+          0.05,
+          0.05,
+          1.2,
+          2.38
+        ]
+      },
+      {
+        "label": "Screening",
+        "rect": [
+          0.05,
+          2.55,
+          1.2,
+          0.84
+        ]
+      },
+      {
+        "label": "Full-text\neligibility",
+        "rect": [
+          0.05,
+          3.44,
+          1.2,
+          2.22
+        ]
+      },
+      {
+        "label": "Included",
+        "rect": [
+          0.05,
+          5.7,
+          1.2,
+          0.62
+        ]
+      },
+      {
+        "label": "Subsequent\nanalytical\ncoverage",
+        "rect": [
+          0.05,
+          6.65,
+          1.2,
+          1.1
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "arrow": false,
+        "name": "primary_join",
+        "points": [
+          [
+            2.6,
+            1.37
+          ],
+          [
+            2.6,
+            1.53
+          ],
+          [
+            4.05,
+            1.53
+          ]
+        ]
+      },
+      {
+        "arrow": false,
+        "name": "supplementary_join",
+        "points": [
+          [
+            5.5,
+            1.37
+          ],
+          [
+            5.5,
+            1.53
+          ],
+          [
+            4.05,
+            1.53
+          ]
+        ]
+      },
+      {
+        "name": "join_candidates",
+        "points": [
+          [
+            4.05,
+            1.53
+          ],
+          [
+            4.05,
+            1.72
+          ]
+        ]
+      },
+      {
+        "name": "candidates_screening",
+        "points": [
+          [
+            4.05,
+            2.37
+          ],
+          [
+            4.05,
+            2.62
+          ]
+        ]
+      },
+      {
+        "name": "screening_excluded",
+        "points": [
+          [
+            6.0,
+            2.97
+          ],
+          [
+            6.35,
+            2.97
+          ]
+        ]
+      },
+      {
+        "name": "screening_fulltext",
+        "points": [
+          [
+            4.05,
+            3.32
+          ],
+          [
+            4.05,
+            3.57
+          ]
+        ]
+      },
+      {
+        "name": "fulltext_retrieval",
+        "points": [
+          [
+            6.0,
+            3.88
+          ],
+          [
+            6.35,
+            3.88
+          ]
+        ]
+      },
+      {
+        "name": "fulltext_decisions",
+        "points": [
+          [
+            4.05,
+            4.19
+          ],
+          [
+            4.05,
+            4.5
+          ]
+        ]
+      },
+      {
+        "name": "decisions_excluded",
+        "points": [
+          [
+            6.0,
+            4.875
+          ],
+          [
+            6.35,
+            4.875
+          ]
+        ]
+      },
+      {
+        "name": "decisions_selected",
+        "points": [
+          [
+            4.05,
+            5.25
+          ],
+          [
+            4.05,
+            5.7
+          ]
+        ]
+      },
+      {
+        "linestyle": [
+          0,
+          [
+            3,
+            2
+          ]
+        ],
+        "name": "selected_analysis",
+        "points": [
+          [
+            4.05,
+            6.32
+          ],
+          [
+            4.05,
+            6.72
+          ]
+        ]
+      }
+    ],
+    "separator": {
+      "linestyle": [
+        0,
+        [
+          3,
+          3
+        ]
+      ],
+      "linewidth": 0.8,
+      "x": [
+        1.2,
+        8.35
+      ],
+      "y": 6.5
+    },
+    "title_detail_gap": 0.022,
+    "width": 8.5,
+    "wrapping": {
+      "max_width_fraction": 1.0
+    }
+  }
+}

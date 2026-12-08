@@ -1,0 +1,14 @@
+﻿Control,Publicaciones,Riesgo,Regla vinculante G5,Estado después de ratificación,Fuente de respaldo
+E01,P01 + P02,Cohorte 4-BScNov: N=109; H=58.3928 en ambos,Contar un experimento y dos publicaciones; no utilizar p combinado incoherente,REGLA RATIFICADA; EXPERIMENTO DEDUPLICADO CONCEPTUALMENTE,"P01 pp. 12, 30–32; P02 pp. 101,103"
+E02,P03 + P08 + LC0142,Continuidad de métricas/herramientas; posible reutilización de ejemplos,No presentar tres validaciones independientes; LC0142 sigue en histórico,REGLA RATIFICADA; VÍNCULO DECLARADO,P03 pp. 5–11; P08 §5; LC0142
+E03,P04,133 incidencias GitHub frente a 52 reportes entrevistas,Mantener procedencia separada; no asumir 185 fallos reproducidos homogéneos,REGLA RATIFICADA,P04 pp. 17–21 Tablas 3–10
+E04,P04,"Five distinct P04 issue URLs are now verifiable in source-PDF hyperlinks; source specificity improved. Taxonomy memberships proposed, not individually coauthor-ratified.",Keep five as illustrative repository reports in separate B+D layer; no change to historical frequencies; verify memberships before treating them as final approved evidence counts.,ISSUE LINKS VERIFIED; FAMILY CROSSWALK PROPOSED; APPROVAL PENDING,P04 pp. 18–21
+E05,P06 + antecedente Kher et al. (SEKE 2023),Q-PAC extiende de tres a siete detectores el estudio SEKE 2023; Q-Diff (ASE 2021) es otro trabajo,No duplicar patrones compartidos ni confundir detector con defecto observado,ERRATA BIBLIOGRÁFICA SUBSANADA; reserva mantenida,"P06 pp. 1–2 y ref. [12], SEKE 2023"
+E06,P06,Falso positivo por permutación de puertas independientes,No atribuir garantía de corrección semántica ni reparación automática,REGLA RATIFICADA,P06 p. 13–14 §5.8
+E07,P07,143/144 mutantes según escenario,No escoger un denominador sin especificar contexto,RESERVA ABIERTA,"P07 resultados, tablas y discusión"
+E08,P03,"Quality Gates 30 qubits, 50 complejidad","Ejemplos de umbrales configurados, no validez científica de constructo",REGLA RATIFICADA,P03 p. 11 Figura 4
+E09,P04,Editorial septiembre 2026 vs arXiv v3 20-01-2026,Editorial canónica aceptada; conservar identidad v3; comparación literal no completada,CANON RATIFICADO; DIFF PENDIENTE,DOI 10.1145/3788677; expediente G4
+E10,P03,PDF de autores vs editorial,Identidad aceptada por DOI; sin afirmar coincidencia literal,RESERVA DOCUMENTAL REGISTRADA,DOI 10.1016/j.softx.2026.102767
+E11,C02 P03 RQ3,Entrada fuente vs representación sustantiva,Sin positivo RQ3; mantener documentación sin generar categoría,RESUELTO COMO CONTEXTO,G5 v4 C02
+E12,RQ5,Agenda Q-Repair es trabajo futuro,Sin nuevas comprobaciones implementadas atribuidas,NUEVOS POSITIVOS = 0,P06 p. 3–4
+E13,S1–S4,243 publicaciones históricas,No modificar hojas o agregados de la Fase 8F; §3.5 intacta y 35 pp máximo,CONGELADO,G4 + aprobación G5

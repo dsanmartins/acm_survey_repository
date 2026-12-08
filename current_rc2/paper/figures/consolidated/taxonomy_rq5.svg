@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="725.76pt" height="282.15pt" viewBox="0 0 725.76 282.15" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>QCC Python scientific figures</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 282.15 
+L 725.76 282.15 
+L 725.76 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.96 69.12 
+L 712.8 69.12 
+L 712.8 115.92 
+L 12.96 115.92 
+z
+" clip-path="url(#p718bfe75a8)" style="fill: #f4f5f6; stroke: #cbd1d6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 131.76 69.12 
+L 320.64 69.12 
+L 320.64 115.92 
+L 131.76 115.92 
+z
+" clip-path="url(#p718bfe75a8)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 327.84 69.12 
+L 516.72 69.12 
+L 516.72 115.92 
+L 327.84 115.92 
+z
+" clip-path="url(#p718bfe75a8)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 12.96 120.96 
+L 712.8 120.96 
+L 712.8 167.76 
+L 12.96 167.76 
+z
+" clip-path="url(#p718bfe75a8)" style="fill: #f4f5f6; stroke: #cbd1d6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 131.76 120.96 
+L 320.64 120.96 
+L 320.64 167.76 
+L 131.76 167.76 
+z
+" clip-path="url(#p718bfe75a8)" style="fill: #f7f3fa; stroke: #71508e; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 327.84 120.96 
+L 516.72 120.96 
+L 516.72 167.76 
+L 327.84 167.76 
+z
+" clip-path="url(#p718bfe75a8)" style="fill: #f7f3fa; stroke: #71508e; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 12.96 172.8 
+L 712.8 172.8 
+L 712.8 224.55 
+L 12.96 224.55 
+z
+" clip-path="url(#p718bfe75a8)" style="fill: #f4f5f6; stroke: #cbd1d6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 131.76 172.8 
+L 320.64 172.8 
+L 320.64 224.55 
+L 131.76 224.55 
+z
+" clip-path="url(#p718bfe75a8)" style="fill: #f7f3fa; stroke: #71508e; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233442" x="12.96" y="23.597812" transform="rotate(-0 12.96 23.597812)">Model-Level Operationalization</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53616d" x="12.96" y="40.338516" transform="rotate(-0 12.96 40.338516)">Scientific categories and their dimensions · part 1 of 1</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 82.478437)">P Required</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 93.828219)">information</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 82.858359)">Required model information and</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 94.77563)">relations</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(333.6 82.858359)">Runtime observation /</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(333.6 94.77563)">sampled-evidence requirement</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #71508e" transform="translate(18.72 134.318438)">Q Candidate</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #71508e" transform="translate(18.72 145.668219)">provenance</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233442" x="137.52" y="134.698359" transform="rotate(-0 137.52 134.698359)">Proposed by the survey authors</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233442" x="333.6" y="134.698359" transform="rotate(-0 333.6 134.698359)">Source explicit</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #71508e" transform="translate(18.72 186.158438)">Q Pairing</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #71508e" transform="translate(18.72 197.586344)">provenance</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 186.538359)">Source-explicit rule with</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 198.45563)">author-derived</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 210.3729)">mutation/benchmark</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #176582" x="12.96" y="241.468594" transform="rotate(-0 12.96 241.468594)">P  Taxonomic predicate</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #946419" x="143.28" y="241.468594" transform="rotate(-0 143.28 241.468594)">D  Evidence / assessment descriptor</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71508e" x="370.08" y="241.468594" transform="rotate(-0 370.08 241.468594)">Q  Provenance qualifier</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53616d" x="12.96" y="257.308594" transform="rotate(-0 12.96 257.308594)">Visual grouping organizes classification vocabulary, not empirical, semantic, or causal relationships.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p718bfe75a8">
+   <rect x="2.88" y="2.88" width="720" height="276.39"/>
+  </clipPath>
+ </defs>
+</svg>

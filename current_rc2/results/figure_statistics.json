@@ -1,0 +1,19 @@
+{
+  "all_RQ2_items": 451,
+  "area_scale_points_squared_per_publication": 9.0,
+  "bubble_area": "distinct publications",
+  "excluded_items": 68,
+  "files": {
+    "paper/figures/rq2_bubble.pdf": "5bea1180d362345e98b78d31b8fa59fe097b936596d998c70872c3b57f3b18ad",
+    "paper/figures/rq2_bubble.png": "ed77a97258d9a8dcfb05e3988ffa13edaa79eb378b174d71f9f88d8c488cf0c7",
+    "paper/figures/rq2_bubble.svg": "b05745dc19871ab73ff8e15fc21b932fc1f357bfbf7e4a1eb8a3847aca0b95fa"
+  },
+  "joint_source_items": 383,
+  "matplotlib_version": "3.10.8",
+  "observed_cells": 28,
+  "source_data": "results/rq2_bubble.csv",
+  "source_data_sha256": "57835bc7a3df3b88e515b8671fded66f6e6a243d309d9b173654219e1ac27a47",
+  "unique_publications": 161,
+  "x": "analysis mode",
+  "y": "technique family"
+}

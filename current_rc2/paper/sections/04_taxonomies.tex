@@ -1,0 +1,39 @@
+\FloatBarrier
+\section{Taxonomic Framework}
+\label{sec:taxonomic-framework}
+
+The framework organizes the findings by the problem reported, assessment mechanism, represented information, validation condition, and candidate model-level check. The following subsections define these dimensions, explain their visual grouping, and establish how overlapping classifications and incomplete evidence affect the frequency summaries.
+
+\subsection{Complementary dimensions of quality evidence}
+Each dimension captures a different part of an assessment claim. RQ1 describes the problem and its support; RQ2, the mechanism used to assess a property; RQ3, the information expressed by a representation; RQ4, the condition assessed; and RQ5, opportunities for model-level checks. Figure~\ref{fig:taxonomy-map} shows their axes and representative categories; the supplement provides the complete definitions.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=1\textwidth]{figures/consolidated/integrated_taxonomy.pdf}
+	\caption{Five complementary dimensions, corresponding in order to RQ1--RQ5, with one representative scientific category per axis. P/blue denotes taxonomic predicates, D/ochre evidence and assessment descriptors, and Q/purple provenance qualifiers. Grouping organizes vocabulary, not empirical, semantic, or causal relationships. Unresolved decisions remain outside the display; complete category panels appear in the supplement.}
+	\Description{Five horizontal bands for Quality Phenomena, Verification and Validation, Software Representations, Validation Conditions, and Model-Level Operationalization. Aligned facet panels distinguish predicates, descriptors, and provenance by letters and color. Origin retains only its deliberately constructed-fault predicate.}
+	\label{fig:taxonomy-map}
+\end{figure}
+
+Within RQ1, five axes capture different aspects of a reported problem. \emph{Phenomenon family} identifies the quality condition described in a source, while \emph{affected artifact} locates the software object involved and \emph{manifestation} records the reported outcome. \emph{Evidence nature} distinguishes observed, repository-reported, constructed, and other forms of support. The more restricted \emph{origin} axis records affirmative evidence of deliberately constructed faults or mutations. These distinctions prevent a reported manifestation from being treated as an explanation of root cause; equally, the absence of a positive origin assignment does not establish that a defect arose accidentally.
+
+RQ2 records \emph{technique family}, \emph{analysis mode}, and \emph{test level} separately. Test generation and an oracle may appear in one workflow but serve different purposes; static, dynamic, hybrid, and formal approaches may likewise require different information. A technique label alone therefore cannot characterize every aspect of an assessment.
+
+RQ3 separates \emph{representation family}, which describes an abstraction such as a metamodel, language, semantic abstraction, or architecture representation, from \emph{representation role}, which describes its use in reasoning, transformation, testing, configuration, execution, or internal implementation. A graph used as analysis machinery, for example, is not necessarily a new modeling language. RQ4 makes a related distinction among \emph{condition content}, \emph{formal role}, and \emph{reported checkability}. Structural organization, semantic preservation, and statistical acceptance express different condition contents; identifying a condition as an assertion does not itself show that a checking mechanism was reported. Reported checkability describes the checking information provided by the reviewed source; it does not establish whether a condition is checkable in principle.
+
+RQ1--RQ4 primarily organize reported findings, while RQ5 also develops candidate checks for future evaluation. The taxonomy calls this dimension \emph{model-level operationalization}: identifying the information and assessment needed to turn a condition into a check. Its axes distinguish \emph{required information}, \emph{candidate provenance}, and \emph{pairing provenance}. Candidate provenance identifies whether a condition or scenario comes from a source or the survey authors; pairing provenance records the distinction between a source-explicit rule and an author-proposed mutation or benchmark scenario within a candidate. These provenance classifications are distinct from the proposed associations, which remain unresolved. Proposed links between representations and checks describe research opportunities, not implemented and independently evaluated tools.
+
+\subsection{Definitions, descriptors, and visual organization}
+The visual grouping distinguishes domain categories describing what is reported, descriptors explaining how it is assessed, and qualifiers recording evidence provenance. Figure~\ref{fig:taxonomy-map} labels these groups as taxonomic predicates (P), assessment descriptors (D), and provenance qualifiers (Q). The grouping organizes the vocabulary; relationships among a source's problem, representation, and mechanism still require evidence from that source. Full definitions and distributions appear in the supplement and companion dataset.
+
+The artifact, criterion, mechanism, and evidence distinctions in Section~\ref{sec:background} also apply here. Operand relationships can support a structural condition~\cite{LC0034}, while purity and simulator assessment require different semantic or observational inputs~\cite{LC0315,LC0110}. Representation family, reported role, condition content, and mechanism therefore remain separate descriptors; their relationships require source support.
+
+Evidence nature, test level, and reported checkability describe support for a problem or assessment, not additional defect types. Provenance distinguishes conditions described in a source from possible model-level checks proposed by the survey authors. Relationships inferred between separately reported techniques, representations, or conditions remain research hypotheses, not observed results. Quantitative summaries preserve that distinction and identify assessments that remain incomplete.
+
+\FloatBarrier
+\subsection{Classification and evidence coverage}
+A publication can contribute to several categories and research questions, so category frequencies overlap and should not be added as independent studies. The summaries count each supporting evidence group once per category. An evidence group corresponds to a selected publication, except that the two publications reporting the same MorphQ++ study are counted together (Section 3.4 and Supplementary Table~S8). Figure~\ref{fig:rq2-bubble} groups each reported mechanism by technique family and analysis mode, counting distinct supporting evidence groups for each combination. Its two classifications must describe the same mechanism.
+
+Information not reported in a source does not establish the absence of a property. A decision not to assign a category is distinct from a classification still awaiting resolution; unresolved classifications were not treated as negative findings. Conditions reported by the original studies also remain distinct from checks or scenarios proposed by the survey authors, whose proposals require evaluation. Supplementary Table~S8 documents classification coverage and the technical distinctions needed to interpret the frequencies.
+
+Supplementary Table~S9 illustrates why structural, semantic, and runtime conditions depend on different information and support different conclusions. Supplementary Tables S1--S5 provide category distributions, and the companion repository retains the underlying evidence and counting definitions.

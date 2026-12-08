@@ -1,0 +1,15 @@
+{
+  "scientific_version": "1.1.2",
+  "editorial_projection": "e2",
+  "scientific_manifest_sha256": "2be37ba059e3b5c35c1128474c508796011cfcfc3224d2b1db2f18688a8c4966",
+  "e1_manifest_sha256": "e549217386363f1a16dc6cfdcd502e0565849d076ba6da1f9b930fcac6eaac62",
+  "preserved_S23_sha256": "bb78c0e9369050da11f16a74eb9e1411ce1de87d7d8cfe27919f75129d3a6357",
+  "files": {
+    "README.md": "24d3f71bc5357edd1cf22260a49357613289c74c70ca62b4a4bc235636ed862e",
+    "p04_family_table.tex": "7c74abeac85324e62fdfe1a192cc4571a93d515dd7715011b27277f2577c82e5",
+    "projection_rules.json": "50bc925bab162a31afd50379277d7ef1e10ca852596d9759f6f8ddde0d4df388",
+    "render.py": "2e9427cff1b4519e6e5acfc5c832d313b5e52a7b879fa3a395d83ab83a8db9ba",
+    "section.tex": "3bc821956b581dba31ce1208484d2fc2cec447f660fc6bf1ad46c8f7f4f6eb3a",
+    "technical_register_S23.tex": "bb78c0e9369050da11f16a74eb9e1411ce1de87d7d8cfe27919f75129d3a6357"
+  }
+}

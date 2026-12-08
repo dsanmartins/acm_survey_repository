@@ -1,0 +1,17 @@
+rq,axis,display_class,registered_definitions
+RQ1,affected_artifact,taxonomy,6
+RQ1,evidence_nature,descriptor,7
+RQ1,manifestation,taxonomy,8
+RQ1,origin,taxonomy,1
+RQ1,phenomenon_family,taxonomy,7
+RQ2,analysis_mode,taxonomy,4
+RQ2,technique_family,taxonomy,15
+RQ2,test_level,descriptor,3
+RQ3,representation_family,taxonomy,6
+RQ3,representation_role,taxonomy,6
+RQ4,checkability_status,descriptor,4
+RQ4,constraint_content_domain,taxonomy,10
+RQ4,constraint_form_role,taxonomy,4
+RQ5,candidate_provenance,provenance,2
+RQ5,operationalization_pairing_provenance,provenance,1
+RQ5,operationalization_requirements,taxonomy,2

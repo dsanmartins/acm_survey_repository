@@ -1,0 +1,167 @@
+{
+  "F4": "PENDING_RESEARCHER_APPROVAL",
+  "additional_code_sha256": {
+    "src/qcc/acm_figure_data.py": "dd55d71200e060d15b95d98f837202f7d9405a0c055d9acc7a8975b4417768fe",
+    "src/qcc/acm_figure_support.py": "25aab3a694768c5978f6ad18266cf31112a9adf99937966e4de3d427918b9ca9"
+  },
+  "canvas_inches": [
+    6.8,
+    2.35
+  ],
+  "code_sha256": {
+    "paper/figures/rq2_test_levels.py": "2c8419379281514d72614b944dce7b5ca0407176ab018e9ae1df29625377beb9",
+    "src/qcc/figure_data.py": "3346de83428962561c112bc6eba13ecfd123d6a88f45c77d732d40cb9bfcff2a",
+    "src/qcc/figure_utils.py": "46c02819b21d17911cd8ffac5f8372acae43df05a195e3b7292ad180647cf8fb",
+    "src/qcc/manuscript_figures.py": "f55ad46fd157dbabaab2de80cd876cb1f57e8a5856eb22839e3de9cd9f9ea024",
+    "src/qcc/methodology.py": "d4d26532262a45551feed5e9603ee840b38fd4fc70d04d937ec11b99a437681d",
+    "src/qcc/pipeline.py": "ee1099a55d1e4a12d1a136e8bc8c1b2e30945fe49f36785eedeed7369ba5444f"
+  },
+  "font_provenance": [
+    {
+      "name": "cmr10.ttf",
+      "sha256": "4dd9761b058c009db9b2145f55ee6617d093c273dd3d6c5b3e43ff6110fa9bf6"
+    }
+  ],
+  "generator": "paper/figures/rq2_test_levels.py",
+  "inputs": {
+    "config/morphq_manifestations.json": "50a2929afc3d4777b0c48dc04e61794810eb8ba094443c11c7fd1b3cf99038d8",
+    "data/items.csv": "c1eda17d240ec33b3a2b78d79f242b62dae6f51969b4604cdbde4600262e58c6",
+    "data/memberships.csv": "bfce855802cefe3d22f1193ec6820c045e54c94efaa0cd6486906d9d3bbe9cda",
+    "data/provenance/input_hashes.json": "aca430e1718df461dcef553e18ff38b1cfa220566b0ea118b53ef58d9b8d526c",
+    "data/provenance/reference_totals.json": "f10457189385e9356faed24181018c58e472c001f54a68f6477307ffef8b5a64",
+    "data/scopes.csv": "1dd44977fc20f5b58f38be42b841829c9d9dca132fdbf3fd6adffe39948f891e",
+    "src/qcc/evidence_view.py": "0d1de8582f9209e09ed0cf49f0c9e8c0263de753743c279942b4ffc5c21136d8",
+    "taxonomies/categories.csv": "dc8cbe3c151cf8bdba1d18d8a026b9e92e47bfb81ac18c475e8a969a1235b249"
+  },
+  "matplotlib_version": "3.10.8",
+  "output_sha256": {
+    "rq2_test_levels.pdf": "1c5845edc983ef9769c1f7b80a26cb24089025dee435884c4d5f0600f3c59741",
+    "rq2_test_levels.png": "1fc5cf5002e66adca8d65cb4fd33e90773b3ef4631c91b3a34541af055ef969e",
+    "rq2_test_levels.svg": "abc74b99d387019bf43118c28616f6272437400b63cee06b693cc75518bc54f6"
+  },
+  "scientific_decisions_changed": 0,
+  "scientific_statistics": {
+    "evidence_group_union": 21,
+    "family_level": "NOT_MAPPED",
+    "full_evidence_groups": 181,
+    "full_items": 449,
+    "levels": [
+      {
+        "category_id": "SYN-RQ2-C0021",
+        "evidence_group_ids": [
+          "LC0027",
+          "LC0029",
+          "LC0061",
+          "LC0077",
+          "LC0078",
+          "LC0187",
+          "LC0194",
+          "LC0218",
+          "LC0225",
+          "LC0236",
+          "LC0240",
+          "LC0255",
+          "LC0285",
+          "LC0292",
+          "LC0294",
+          "LC0295"
+        ],
+        "evidence_groups": 16,
+        "item_ids": [
+          "LC0027-RQ2-001",
+          "LC0029-RQ2-001",
+          "LC0061-RQ2-001",
+          "LC0077-RQ2-001",
+          "LC0078-RQ2-001",
+          "LC0187-RQ2-002",
+          "LC0194-RQ2-002",
+          "LC0218-RQ2-001",
+          "LC0225-RQ2-001",
+          "LC0236-RQ2-001",
+          "LC0240-RQ2-001",
+          "LC0255-RQ2-001",
+          "LC0285-RQ2-004",
+          "LC0292-RQ2-001",
+          "LC0294-RQ2-001",
+          "LC0295-RQ2-001"
+        ],
+        "items": 16,
+        "label": "Unit"
+      },
+      {
+        "category_id": "SYN-RQ2-C0022",
+        "evidence_group_ids": [
+          "LC0061",
+          "LC0068",
+          "LC0143",
+          "LC0187",
+          "LC0236",
+          "LC0280",
+          "LC0285",
+          "LC0294"
+        ],
+        "evidence_groups": 8,
+        "item_ids": [
+          "LC0061-RQ2-002",
+          "LC0068-RQ2-001",
+          "LC0143-RQ2-001",
+          "LC0187-RQ2-001",
+          "LC0236-RQ2-002",
+          "LC0280-RQ2-002",
+          "LC0285-RQ2-005",
+          "LC0294-RQ2-002"
+        ],
+        "items": 8,
+        "label": "Integration"
+      },
+      {
+        "category_id": "SYN-RQ2-C0023",
+        "evidence_group_ids": [
+          "LC0049",
+          "LC0143",
+          "LC0187",
+          "LC0236",
+          "LC0240",
+          "LC0247"
+        ],
+        "evidence_groups": 6,
+        "item_ids": [
+          "LC0049-RQ2-001",
+          "LC0143-RQ2-002",
+          "LC0187-RQ2-003",
+          "LC0236-RQ2-003",
+          "LC0240-RQ2-002",
+          "LC0247-RQ2-001"
+        ],
+        "items": 6,
+        "label": "System"
+      }
+    ],
+    "positive_items": 30,
+    "scoped_nonpositive": 419
+  },
+  "visualization_parameters": {
+    "bar_height": 0.48,
+    "bbox_inches": null,
+    "bottom": 0.25,
+    "color": "#166781",
+    "dpi": 220,
+    "font_family": "cmr10",
+    "font_sizes": {
+      "base": 10.0
+    },
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ],
+    "height": 2.35,
+    "ink": "#182c38",
+    "left": 0.16,
+    "padding": 0,
+    "right": 0.66,
+    "top": 0.75,
+    "width": 6.8,
+    "x_max": 20
+  }
+}

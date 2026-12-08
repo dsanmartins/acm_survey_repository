@@ -1,0 +1,14 @@
+{
+  "data/authorities.csv": "2c8d96311146abdfc64daa1ccdb08a5d3c7dfedb445eb8aacf6ca3d3caca7c39",
+  "data/claim_links.csv": "cb12145b1776ee5d15505c9cc81dc02120fbf315b242ad2ca71f6aea099cecd8",
+  "data/items.csv": "c1eda17d240ec33b3a2b78d79f242b62dae6f51969b4604cdbde4600262e58c6",
+  "data/memberships.csv": "bfce855802cefe3d22f1193ec6820c045e54c94efaa0cd6486906d9d3bbe9cda",
+  "data/provenance/input_lineage.json": "0c0bcc3a3914b4ae7084019810afc17cb8df305f7799de8015838dd7d346f120",
+  "data/provenance/reference_categories.csv": "e7089cd9292a3266a132c190babf8496b226da78b868cd77aee4dc5db20959b8",
+  "data/provenance/reference_rq2_bubble.csv": "23c5b6a06c946940a46540491cde8a6cc7420136d8f37dc7afa912c68c802879",
+  "data/provenance/reference_totals.json": "f10457189385e9356faed24181018c58e472c001f54a68f6477307ffef8b5a64",
+  "data/publications.csv": "9ef9bd06141e12831ffdf4bd18030d6500e2764c41d694b9e89e4fba106d6cb4",
+  "data/rq5_item_references.csv": "7edb490330b72d156b4d74993a663683f10ad76eef306e9b7829f13e285bdbda",
+  "data/scopes.csv": "1dd44977fc20f5b58f38be42b841829c9d9dca132fdbf3fd6adffe39948f891e",
+  "taxonomies/categories.csv": "dc8cbe3c151cf8bdba1d18d8a026b9e92e47bfb81ac18c475e8a969a1235b249"
+}

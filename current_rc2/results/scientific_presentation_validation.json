@@ -1,0 +1,79 @@
+{
+  "status": "QCC_SCIENTIFIC_PRESENTATION_AND_FIGURES_REVISED",
+  "timestamp_utc": "2026-11-05T00:56:06.450059+00:00",
+  "commands": [
+    "make validate reproduce figures paper",
+    "make figures paper"
+  ],
+  "tests_passed": 22,
+  "tables": {
+    "status": "PASS",
+    "generated_latex_tables": 7,
+    "category_rows": 71
+  },
+  "bibliography": {
+    "status": "PASS",
+    "selected_publications": 243,
+    "analytical_publications": 242,
+    "publications_with_rq_items": 240,
+    "bibtex_records": 24,
+    "citation_occurrences": 82,
+    "network_access": false,
+    "private_pdf_dependency": false
+  },
+  "comparison": {
+    "status": "PASS",
+    "related_surveys": 8,
+    "context_only_references": 1,
+    "selected_corpus_expansion": 0
+  },
+  "selected_corpus_expansion": 0,
+  "scientific_decisions_changed": 0,
+  "external_requests": 0,
+  "compact_tree_axes": 16,
+  "complete_tree_records": 86,
+  "rq2_same_item_items": 383,
+  "rq2_cells": 28,
+  "rq2_excluded_items": 68,
+  "figure_outputs": 27,
+  "figure_repeatability": "BYTE_IDENTICAL",
+  "figure_hashes": {
+    "paper/figures/integrated_taxonomy.pdf": "5bdbce616ff3e7436359f4bca0fd5d268d99472911592d1d118f99dd6744868c",
+    "paper/figures/integrated_taxonomy.png": "5edb04fed62886b6e6ad6a55153fbe5a15604bb664eb4ffe13cff6867459a413",
+    "paper/figures/integrated_taxonomy.svg": "c20c578912aeacaa2e69f877bb03c6cf6c68beb91b2aa42712b0f2d76f2c94bb",
+    "paper/figures/rq2_bubble.pdf": "893de2ac3e12cc859b228cf7b0d1ee8b03414d4d791897c4a1dd9e0cbd9d1e0e",
+    "paper/figures/rq2_bubble.png": "c8d2652de3a34f89c84144402ffe5825ce3119700903106acbff8ffa3d6133e1",
+    "paper/figures/rq2_bubble.svg": "36b9ea77b1f90e56e23f4fb25d04570bfdc3bca8e0267c696c7c3cf27906a883",
+    "paper/figures/study_selection.pdf": "6aa588209cc32bd6ae08339429d8aa4229cbccd11b2b90397fb6153b9c919992",
+    "paper/figures/study_selection.png": "b3d65cce62e96fbea7595e7c9a69e552e09917a52274b6459509572ebba5e9c2",
+    "paper/figures/study_selection.svg": "50252c7ffdda3360cc95dc1ed268221466725061092d023f2665784f0bc4c807",
+    "paper/figures/taxonomy_complete.pdf": "b17edf58f2f72c81c957998fc95e3b0c92f2d644a8e490afbb8ba5170716c851",
+    "paper/figures/taxonomy_complete.png": "e54011c3b5dd558141ada249725d5d892e49c567a8bd7436091c48c092e149bf",
+    "paper/figures/taxonomy_complete.svg": "f7f5f6c1a39f92b50c1e081a71d52e2d8b7843ba2dafeee16b68187e61a2c848",
+    "paper/figures/taxonomy_rq1.pdf": "f838ec9f282de87426ee69cf0ab341f04c2496d8a5225914cab100467cafbf5f",
+    "paper/figures/taxonomy_rq1.png": "4d826a04a87fb82bbd02ea585737dc55f5a06fdaa53f0b490a99374b9e79e84b",
+    "paper/figures/taxonomy_rq1.svg": "70818e1f09b06fd00cbe8fa47cebf0aec285c73a038dda4dd8a79e2ff05f5647",
+    "paper/figures/taxonomy_rq2.pdf": "bd6640f0a4f8685794bf5328a7eb7fd9a8bf33365ff0ecab088c0d547de716a0",
+    "paper/figures/taxonomy_rq2.png": "85fd15b36a1599857e62e99bdd06211ee9d90dcc34d2a6df6a39701c9e629bf6",
+    "paper/figures/taxonomy_rq2.svg": "3c6812aafb0e2151e54a0e184bb3105bce4a9a3ae696b4f0be7e2bd8c49cd854",
+    "paper/figures/taxonomy_rq3.pdf": "b1440a68ba948e2d1d4b7962b492f571403d3c92ff765f324f537a4ea17bdf5f",
+    "paper/figures/taxonomy_rq3.png": "8d0d19c0990f8c03551c8416cc60d0f996a1b94a0e415c4d9631366551f73740",
+    "paper/figures/taxonomy_rq3.svg": "867d19e20a339cea862eff603264b6e47cb206c93cf5df00569001446bb54630",
+    "paper/figures/taxonomy_rq4.pdf": "1826f026c076330febf0a542b93bbe5c4c89df9f1774aa155071b7677566583e",
+    "paper/figures/taxonomy_rq4.png": "3ad1b4dc884f1b7b62c5f683bdd5a0423c71f9560a411a2128d1c872d56a71b3",
+    "paper/figures/taxonomy_rq4.svg": "d25a735925015c9f8bb879e5fdaaa46adb5f6ddf69e79c97a04becc3ace4b4ad",
+    "paper/figures/taxonomy_rq5.pdf": "90be462b56d7ef101526b841d403bf770c48cee50ec211bc25d938ea0b9d57cb",
+    "paper/figures/taxonomy_rq5.png": "fcf62c99a4692300f81dc483c7a5983bd1e886b02d1f03eff14285bcae4fbbb8",
+    "paper/figures/taxonomy_rq5.svg": "ed7f2d23aa748c352f40b6bd1bb73d792cc5e44b662598dea2e6c41a99617987"
+  },
+  "unchanged_numerical_and_scientific_inputs": true,
+  "main_and_supplement_compilation": "PASS",
+  "pdfs": {
+    "main": "b6673756acb0bc8d85eaf88c7b91da7035fc294ba3c472a7fc93a6da6af4f009",
+    "supplement": "9ba48e0c13b09ff57a58bea56e9bdb15a4da2e910d9367feeec1bbcd1ca2b3c7"
+  },
+  "source_generators": {
+    "src/qcc/presentation_figures.py": "3797594ec11e20ce3a1ae48117ca4a9e1a57ee6c6044193bc411335d4f3b487d",
+    "src/qcc/presentation.py": "3671c32f7b3cf647042019012ab7e90bb023a76f8961affd920542c8dae26811"
+  }
+}

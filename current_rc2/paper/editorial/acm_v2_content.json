@@ -1,0 +1,213 @@
+{
+  "status": "RESEARCHER_AUTHORIZED_EDITORIAL_INTEGRATION; NO_NEW_SCIENTIFIC_DECISIONS",
+  "table1": [
+    [
+      "Circuit testing; technique-led survey",
+      "Classical-to-quantum testing families",
+      "Coverage, assertions, relational and formal techniques"
+    ],
+    [
+      "Quantum fuzzing; technical survey",
+      "Generation/mutation; programs and stacks",
+      "Input validity; differential and metamorphic oracles"
+    ],
+    [
+      "General/NISQ engineering; structured search and screening",
+      "Lifecycle phases; general and NISQ practices",
+      "Tooling, quality, hardware limits and challenges"
+    ],
+    [
+      "Security; review of languages, platforms and testing",
+      "Language features; platforms; bugs and testing",
+      "Engineering and testing concerns related to security"
+    ],
+    [
+      "Software quality; topic-oriented chapter survey",
+      "Bug patterns; testing; debugging",
+      "Defect resources, assurance methods and challenges"
+    ],
+    [
+      "Architecture; SLR and backward snowballing",
+      "Architecting activities; notations; patterns; tools",
+      "Study-quality scores; thematic synthesis; toolchain"
+    ],
+    [
+      "QSE field; systematic mapping and snowballing",
+      "Research types; topics; tools; community; venues",
+      "Quality checklist; cross-tabulated dimensions"
+    ],
+    [
+      "Components/platforms; technology review and appraisal",
+      "Stack components; platforms; quality requirements",
+      "Preliminary requirements-based characterization"
+    ]
+  ],
+  "table2": [
+    [
+      "Graph model",
+      "Circuit elements; operand/control links",
+      "Operand separation",
+      "Model entities and links",
+      "Structural predicates only"
+    ],
+    [
+      "Composition model",
+      "Circuit instances; composition",
+      "Layer exclusivity; composition consistency",
+      "Operands; containment; definitions",
+      "Model consistency, not algorithm correctness"
+    ],
+    [
+      "Twist",
+      "Purity annotations; semantic judgments",
+      "Runtime state factorization",
+      "Qubit partitions; runtime state",
+      "Source semantics and assertion premises"
+    ],
+    [
+      "AutoFid",
+      "Fidelity samples; controller state",
+      "Adaptive stopping; precision",
+      "Samples; dispersion; effective sample information",
+      "Static structure lacks observed values"
+    ]
+  ],
+  "table4": [
+    [
+      "QASMInfer: transformation",
+      "Dynamic",
+      "Compare exact distributions before and after transformation.",
+      "Supported circuit semantics only."
+    ],
+    [
+      "QASMInfer: simulation",
+      "Dynamic",
+      "Goodness-of-fit against an exact oracle.",
+      "Statistical threshold, not semantic proof."
+    ],
+    [
+      "MorphQ",
+      "Dynamic",
+      "Check source/follow-up distribution relations.",
+      "Selected transformations and expected relations."
+    ],
+    [
+      "QDiff",
+      "Dynamic",
+      "Compare equivalent variants with noise filtering and adaptive comparisons.",
+      "Source-specific filtering and comparison assumptions."
+    ],
+    [
+      "QuCAT",
+      "Dynamic",
+      "Generate covering-array tests; assess outcomes with a separate distribution oracle.",
+      "Generation alone supplies no verdict."
+    ],
+    [
+      "QMutPy",
+      "Dynamic",
+      "Determine mutant survival and mutation scores from test outcomes.",
+      "No inference of natural-fault sensitivity."
+    ],
+    [
+      "Twist",
+      "(a) Static; (b) Dynamic; (c) Formal",
+      "(a) Purity typing/history analysis. (b) Runtime purity assertions. (c) Purity soundness proof.",
+      "Three distinct items and scopes; no inferred Hybrid. Source semantics apply."
+    ],
+    [
+      "AutoFid",
+      "Dynamic",
+      "Assess window stability, precision and effective-sample criteria.",
+      "Runtime observations and source assumptions; no independent guarantee here."
+    ]
+  ],
+  "table5": [
+    [
+      "Encountered and constructed faults provide different evidence; coverage is incomplete.",
+      "Retain fault provenance when designing benchmarks.",
+      "Specify the artifact and property; do not infer a common cause from a symptom."
+    ],
+    [
+      "Oracles, relations and formal arguments support different verdicts; no common effectiveness scale follows.",
+      "Align properties, subjects, assumptions and outcome measures.",
+      "Choose a mechanism whose oracle, relation or proof premises address the property."
+    ],
+    [
+      "Representations expose different information; family alone does not establish suitability. Coverage is incomplete.",
+      "Specify predicate inputs and investigate unsupported correspondence.",
+      "Check available entities, relations and annotations for missing information."
+    ],
+    [
+      "Structural, purity and runtime obligations use different inputs; checkability is source-reported.",
+      "Separate rule definition, implementation checks, proof and empirical evaluation.",
+      "Confirm checking stage and observations; bound every verdict by its premises."
+    ],
+    [
+      "Candidates have source or reviewer ownership; coverage and pairing decisions remain incomplete.",
+      "Evaluate candidate checkers beyond rule-derived violations; report errors and limits.",
+      "Require implementation and evaluation evidence; retain complementary checks."
+    ]
+  ],
+  "supplement": [
+    {
+      "id": "S1",
+      "stem": "rq1_phenomena",
+      "caption": "RQ1 quality-phenomenon families and evidence nature in the approved public projection.",
+      "legend": "Counts are distinct items and within-category publication unions, with complete denominators of 491 items and 120 publication records. The displayed family axis contains 208 positive, 112 approved scoped nonpositive, and 171 incomplete scopes; evidence nature contains 463 positive and 28 incomplete scopes. Only these two axes are displayed here; affected-artifact, manifestation, and origin coverage remains available in the artifact. Categories may overlap. Incomplete scopes and approved scoped nonpositive sets are distinct. Constructed faults, mutations, and repository reports do not estimate population defect incidence or comprehensive natural causes."
+    },
+    {
+      "id": "S2",
+      "stem": "rq2_distribution",
+      "caption": "RQ2 technique-family, analysis-mode, and independent test-level distributions.",
+      "legend": "Complete denominators are 451 items and 182 publication records. Family scopes comprise 383 positive and 68 approved scoped nonpositive sets; all 451 mode scopes are positive. Test-level scopes comprise 30 positive and 421 approved scoped nonpositive sets. The 16 Unit, 8 Integration, and 6 System items have a union of 21 supporting publication records. Publication counts overlap and must not be summed. These three blocks are marginal distributions; only Figure 3 joins family and mode within the same item. No approved same-item family–level pair exists, and the 45 unavailable joint cells remain NOT_MAPPED rather than observed zero frequencies. Approved scope states do not replace raw NR/NA/UNCLEAR descriptors."
+    },
+    {
+      "id": "S3",
+      "stem": "rq3_representations",
+      "caption": "RQ3 representation families and roles within scientifically approved sets, with incomplete coverage retained.",
+      "legend": "Complete denominators are 197 items and 140 publication records, including incompletely classified cases. Family scopes comprise 148 positive, 5 approved scoped nonpositive, and 44 incomplete sets; role scopes comprise 122 positive, 5 approved scoped nonpositive, and 70 incomplete sets. Approved multilabel scopes remain multilabel. Publication support is deduplicated within each category and overlaps across categories. Similar item counts do not imply equivalent importance or evaluation strength. Scientific approvals do not constitute official FULL publication, and incomplete scopes are not negative findings."
+    },
+    {
+      "id": "S4",
+      "stem": "rq4_conditions",
+      "caption": "RQ4 condition content, formal role, and source-reported checkability as separate dimensions.",
+      "legend": "Complete denominators are 372 items and 143 publication records. Content scopes comprise 262 positive and 110 approved scoped nonpositive sets; formal-role scopes comprise 109 positive and 263 approved scoped nonpositive sets. All 372 checkability scopes are classified: YES 264, NO 1, NR 100, and UNCLEAR 7. YES denotes source-reported checkability, not independent execution or correctness validation. NR means not reported, and UNCLEAR remains distinct from NO. Categories and publication support may overlap; no cross-axis association is inferred from these marginal blocks."
+    },
+    {
+      "id": "S5",
+      "stem": "rq5_candidates",
+      "caption": "RQ5 candidate provenance, operationalization requirements, and bounded historical provenance anchors.",
+      "legend": "Complete denominators are 47 items and 39 publication records. Candidate provenance has 47 positive scopes: 29 reviewer-derived and 18 source-explicit items. Requirements have 45 positive and 2 incomplete scopes. Pairing provenance has 4 positive historical anchors, 42 unapplied contextual proposals, and 1 incomplete scope. The unshown model-observability axis has 47 unapplied contextual proposals. These 89 contextual proposals and 3 incomplete scopes are not approved empty sets. Four C0008 anchors do not approve operationalization chains; all 58 pairing proposals remain undecided. Stored references are traceability records, not approved item-level links. Scientific approvals do not constitute official FULL publication."
+    }
+  ],
+  "figure3_caption": "RQ2 technique families by analysis mode, joined within the same extracted item. The map contains 383 items from 161 publication records in 28 observed cells. Circle area and labels show distinct supporting publication records within each cell; publications may support multiple cells, so counts are not additive. The full inventory contains 451 items from 182 publication records; 68 items with approved scoped nonpositive family sets are outside this joint display. Blank cells indicate no observed approved same-item pair. Counts describe evidence support, not comparative effectiveness. Test-level frequencies are reported separately and do not establish family–level associations.",
+  "level_caption": "Independent RQ2 test-level marginals for S2. Bars show approved positive items and labels report distinct supporting publication records within each level, using full denominators of 451 items and 182 publications. Unit, Integration, and System have 16, 8, and 6 supporting items, respectively. Their publication union is 21, not the sum of the three publication counts. There are 421 approved scoped nonpositive test-level sets; these are not raw NR values or evidence that testing was absent. This display makes no family–level association.",
+  "table5_citations": [
+    [
+      "LC0025",
+      "LC0079"
+    ],
+    [
+      "LC0110",
+      "LC0175",
+      "LC0315"
+    ],
+    [
+      "LC0034",
+      "LC0040",
+      "LC0019",
+      "LC0315"
+    ],
+    [
+      "LC0034",
+      "LC0315",
+      "LC0065"
+    ],
+    [
+      "LC0034",
+      "LC0040",
+      "LC0065"
+    ]
+  ]
+}

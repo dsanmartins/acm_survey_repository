@@ -1,0 +1,26 @@
+{
+  "amendment": "QCC-FT-1.1-ADD-01",
+  "amendment_sha256": "e6986e800bb65f7d49c205ffe77d0f1c2c023d6f672649b6f9c10ba1cde4b109",
+  "authority": "RESEARCHER_AUTHORIZED",
+  "authority_source": "Explicit researcher instruction in the current session; no signature or institutional approval asserted.",
+  "authorization_original": "Esta instrucción constituye mi autorización como investigador para registrar la resolución científica de LC0297. No constituye autorización para modificar otras decisiones científicas, protocolos congelados o resultados de RQ1–RQ5.",
+  "basis": "FT-I2=NO / category NONE",
+  "effective_decision": "EXCLUDE",
+  "event_id": "LC0297-E8-RESOLUTION-001",
+  "evidence_snapshot_sha256": "907c7f4243a14c09dc4c3fac406398b6eb28891cd4b7f2935f2b841fb7a4dad3",
+  "historical_decision": "UNCERTAIN",
+  "historical_public_row_sha256": "43d4ec08e782332a14e42d51c85d2b9a7dd00154efb545b77bfea80911bb7855",
+  "historical_screening_date": "2026-10-09",
+  "historical_source_layer": "BATCH_04_FINAL",
+  "new_source_assessment_performed": false,
+  "paper_id": "LC0297",
+  "primary_exclusion_code": "E8",
+  "recorded_at_utc": "2026-11-05T16:37:25+00:00",
+  "scientific_change_scope": [
+    "LC0297 effective ft_decision",
+    "LC0297 effective ft_primary_exclusion_code"
+  ],
+  "secondary_exclusion_codes": "",
+  "title": "The impact of quantum computing on the development of algorithms and software; [El impacto de la computación cuántica en el desarrollo de algoritmos y software]",
+  "year": "2024"
+}

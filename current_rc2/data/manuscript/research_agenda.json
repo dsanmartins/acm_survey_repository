@@ -1,0 +1,119 @@
+[
+  {
+    "priority": "RA1",
+    "gap": "G1",
+    "limitation": "Encountered defects and constructed faults do not jointly establish operator representativeness or real-fault sensitivity.",
+    "opportunity": "Representative fault benchmarks: which operators reproduce independently identified defect conditions across software artifacts?",
+    "strategy": "Justify operator-to-defect comparisons; evaluate held-out encountered defects separately from constructed violations; retain unmatched cases and applicability limits.",
+    "claims": [
+      "XR-KF1-D",
+      "XR-KF5-D"
+    ],
+    "traces": [
+      "CAT-RQ1-C0002",
+      "CAT-RQ1-C0004",
+      "CAT-RQ1-C0005"
+    ],
+    "subsection": "7.5, RA1",
+    "citation_keys": [
+      "LC0025",
+      "LC0079"
+    ]
+  },
+  {
+    "priority": "RA2",
+    "gap": "G3",
+    "limitation": "Missing environment, noise, checking-stage, and checkability descriptors limit reconstruction of assessment conditions.",
+    "opportunity": "Comparable evaluation contracts: can independent teams reproduce verdicts and identify incompatible comparisons?",
+    "strategy": "Specify subjects, versions, target properties, oracle assumptions, environment, sampling, and outcomes; compare independently reproduced judgments and discrepancies.",
+    "claims": [
+      "XR-REPORTING",
+      "XR-KF7-D"
+    ],
+    "traces": [
+      "CTX-RQ2",
+      "CTX-RQ4"
+    ],
+    "subsection": "7.5, RA2",
+    "citation_keys": [
+      "LC0065",
+      "LC0110",
+      "LC0315"
+    ]
+  },
+  {
+    "priority": "RA3",
+    "gap": "G4",
+    "limitation": "A generator naming condition and a distribution-preservation assessment address distinct transformation obligations.",
+    "opportunity": "Model-to-execution correspondence: under which transformation assumptions is a checked source property preserved?",
+    "strategy": "Define source/target properties and translation assumptions; seek counterexamples or bounded proofs; separate naming and structural correspondence from behavior.",
+    "claims": [
+      "XR-KF6-A",
+      "XR-KF6-D"
+    ],
+    "traces": [
+      "EX-LC0084-RQ5-001",
+      "EX-LC0110-RQ2-001"
+    ],
+    "subsection": "7.5, RA3",
+    "citation_keys": [
+      "LC0084",
+      "LC0110"
+    ]
+  },
+  {
+    "priority": "RA4",
+    "gap": "G2",
+    "limitation": "The cited fidelity and seed-policy assessments require observations beyond structural metadata alone.",
+    "opportunity": "Runtime evidence contracts: which observations and assumptions suffice for a particular validation verdict?",
+    "strategy": "Declare sampling/policy requirements; vary execution conditions or withhold observations; distinguish inability to assess from a detected violation.",
+    "claims": [
+      "XR-KF4-C",
+      "XR-KF4-D"
+    ],
+    "traces": [
+      "CF3"
+    ],
+    "subsection": "7.5, RA4",
+    "citation_keys": [
+      "LC0065",
+      "LC0075"
+    ]
+  },
+  {
+    "priority": "RA5",
+    "gap": "G1;G6",
+    "limitation": "Reviewer-derived structural scenarios do not establish independent checker correctness or detection of encountered defects.",
+    "opportunity": "Independent operationalization evaluation: can a checker implement the intended condition and detect defects beyond rule-matched examples?",
+    "strategy": "Resolve intended predicates explicitly; use independently justified reference judgments; assess controlled and encountered defects separately; report false positives, misses, and limits.",
+    "claims": [
+      "XR-KF3-C",
+      "XR-KF5-D"
+    ],
+    "traces": [
+      "CF4"
+    ],
+    "subsection": "7.5, RA5",
+    "citation_keys": [
+      "LC0034",
+      "LC0040"
+    ]
+  },
+  {
+    "priority": "RA6",
+    "gap": "G5;G6",
+    "limitation": "Incomplete classifications, dependent publication evidence, and undecided relationships prevent complete operationalization claims.",
+    "opportunity": "Coverage-aware reporting: can analysts reconstruct bounded claims without treating missing or pending evidence as negative or approved?",
+    "strategy": "Version positive, bounded non-fit, missing, and pending evidence separately; compare independent claim reconstructions; document study families before independent-study comparisons.",
+    "claims": [
+      "XR-COVERAGE",
+      "XR-KF5-C"
+    ],
+    "traces": [
+      "COVERAGE-LIMITS",
+      "SUM-RQ5"
+    ],
+    "subsection": "7.5, RA6",
+    "citation_keys": []
+  }
+]

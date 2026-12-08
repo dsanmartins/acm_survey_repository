@@ -1,0 +1,499 @@
+[
+  {
+    "claim_id": "RQ1-ANSWER",
+    "rq": "RQ1",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ1",
+      "SUM-RQ1"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ1-DISTRIBUTION",
+    "rq": "RQ1",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ1",
+      "SUM-RQ1"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ1-ARTIFACTS",
+    "rq": "RQ1",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ1",
+      "SUM-RQ1"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ1-EXAMPLES",
+    "rq": "RQ1",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "item_ids": [
+      "LC0025-RQ1-001",
+      "LC0025-RQ1-002",
+      "LC0079-RQ1-001",
+      "LC0079-RQ1-002",
+      "LC0110-RQ1-001",
+      "LC0110-RQ1-002",
+      "LC0291-RQ1-001"
+    ],
+    "existing_claim_ids": [
+      "ANSWER-RQ1",
+      "SUM-RQ1",
+      "EX-LC0025-RQ1-001",
+      "EX-LC0025-RQ1-002",
+      "EX-LC0079-RQ1-001",
+      "EX-LC0079-RQ1-002",
+      "EX-LC0110-RQ1-001",
+      "EX-LC0110-RQ1-002",
+      "EX-LC0291-RQ1-001"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ1-BOUNDARY",
+    "rq": "RQ1",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ1",
+      "SUM-RQ1"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ2-ANSWER",
+    "rq": "RQ2",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ2-DISTRIBUTION",
+    "rq": "RQ2",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ2-VERDICTS",
+    "rq": "RQ2",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "item_ids": [
+      "LC0110-RQ2-001",
+      "LC0110-RQ2-002",
+      "LC0110-RQ2-003",
+      "LC0175-RQ2-001",
+      "LC0175-RQ2-002",
+      "LC0214-RQ2-001",
+      "LC0214-RQ2-002",
+      "LC0258-RQ2-001",
+      "LC0258-RQ2-002",
+      "LC0219-RQ2-001"
+    ],
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2",
+      "EX-LC0110-RQ2-001",
+      "EX-LC0110-RQ2-002",
+      "EX-LC0110-RQ2-003",
+      "EX-LC0175-RQ2-001",
+      "EX-LC0175-RQ2-002",
+      "EX-LC0214-RQ2-001",
+      "EX-LC0214-RQ2-002",
+      "EX-LC0258-RQ2-001",
+      "EX-LC0258-RQ2-002",
+      "EX-LC0219-RQ2-001"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ2-STATIC-RUNTIME",
+    "rq": "RQ2",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "item_ids": [
+      "LC0315-RQ2-001",
+      "LC0315-RQ2-002",
+      "LC0315-RQ2-003",
+      "LC0065-RQ2-001",
+      "LC0065-RQ2-002",
+      "LC0277-RQ2-001",
+      "LC0277-RQ2-002",
+      "LC0277-RQ2-003",
+      "LC0277-RQ2-004"
+    ],
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2",
+      "EX-LC0315-RQ2-001",
+      "EX-LC0315-RQ2-002",
+      "EX-LC0315-RQ2-003",
+      "EX-LC0065-RQ2-001",
+      "EX-LC0065-RQ2-002",
+      "EX-LC0277-RQ2-001",
+      "EX-LC0277-RQ2-002",
+      "EX-LC0277-RQ2-003",
+      "EX-LC0277-RQ2-004"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ2-JOINT",
+    "rq": "RQ2",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ2-BOUNDARY",
+    "rq": "RQ2",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2",
+      "CTX-RQ2"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ3-ANSWER",
+    "rq": "RQ3",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ3-DISTRIBUTION",
+    "rq": "RQ3",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ3-INTERPRETATION",
+    "rq": "RQ3",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ3-EXAMPLES",
+    "rq": "RQ3",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "item_ids": [
+      "LC0034-RQ3-001",
+      "LC0034-RQ3-007",
+      "LC0040-RQ3-001",
+      "LC0040-RQ3-002",
+      "LC0040-RQ3-003",
+      "LC0084-RQ3-001"
+    ],
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3",
+      "EX-LC0034-RQ3-001",
+      "EX-LC0034-RQ3-007",
+      "EX-LC0040-RQ3-001",
+      "EX-LC0040-RQ3-002",
+      "EX-LC0040-RQ3-003",
+      "EX-LC0084-RQ3-001"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ3-SEMANTIC",
+    "rq": "RQ3",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "item_ids": [
+      "LC0019-RQ3-001",
+      "LC0019-RQ3-002",
+      "LC0315-RQ3-001",
+      "LC0065-RQ3-001",
+      "LC0031-RQ3-001"
+    ],
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3",
+      "EX-LC0019-RQ3-001",
+      "EX-LC0019-RQ3-002",
+      "EX-LC0315-RQ3-001",
+      "EX-LC0065-RQ3-001",
+      "EX-LC0031-RQ3-001"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ3-BOUNDARY",
+    "rq": "RQ3",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ4-ANSWER",
+    "rq": "RQ4",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ4",
+      "SUM-RQ4"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ4-DISTRIBUTION",
+    "rq": "RQ4",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ4",
+      "SUM-RQ4"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ4-STRUCTURE",
+    "rq": "RQ4",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "item_ids": [
+      "LC0034-RQ4-004",
+      "LC0034-RQ4-005",
+      "LC0040-RQ4-003",
+      "LC0040-RQ4-004",
+      "LC0040-RQ4-005",
+      "LC0277-RQ4-001"
+    ],
+    "existing_claim_ids": [
+      "ANSWER-RQ4",
+      "SUM-RQ4",
+      "EX-LC0034-RQ4-004",
+      "EX-LC0034-RQ4-005",
+      "EX-LC0040-RQ4-003",
+      "EX-LC0040-RQ4-004",
+      "EX-LC0040-RQ4-005",
+      "EX-LC0277-RQ4-001"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ4-RUNTIME",
+    "rq": "RQ4",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "item_ids": [
+      "LC0315-RQ4-002",
+      "LC0315-RQ4-004",
+      "LC0110-RQ4-001",
+      "LC0065-RQ4-001"
+    ],
+    "existing_claim_ids": [
+      "ANSWER-RQ4",
+      "SUM-RQ4",
+      "EX-LC0315-RQ4-002",
+      "EX-LC0315-RQ4-004",
+      "EX-LC0110-RQ4-001",
+      "EX-LC0065-RQ4-001"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ4-BOUNDARY",
+    "rq": "RQ4",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ4",
+      "SUM-RQ4"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ5-ANSWER",
+    "rq": "RQ5",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ5",
+      "SUM-RQ5"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ5-DISTRIBUTION",
+    "rq": "RQ5",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ5",
+      "SUM-RQ5"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ5-STRUCTURAL",
+    "rq": "RQ5",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "item_ids": [
+      "LC0034-RQ5-001",
+      "LC0034-RQ5-002",
+      "LC0040-RQ5-001",
+      "LC0040-RQ5-002",
+      "LC0084-RQ5-001",
+      "LC0277-RQ5-001"
+    ],
+    "existing_claim_ids": [
+      "ANSWER-RQ5",
+      "SUM-RQ5",
+      "EX-LC0034-RQ5-001",
+      "EX-LC0034-RQ5-002",
+      "EX-LC0040-RQ5-001",
+      "EX-LC0040-RQ5-002",
+      "EX-LC0084-RQ5-001",
+      "EX-LC0277-RQ5-001"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ5-RUNTIME",
+    "rq": "RQ5",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "item_ids": [
+      "LC0065-RQ5-001",
+      "LC0075-RQ5-001",
+      "LC0075-RQ1-002",
+      "LC0031-RQ5-001"
+    ],
+    "existing_claim_ids": [
+      "ANSWER-RQ5",
+      "SUM-RQ5",
+      "EX-LC0065-RQ5-001",
+      "EX-LC0075-RQ5-001",
+      "EX-LC0075-RQ1-002",
+      "EX-LC0031-RQ5-001"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ5-BOUNDARY",
+    "rq": "RQ5",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "item_ids": [],
+    "existing_claim_ids": [
+      "ANSWER-RQ5",
+      "SUM-RQ5",
+      "CTX-RQ5"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ1-DIVERSITY",
+    "rq": "RQ1",
+    "epistemic_status": "SOURCE_SCOPED_EXAMPLES_WITH_EXPLICIT_LIMITATIONS",
+    "item_ids": [
+      "LC0046-RQ1-001",
+      "LC0333-RQ1-001",
+      "LC0333-RQ1-002"
+    ],
+    "existing_claim_ids": [
+      "SUM-RQ1",
+      "ANSWER-RQ1"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ2-DIVERSITY",
+    "rq": "RQ2",
+    "epistemic_status": "SOURCE_SCOPED_EXAMPLES_WITH_EXPLICIT_LIMITATIONS",
+    "item_ids": [
+      "LC0212-RQ2-001",
+      "LC0212-RQ1-009",
+      "LC0207-RQ2-001",
+      "LC0103-RQ2-001"
+    ],
+    "existing_claim_ids": [
+      "SUM-RQ2",
+      "ANSWER-RQ2"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ3-DIVERSITY",
+    "rq": "RQ3",
+    "epistemic_status": "SOURCE_SCOPED_EXAMPLES_WITH_EXPLICIT_LIMITATIONS",
+    "item_ids": [
+      "LC0275-RQ3-001",
+      "LC0330-RQ3-001",
+      "LC0330-RQ3-002"
+    ],
+    "existing_claim_ids": [
+      "SUM-RQ3",
+      "ANSWER-RQ3"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ4-DIVERSITY",
+    "rq": "RQ4",
+    "epistemic_status": "SOURCE_SCOPED_EXAMPLES_WITH_EXPLICIT_LIMITATIONS",
+    "item_ids": [
+      "LC0207-RQ4-001",
+      "LC0275-RQ4-006"
+    ],
+    "existing_claim_ids": [
+      "SUM-RQ4",
+      "ANSWER-RQ4"
+    ],
+    "scientific_decision_effect": "NONE"
+  },
+  {
+    "claim_id": "RQ5-DIVERSITY",
+    "rq": "RQ5",
+    "epistemic_status": "SOURCE_SCOPED_EXAMPLES_WITH_EXPLICIT_LIMITATIONS",
+    "item_ids": [
+      "LC0046-RQ5-001",
+      "LC0078-RQ1-001"
+    ],
+    "existing_claim_ids": [
+      "SUM-RQ5",
+      "ANSWER-RQ5",
+      "SUM-RQ1"
+    ],
+    "scientific_decision_effect": "NONE"
+  }
+]

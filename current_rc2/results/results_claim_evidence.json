@@ -1,0 +1,616 @@
+[
+  {
+    "claim_id": "RQ1-ANSWER",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ1",
+      "SUM-RQ1"
+    ],
+    "item_ids": [],
+    "rq": "RQ1",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ1-DISTRIBUTION",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ1",
+      "SUM-RQ1"
+    ],
+    "item_ids": [],
+    "rq": "RQ1",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ1-ARTIFACTS",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ1",
+      "SUM-RQ1"
+    ],
+    "item_ids": [],
+    "rq": "RQ1",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ1-EXAMPLES",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "existing_claim_ids": [
+      "ANSWER-RQ1",
+      "SUM-RQ1",
+      "EX-LC0025-RQ1-001",
+      "EX-LC0025-RQ1-002",
+      "EX-LC0079-RQ1-001",
+      "EX-LC0079-RQ1-002",
+      "EX-LC0110-RQ1-001",
+      "EX-LC0110-RQ1-002",
+      "EX-LC0291-RQ1-001"
+    ],
+    "item_ids": [
+      "LC0025-RQ1-001",
+      "LC0025-RQ1-002",
+      "LC0079-RQ1-001",
+      "LC0079-RQ1-002",
+      "LC0110-RQ1-001",
+      "LC0110-RQ1-002",
+      "LC0291-RQ1-001"
+    ],
+    "rq": "RQ1",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0025-RQ1-001": "PDF p. 5, Table III",
+      "LC0025-RQ1-002": "PDF p. 5, Table III",
+      "LC0079-RQ1-001": "PDF p. 14, Figure 9; pp. 15-19, Section 4.4",
+      "LC0079-RQ1-002": "PDF p. 14, Figure 9; pp. 15-19, Section 4.4",
+      "LC0110-RQ1-001": "PDF p. 10, Table III bug 1",
+      "LC0110-RQ1-002": "PDF p. 10, Table III bug 2",
+      "LC0291-RQ1-001": "PDF pp. 14-15 | Tables 3-4"
+    }
+  },
+  {
+    "claim_id": "RQ1-BOUNDARY",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ1",
+      "SUM-RQ1"
+    ],
+    "item_ids": [],
+    "rq": "RQ1",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ2-ANSWER",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2"
+    ],
+    "item_ids": [],
+    "rq": "RQ2",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ2-DISTRIBUTION",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2"
+    ],
+    "item_ids": [],
+    "rq": "RQ2",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ2-VERDICTS",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2",
+      "EX-LC0110-RQ2-001",
+      "EX-LC0110-RQ2-002",
+      "EX-LC0110-RQ2-003",
+      "EX-LC0175-RQ2-001",
+      "EX-LC0175-RQ2-002",
+      "EX-LC0214-RQ2-001",
+      "EX-LC0214-RQ2-002",
+      "EX-LC0258-RQ2-001",
+      "EX-LC0258-RQ2-002",
+      "EX-LC0219-RQ2-001"
+    ],
+    "item_ids": [
+      "LC0110-RQ2-001",
+      "LC0110-RQ2-002",
+      "LC0110-RQ2-003",
+      "LC0175-RQ2-001",
+      "LC0175-RQ2-002",
+      "LC0214-RQ2-001",
+      "LC0214-RQ2-002",
+      "LC0258-RQ2-001",
+      "LC0258-RQ2-002",
+      "LC0219-RQ2-001"
+    ],
+    "rq": "RQ2",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0110-RQ2-001": "PDF p. 8, Figure 11a",
+      "LC0110-RQ2-002": "PDF pp. 8-9, Figure 11b",
+      "LC0110-RQ2-003": "PDF pp. 5-6, Section III-C",
+      "LC0175-RQ2-001": "PDF pp. 3-4 | Algorithm 1",
+      "LC0175-RQ2-002": "PDF pp. 4-6 | Table I",
+      "LC0214-RQ2-001": "PDF pp. 4-7 | Testing",
+      "LC0214-RQ2-002": "PDF pp. 6-7 | Oracle",
+      "LC0219-RQ2-001": "PDF pp. 2-3 | Workflow",
+      "LC0258-RQ2-001": "PDF pp. 2-3 | SectionsII-III",
+      "LC0258-RQ2-002": "PDF pp. 2-3 | SectionII failure definitions"
+    }
+  },
+  {
+    "claim_id": "RQ2-STATIC-RUNTIME",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2",
+      "EX-LC0315-RQ2-001",
+      "EX-LC0315-RQ2-002",
+      "EX-LC0315-RQ2-003",
+      "EX-LC0065-RQ2-001",
+      "EX-LC0065-RQ2-002",
+      "EX-LC0277-RQ2-001",
+      "EX-LC0277-RQ2-002",
+      "EX-LC0277-RQ2-003",
+      "EX-LC0277-RQ2-004"
+    ],
+    "item_ids": [
+      "LC0315-RQ2-001",
+      "LC0315-RQ2-002",
+      "LC0315-RQ2-003",
+      "LC0065-RQ2-001",
+      "LC0065-RQ2-002",
+      "LC0277-RQ2-001",
+      "LC0277-RQ2-002",
+      "LC0277-RQ2-003",
+      "LC0277-RQ2-004"
+    ],
+    "rq": "RQ2",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0065-RQ2-001": "PDF pp. 4-6, Algorithm 1 and Section III.D",
+      "LC0065-RQ2-002": "PDF pp. 4-5, Algorithm 2 and Section III.A-C",
+      "LC0277-RQ2-001": "PDF pp. 10-11 | 6.1",
+      "LC0277-RQ2-002": "PDF pp. 11-13 | 6.2",
+      "LC0277-RQ2-003": "PDF pp. 8-10 | 4-6",
+      "LC0277-RQ2-004": "PDF pp. 11-12,18-19 | 6.2 / 8.3",
+      "LC0315-RQ2-001": "PDF pp. 18-23 | 7-8",
+      "LC0315-RQ2-002": "PDF pp. 19-20 | 7.3-7.4",
+      "LC0315-RQ2-003": "PDF pp. 23 | 8.2 / Theorem 8.1"
+    }
+  },
+  {
+    "claim_id": "RQ2-JOINT",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2"
+    ],
+    "item_ids": [],
+    "rq": "RQ2",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ2-BOUNDARY",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ2",
+      "SUM-RQ2",
+      "CTX-RQ2"
+    ],
+    "item_ids": [],
+    "rq": "RQ2",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ3-ANSWER",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3"
+    ],
+    "item_ids": [],
+    "rq": "RQ3",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ3-DISTRIBUTION",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3"
+    ],
+    "item_ids": [],
+    "rq": "RQ3",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ3-INTERPRETATION",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3"
+    ],
+    "item_ids": [],
+    "rq": "RQ3",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ3-EXAMPLES",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3",
+      "EX-LC0034-RQ3-001",
+      "EX-LC0034-RQ3-007",
+      "EX-LC0040-RQ3-001",
+      "EX-LC0040-RQ3-002",
+      "EX-LC0040-RQ3-003",
+      "EX-LC0084-RQ3-001"
+    ],
+    "item_ids": [
+      "LC0034-RQ3-001",
+      "LC0034-RQ3-007",
+      "LC0040-RQ3-001",
+      "LC0040-RQ3-002",
+      "LC0040-RQ3-003",
+      "LC0084-RQ3-001"
+    ],
+    "rq": "RQ3",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0034-RQ3-001": "PDF p. 6, Figure 2",
+      "LC0034-RQ3-007": "PDF p. 20, Appendix A",
+      "LC0040-RQ3-001": "PDF pp. 9-11, Section 4",
+      "LC0040-RQ3-002": "PDF pp. 10-12, Section 4",
+      "LC0040-RQ3-003": "PDF p. 16, Section 5",
+      "LC0084-RQ3-001": "PDF pp. 6-10, Section 5 Figures 4-7"
+    }
+  },
+  {
+    "claim_id": "RQ3-SEMANTIC",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3",
+      "EX-LC0019-RQ3-001",
+      "EX-LC0019-RQ3-002",
+      "EX-LC0315-RQ3-001",
+      "EX-LC0065-RQ3-001",
+      "EX-LC0031-RQ3-001"
+    ],
+    "item_ids": [
+      "LC0019-RQ3-001",
+      "LC0019-RQ3-002",
+      "LC0315-RQ3-001",
+      "LC0065-RQ3-001",
+      "LC0031-RQ3-001"
+    ],
+    "rq": "RQ3",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0019-RQ3-001": "PDF p. 5, Section 4",
+      "LC0019-RQ3-002": "PDF pp. 5-6, Section 5",
+      "LC0031-RQ3-001": "PDF p. 4, IV.C; p. 5, Figure 1",
+      "LC0065-RQ3-001": "PDF p. 4, Figure 2 and p. 10, Section V.D",
+      "LC0315-RQ3-001": "PDF pp. 11-23 | 4-8"
+    }
+  },
+  {
+    "claim_id": "RQ3-BOUNDARY",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ3",
+      "SUM-RQ3"
+    ],
+    "item_ids": [],
+    "rq": "RQ3",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ4-ANSWER",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ4",
+      "SUM-RQ4"
+    ],
+    "item_ids": [],
+    "rq": "RQ4",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ4-DISTRIBUTION",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ4",
+      "SUM-RQ4"
+    ],
+    "item_ids": [],
+    "rq": "RQ4",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ4-STRUCTURE",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "existing_claim_ids": [
+      "ANSWER-RQ4",
+      "SUM-RQ4",
+      "EX-LC0034-RQ4-004",
+      "EX-LC0034-RQ4-005",
+      "EX-LC0040-RQ4-003",
+      "EX-LC0040-RQ4-004",
+      "EX-LC0040-RQ4-005",
+      "EX-LC0277-RQ4-001"
+    ],
+    "item_ids": [
+      "LC0034-RQ4-004",
+      "LC0034-RQ4-005",
+      "LC0040-RQ4-003",
+      "LC0040-RQ4-004",
+      "LC0040-RQ4-005",
+      "LC0277-RQ4-001"
+    ],
+    "rq": "RQ4",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0034-RQ4-004": "PDF pp. 9-10, Section 4.4, Listing 1",
+      "LC0034-RQ4-005": "PDF pp. 9-10, Section 4.4, Listing 1",
+      "LC0040-RQ4-003": "PDF p. 9, Section 4",
+      "LC0040-RQ4-004": "PDF p. 10, Section 4",
+      "LC0040-RQ4-005": "PDF p. 11, Section 4",
+      "LC0277-RQ4-001": "PDF pp. 9 | 4-6"
+    }
+  },
+  {
+    "claim_id": "RQ4-RUNTIME",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "existing_claim_ids": [
+      "ANSWER-RQ4",
+      "SUM-RQ4",
+      "EX-LC0315-RQ4-002",
+      "EX-LC0315-RQ4-004",
+      "EX-LC0110-RQ4-001",
+      "EX-LC0065-RQ4-001"
+    ],
+    "item_ids": [
+      "LC0315-RQ4-002",
+      "LC0315-RQ4-004",
+      "LC0110-RQ4-001",
+      "LC0065-RQ4-001"
+    ],
+    "rq": "RQ4",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0065-RQ4-001": "PDF pp. 4, 6, Algorithm 1 and Section III.D",
+      "LC0110-RQ4-001": "PDF p. 8, Figure 11b",
+      "LC0315-RQ4-002": "PDF pp. 20 | 5 / 7 / 8",
+      "LC0315-RQ4-004": "PDF pp. 18,25 | 5 / 7 / 8"
+    }
+  },
+  {
+    "claim_id": "RQ4-BOUNDARY",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ4",
+      "SUM-RQ4"
+    ],
+    "item_ids": [],
+    "rq": "RQ4",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ5-ANSWER",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ5",
+      "SUM-RQ5"
+    ],
+    "item_ids": [],
+    "rq": "RQ5",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ5-DISTRIBUTION",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ5",
+      "SUM-RQ5"
+    ],
+    "item_ids": [],
+    "rq": "RQ5",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ5-STRUCTURAL",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "existing_claim_ids": [
+      "ANSWER-RQ5",
+      "SUM-RQ5",
+      "EX-LC0034-RQ5-001",
+      "EX-LC0034-RQ5-002",
+      "EX-LC0040-RQ5-001",
+      "EX-LC0040-RQ5-002",
+      "EX-LC0084-RQ5-001",
+      "EX-LC0277-RQ5-001"
+    ],
+    "item_ids": [
+      "LC0034-RQ5-001",
+      "LC0034-RQ5-002",
+      "LC0040-RQ5-001",
+      "LC0040-RQ5-002",
+      "LC0084-RQ5-001",
+      "LC0277-RQ5-001"
+    ],
+    "rq": "RQ5",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0034-RQ5-001": "PDF pp. 9-10, Section 4.4, Listing 1",
+      "LC0034-RQ5-002": "PDF pp. 9-10, Section 4.4, Listing 1",
+      "LC0040-RQ5-001": "PDF p. 9, Section 4",
+      "LC0040-RQ5-002": "PDF p. 10, Section 4",
+      "LC0084-RQ5-001": "PDF p. 10, class generation conditions",
+      "LC0277-RQ5-001": "PDF pp. 9 | Figure 4 Alloy facts"
+    }
+  },
+  {
+    "claim_id": "RQ5-RUNTIME",
+    "epistemic_status": "SOURCE_REPORTED_WITH_BOUNDED_REVIEW_INTERPRETATION",
+    "existing_claim_ids": [
+      "ANSWER-RQ5",
+      "SUM-RQ5",
+      "EX-LC0065-RQ5-001",
+      "EX-LC0075-RQ5-001",
+      "EX-LC0075-RQ1-002",
+      "EX-LC0031-RQ5-001"
+    ],
+    "item_ids": [
+      "LC0065-RQ5-001",
+      "LC0075-RQ5-001",
+      "LC0075-RQ1-002",
+      "LC0031-RQ5-001"
+    ],
+    "rq": "RQ5",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0031-RQ5-001": "PDF p. 4, IV.C; p. 5, Figure 1",
+      "LC0065-RQ5-001": "PDF pp. 4, 6, Algorithm 1 and Section III.D",
+      "LC0075-RQ1-002": "PDF p. 12, Listing 2",
+      "LC0075-RQ5-001": "PDF p. 12, Listing 2"
+    }
+  },
+  {
+    "claim_id": "RQ5-BOUNDARY",
+    "epistemic_status": "DESCRIPTIVE_REUSE_OF_APPROVED_SYNTHESIS",
+    "existing_claim_ids": [
+      "ANSWER-RQ5",
+      "SUM-RQ5",
+      "CTX-RQ5"
+    ],
+    "item_ids": [],
+    "rq": "RQ5",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {}
+  },
+  {
+    "claim_id": "RQ1-DIVERSITY",
+    "epistemic_status": "SOURCE_SCOPED_EXAMPLES_WITH_EXPLICIT_LIMITATIONS",
+    "existing_claim_ids": [
+      "SUM-RQ1",
+      "ANSWER-RQ1"
+    ],
+    "item_ids": [
+      "LC0046-RQ1-001",
+      "LC0333-RQ1-001",
+      "LC0333-RQ1-002"
+    ],
+    "rq": "RQ1",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0046-RQ1-001": "PDF pp. 4-5, Figure 2",
+      "LC0333-RQ1-001": "PDF pp. 3,9-10 | Table I / Tables IV-V",
+      "LC0333-RQ1-002": "PDF pp. 3,9-10 | Table I / Tables IV-V"
+    }
+  },
+  {
+    "claim_id": "RQ2-DIVERSITY",
+    "epistemic_status": "SOURCE_SCOPED_EXAMPLES_WITH_EXPLICIT_LIMITATIONS",
+    "existing_claim_ids": [
+      "SUM-RQ2",
+      "ANSWER-RQ2"
+    ],
+    "item_ids": [
+      "LC0212-RQ2-001",
+      "LC0212-RQ1-009",
+      "LC0207-RQ2-001",
+      "LC0103-RQ2-001"
+    ],
+    "rq": "RQ2",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0103-RQ2-001": "PDF pp. 5-8, Figures 4-9",
+      "LC0207-RQ2-001": "PDF pp. 9-19 | Assertion semantics",
+      "LC0212-RQ1-009": "PDF pp. 5 | Section IV.B and Figure 9",
+      "LC0212-RQ2-001": "PDF pp. 3-5 | Detectors"
+    }
+  },
+  {
+    "claim_id": "RQ3-DIVERSITY",
+    "epistemic_status": "SOURCE_SCOPED_EXAMPLES_WITH_EXPLICIT_LIMITATIONS",
+    "existing_claim_ids": [
+      "SUM-RQ3",
+      "ANSWER-RQ3"
+    ],
+    "item_ids": [
+      "LC0275-RQ3-001",
+      "LC0330-RQ3-001",
+      "LC0330-RQ3-002"
+    ],
+    "rq": "RQ3",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0275-RQ3-001": "PDF pp. 3-8 | IV-VI",
+      "LC0330-RQ3-001": "PDF pp. 2-3 | III-A",
+      "LC0330-RQ3-002": "PDF pp. 2-4 | III / Figure 1"
+    }
+  },
+  {
+    "claim_id": "RQ4-DIVERSITY",
+    "epistemic_status": "SOURCE_SCOPED_EXAMPLES_WITH_EXPLICIT_LIMITATIONS",
+    "existing_claim_ids": [
+      "SUM-RQ4",
+      "ANSWER-RQ4"
+    ],
+    "item_ids": [
+      "LC0207-RQ4-001",
+      "LC0275-RQ4-006"
+    ],
+    "rq": "RQ4",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0207-RQ4-001": "PDF pp. 9-10 | Definition 3.1",
+      "LC0275-RQ4-006": "PDF pp. 6 | IV-V / Figures 2-13"
+    }
+  },
+  {
+    "claim_id": "RQ5-DIVERSITY",
+    "epistemic_status": "SOURCE_SCOPED_EXAMPLES_WITH_EXPLICIT_LIMITATIONS",
+    "existing_claim_ids": [
+      "SUM-RQ5",
+      "ANSWER-RQ5",
+      "SUM-RQ1"
+    ],
+    "item_ids": [
+      "LC0046-RQ5-001",
+      "LC0078-RQ1-001"
+    ],
+    "rq": "RQ5",
+    "scientific_decision_effect": "NONE",
+    "source_locators": {
+      "LC0046-RQ5-001": "PDF pp. 4-5, Figure 2",
+      "LC0078-RQ1-001": "PDF pp. 2-4, Tables I-II and reproduction procedure"
+    }
+  }
+]

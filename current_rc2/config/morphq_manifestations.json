@@ -1,0 +1,34 @@
+{
+  "status": "AUTHOR_AUTHORIZED_PHASE_3_4_SCENARIO_A",
+  "activation_authorized": true,
+  "selection_changed": false,
+  "excluded_records": [],
+  "canonical": "LC0173",
+  "alternative": "LC0174",
+  "dois": {
+    "LC0173": "10.1145/3691621.3694959",
+    "LC0174": "10.1145/3695750.3695823"
+  },
+  "documentary_pdf_sha256": {
+    "LC0173": "be372b637f4e1b529399fd0da8cc71ddbef4e29cb5c347e6430602ff70738235",
+    "LC0174": "bb52d3a71bf97063409c4afb9c41ce3708315820aa2570605ebabaf0d788c909"
+  },
+  "basis": "Authors recognize two bibliographic manifestations of the same reported study. Canonical exact rows only; no classification union, transfer, eligibility exclusion, or independence inference for other groups.",
+  "item_suffixes": [
+    "RQ1-001",
+    "RQ2-001",
+    "RQ2-002",
+    "RQ4-001"
+  ],
+  "frozen_input_sha256": {
+    "data/bibliography/publications.csv": "b204a01e636e219df5258cf6a84cc71deaba7f6ae956d16aa5d3fcfecb6274ee",
+    "data/items.csv": "c1eda17d240ec33b3a2b78d79f242b62dae6f51969b4604cdbde4600262e58c6",
+    "data/scopes.csv": "1dd44977fc20f5b58f38be42b841829c9d9dca132fdbf3fd6adffe39948f891e",
+    "data/memberships.csv": "bfce855802cefe3d22f1193ec6820c045e54c94efaa0cd6486906d9d3bbe9cda",
+    "taxonomies/categories.csv": "dc8cbe3c151cf8bdba1d18d8a026b9e92e47bfb81ac18c475e8a969a1235b249",
+    "data/authorities.csv": "2c8d96311146abdfc64daa1ccdb08a5d3c7dfedb445eb8aacf6ca3d3caca7c39",
+    "data/provenance/input_hashes.json": "aca430e1718df461dcef553e18ff38b1cfa220566b0ea118b53ef58d9b8d526c",
+    "data/provenance/reference_totals.json": "f10457189385e9356faed24181018c58e472c001f54a68f6477307ffef8b5a64"
+  },
+  "view_version": "consolidated-v1"
+}

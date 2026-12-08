@@ -1,0 +1,11 @@
+{
+  "scientific_version": "1.1.2",
+  "editorial_projection": "e1",
+  "scientific_manifest_sha256": "2be37ba059e3b5c35c1128474c508796011cfcfc3224d2b1db2f18688a8c4966",
+  "files": {
+    "README.md": "4fd25ebb0993db84fdaba315b134a5f3943d062d3ee0c0d72f9bee24f4ae7dd3",
+    "p04_family_table.tex": "7c74abeac85324e62fdfe1a192cc4571a93d515dd7715011b27277f2577c82e5",
+    "render.py": "cf3ff0415c0a289fa500f755431568c0333d000d593e7ede149112380dc47c03",
+    "section.tex": "8d2a6eb4c36a27189aa582c245b106e77bf2bea3b3629e6959662ccb0bcb2799"
+  }
+}

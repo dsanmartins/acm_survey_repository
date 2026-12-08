@@ -1,0 +1,72 @@
+{
+  "status": "QCC_FIVE_RQ_RESULTS_AND_REPRODUCIBLE_TABLES_READY",
+  "timestamp_utc": "2026-11-05T00:17:41.023556+00:00",
+  "tables": {
+    "status": "PASS",
+    "generated_latex_tables": 7,
+    "category_rows": 71
+  },
+  "bibliography": {
+    "status": "PASS",
+    "selected_publications": 243,
+    "analytical_publications": 242,
+    "publications_with_rq_items": 240,
+    "bibtex_records": 24,
+    "citation_occurrences": 76,
+    "network_access": false,
+    "private_pdf_dependency": false
+  },
+  "tests_passed": 18,
+  "results_claim_groups": 27,
+  "scientific_inputs_unchanged": true,
+  "other_sections_unchanged": true,
+  "commands": [
+    {
+      "command": "make validate tables paper",
+      "validation": "PASS: 18 tests",
+      "table_generation": "PASS",
+      "initial_compilation": "FAILED: array package missing"
+    },
+    {
+      "command": "make paper",
+      "status": "PASS after adding the array package"
+    },
+    {
+      "command": "make paper",
+      "status": "PASS after final table placement refinement"
+    }
+  ],
+  "final_pdf_sha256": "4a740e70bb1f441bfb9ea2f40fcdbc581e97ce5cf87a3f467fcdf1261587b31f",
+  "final_compile_log_sha256": "ed6db777b25753bf13a4870475c506ad16c0c5462bc38c9ab19d553171b06bb7",
+  "results_generator_sha256": "f88d7063eae33eedbf5fb87dfd01d76fe55acf25478b30f2fbb60721461cd9cc",
+  "external_requests": 0,
+  "scientific_decisions_changed": 0,
+  "limitations": {
+    "resolved_or_approved_scopes": {
+      "RQ1": [
+        2033,
+        2455
+      ],
+      "RQ2": [
+        1353,
+        1353
+      ],
+      "RQ3": [
+        280,
+        394
+      ],
+      "RQ4": [
+        1116,
+        1116
+      ],
+      "RQ5": [
+        96,
+        188
+      ]
+    },
+    "rq5_unapplied_observability": 47,
+    "rq5_unapplied_pairing_provenance": 42,
+    "rq5_evidence_blocked": 3,
+    "undecided_pairing_links": 58
+  }
+}

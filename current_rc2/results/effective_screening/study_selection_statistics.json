@@ -1,0 +1,59 @@
+{
+  "amendment": "QCC-FT-1.1-ADD-01",
+  "assessed": 253,
+  "candidates": 343,
+  "duplicate_occurrences": 206,
+  "ft": {
+    "EXCLUDE": 10,
+    "INCLUDE": 243,
+    "NO_DECISION": 3,
+    "UNCERTAIN": 0
+  },
+  "fulltext_input": 256,
+  "held_ids": [
+    "LC0193"
+  ],
+  "historical_ft": {
+    "EXCLUDE": 9,
+    "INCLUDE": 243,
+    "NO_DECISION": 3,
+    "UNCERTAIN": 1
+  },
+  "inventory": 242,
+  "item_publications": 240,
+  "main_assessed": 241,
+  "main_ft": {
+    "EXCLUDE": 7,
+    "INCLUDE": 234,
+    "UNCERTAIN": 0
+  },
+  "no_item_ids": [
+    "LC0234",
+    "LC0299"
+  ],
+  "pilot": 12,
+  "primary_duplicates": 188,
+  "primary_occurrences": 508,
+  "primary_records": 320,
+  "resolution_event_id": "LC0297-E8-RESOLUTION-001",
+  "resolution_exclusion_code": "E8",
+  "resolution_paper_id": "LC0297",
+  "retrieval": {
+    "AVAILABLE": 253,
+    "BIBLIOGRAPHIC_ISSUE": 1,
+    "NOT_FOUND": 2
+  },
+  "retrieved_occurrences": 549,
+  "s4_additions": 23,
+  "s4_duplicates": 15,
+  "s4_occurrences": 41,
+  "s4_overlap": 3,
+  "s4_unique": 26,
+  "screening_authority": "RESEARCHER_AUTHORIZED_EFFECTIVE_LAYER",
+  "selected": 243,
+  "ta": {
+    "EXCLUDE": 87,
+    "INCLUDE": 255,
+    "UNCERTAIN": 1
+  }
+}

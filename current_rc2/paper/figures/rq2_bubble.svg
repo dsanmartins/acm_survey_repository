@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="428.398127pt" height="406.8pt" viewBox="0 0 428.398127 406.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>QCC Python scientific figures</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 406.8 
+L 428.398127 406.8 
+L 428.398127 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 237.76096 372.222 
+L 413.404193 372.222 
+L 413.404193 48.816 
+L 237.76096 48.816 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 237.76096 48.816 
+L 413.404193 48.816 
+L 413.404193 70.3764 
+L 237.76096 70.3764 
+z
+" clip-path="url(#p319d947bbf)" style="fill: #f0f4f6; stroke: #f0f4f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 237.76096 91.9368 
+L 413.404193 91.9368 
+L 413.404193 113.4972 
+L 237.76096 113.4972 
+z
+" clip-path="url(#p319d947bbf)" style="fill: #f0f4f6; stroke: #f0f4f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 237.76096 135.0576 
+L 413.404193 135.0576 
+L 413.404193 156.618 
+L 237.76096 156.618 
+z
+" clip-path="url(#p319d947bbf)" style="fill: #f0f4f6; stroke: #f0f4f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 237.76096 178.1784 
+L 413.404193 178.1784 
+L 413.404193 199.7388 
+L 237.76096 199.7388 
+z
+" clip-path="url(#p319d947bbf)" style="fill: #f0f4f6; stroke: #f0f4f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 237.76096 221.2992 
+L 413.404193 221.2992 
+L 413.404193 242.8596 
+L 237.76096 242.8596 
+z
+" clip-path="url(#p319d947bbf)" style="fill: #f0f4f6; stroke: #f0f4f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 237.76096 264.42 
+L 413.404193 264.42 
+L 413.404193 285.9804 
+L 237.76096 285.9804 
+z
+" clip-path="url(#p319d947bbf)" style="fill: #f0f4f6; stroke: #f0f4f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 237.76096 307.5408 
+L 413.404193 307.5408 
+L 413.404193 329.1012 
+L 237.76096 329.1012 
+z
+" clip-path="url(#p319d947bbf)" style="fill: #f0f4f6; stroke: #f0f4f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 237.76096 350.6616 
+L 413.404193 350.6616 
+L 413.404193 372.222 
+L 237.76096 372.222 
+z
+" clip-path="url(#p319d947bbf)" style="fill: #f0f4f6; stroke: #f0f4f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 257.077224 372.222 
+L 257.077224 48.816 
+" clip-path="url(#p319d947bbf)" style="fill: none; stroke: #d4dce1; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 301.998767 372.222 
+L 301.998767 48.816 
+" clip-path="url(#p319d947bbf)" style="fill: none; stroke: #d4dce1; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 346.920309 372.222 
+L 346.920309 48.816 
+" clip-path="url(#p319d947bbf)" style="fill: none; stroke: #d4dce1; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 391.841852 372.222 
+L 391.841852 48.816 
+" clip-path="url(#p319d947bbf)" style="fill: none; stroke: #d4dce1; stroke-width: 0.45; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_5"/>
+     <g id="text_1">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle" x="257.077224" y="384.48025" transform="rotate(-0 257.077224 384.48025)">Static</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_6"/>
+     <g id="text_2">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle" x="301.998767" y="384.48025" transform="rotate(-0 301.998767 384.48025)">Dynamic</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_7"/>
+     <g id="text_3">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle" x="346.920309" y="384.48025" transform="rotate(-0 346.920309 384.48025)">Hybrid</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle" x="391.841852" y="384.48025" transform="rotate(-0 391.841852 384.48025)">Formal</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9"/>
+     <g id="text_5">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="62.725325" transform="rotate(-0 231.76096 62.725325)">Static analysis and linting</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10"/>
+     <g id="text_6">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="84.285725" transform="rotate(-0 231.76096 84.285725)">Formal verification and symbolic reasoning</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'" transform="translate(92.003177 101.667654)">Assertion- and statistical-oracle-based</text>
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'" transform="translate(195.133314 111.276247)">validation</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12"/>
+     <g id="text_8">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="127.406525" transform="rotate(-0 231.76096 127.406525)">Relational and property-based testing</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'" transform="translate(93.114167 144.770941)">Test generation, selection, and guided</text>
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'" transform="translate(189.742281 154.414559)">exploration</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_14"/>
+     <g id="text_10">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="170.527325" transform="rotate(-0 231.76096 170.527325)">Mutation-based assessment</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_15"/>
+     <g id="text_11">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="192.087725" transform="rotate(-0 231.76096 192.087725)">Debugging and fault localization</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_16"/>
+     <g id="text_12">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="213.648125" transform="rotate(-0 231.76096 213.648125)">Model-based testing</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_17"/>
+     <g id="text_13">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="235.208525" transform="rotate(-0 231.76096 235.208525)">Dynamic analysis and monitoring</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_18"/>
+     <g id="text_14">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'" transform="translate(58.9887 252.572941)">Coverage adequacy criteria without generation</text>
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'" transform="translate(199.482007 262.216559)">feedback</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_19"/>
+     <g id="text_15">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="278.329325" transform="rotate(-0 231.76096 278.329325)">Input-state partition and selection criteria</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_20"/>
+     <g id="text_16">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="299.889725" transform="rotate(-0 231.76096 299.889725)">Learned noise-aware oracle support</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_21"/>
+     <g id="text_17">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="321.450125" transform="rotate(-0 231.76096 321.450125)">Source-to-model correspondence checking</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_22"/>
+     <g id="text_18">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="343.010525" transform="rotate(-0 231.76096 343.010525)">Bug reproduction and fix-validation workflow</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_23"/>
+     <g id="text_19">
+      <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: end" x="231.76096" y="364.570925" transform="rotate(-0 231.76096 364.570925)">Truth-table component functionality validation</text>
+     </g>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0001-DYNAMIC">
+    <defs>
+     <path id="m672d8fe416" d="M 0 1.5 
+C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066 
+C 1.341951 0.77937 1.5 0.397805 1.5 0 
+C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066 
+C 0.77937 -1.341951 0.397805 -1.5 0 -1.5 
+C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066 
+C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0 
+C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066 
+C -0.77937 1.341951 -0.397805 1.5 0 1.5 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="301.998767" y="59.5962" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0001-FORMAL">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="391.841852" y="59.5962" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0001-STATIC">
+    <defs>
+     <path id="m46f0983839" d="M 0 10.173495 
+C 2.698042 10.173495 5.285943 9.101551 7.193747 7.193747 
+C 9.101551 5.285943 10.173495 2.698042 10.173495 0 
+C 10.173495 -2.698042 9.101551 -5.285943 7.193747 -7.193747 
+C 5.285943 -9.101551 2.698042 -10.173495 0 -10.173495 
+C -2.698042 -10.173495 -5.285943 -9.101551 -7.193747 -7.193747 
+C -9.101551 -5.285943 -10.173495 -2.698042 -10.173495 0 
+C -10.173495 2.698042 -9.101551 5.285943 -7.193747 7.193747 
+C -5.285943 9.101551 -2.698042 10.173495 0 10.173495 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m46f0983839" x="257.077224" y="59.5962" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0002-DYNAMIC">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="301.998767" y="81.1566" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0002-FORMAL">
+    <defs>
+     <path id="m6434ee9bc2" d="M 0 7.193747 
+C 1.907804 7.193747 3.737726 6.435769 5.086747 5.086747 
+C 6.435769 3.737726 7.193747 1.907804 7.193747 0 
+C 7.193747 -1.907804 6.435769 -3.737726 5.086747 -5.086747 
+C 3.737726 -6.435769 1.907804 -7.193747 0 -7.193747 
+C -1.907804 -7.193747 -3.737726 -6.435769 -5.086747 -5.086747 
+C -6.435769 -3.737726 -7.193747 -1.907804 -7.193747 0 
+C -7.193747 1.907804 -6.435769 3.737726 -5.086747 5.086747 
+C -3.737726 6.435769 -1.907804 7.193747 0 7.193747 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m6434ee9bc2" x="391.841852" y="81.1566" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0002-HYBRID">
+    <defs>
+     <path id="ma628fb1538" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#ma628fb1538" x="346.920309" y="81.1566" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0003-DYNAMIC">
+    <defs>
+     <path id="m769947a89a" d="M 0 10.920165 
+C 2.896062 10.920165 5.673898 9.769547 7.721723 7.721723 
+C 9.769547 5.673898 10.920165 2.896062 10.920165 0 
+C 10.920165 -2.896062 9.769547 -5.673898 7.721723 -7.721723 
+C 5.673898 -9.769547 2.896062 -10.920165 0 -10.920165 
+C -2.896062 -10.920165 -5.673898 -9.769547 -7.721723 -7.721723 
+C -9.769547 -5.673898 -10.920165 -2.896062 -10.920165 0 
+C -10.920165 2.896062 -9.769547 5.673898 -7.721723 7.721723 
+C -5.673898 9.769547 -2.896062 10.920165 0 10.920165 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m769947a89a" x="301.998767" y="102.717" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0003-FORMAL">
+    <defs>
+     <path id="m2404e0445d" d="M 0 2.12132 
+C 0.562581 2.12132 1.102195 1.897805 1.5 1.5 
+C 1.897805 1.102195 2.12132 0.562581 2.12132 0 
+C 2.12132 -0.562581 1.897805 -1.102195 1.5 -1.5 
+C 1.102195 -1.897805 0.562581 -2.12132 0 -2.12132 
+C -0.562581 -2.12132 -1.102195 -1.897805 -1.5 -1.5 
+C -1.897805 -1.102195 -2.12132 -0.562581 -2.12132 0 
+C -2.12132 0.562581 -1.897805 1.102195 -1.5 1.5 
+C -1.102195 1.897805 -0.562581 2.12132 0 2.12132 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m2404e0445d" x="391.841852" y="102.717" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0003-HYBRID">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="346.920309" y="102.717" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0004-DYNAMIC">
+    <defs>
+     <path id="m8f3b670165" d="M 0 8.485281 
+C 2.250323 8.485281 4.408781 7.591219 6 6 
+C 7.591219 4.408781 8.485281 2.250323 8.485281 0 
+C 8.485281 -2.250323 7.591219 -4.408781 6 -6 
+C 4.408781 -7.591219 2.250323 -8.485281 0 -8.485281 
+C -2.250323 -8.485281 -4.408781 -7.591219 -6 -6 
+C -7.591219 -4.408781 -8.485281 -2.250323 -8.485281 0 
+C -8.485281 2.250323 -7.591219 4.408781 -6 6 
+C -4.408781 7.591219 -2.250323 8.485281 0 8.485281 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m8f3b670165" x="301.998767" y="124.2774" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0005-DYNAMIC">
+    <defs>
+     <path id="mbfab57851f" d="M 0 9.604686 
+C 2.547193 9.604686 4.990402 8.592676 6.791539 6.791539 
+C 8.592676 4.990402 9.604686 2.547193 9.604686 0 
+C 9.604686 -2.547193 8.592676 -4.990402 6.791539 -6.791539 
+C 4.990402 -8.592676 2.547193 -9.604686 0 -9.604686 
+C -2.547193 -9.604686 -4.990402 -8.592676 -6.791539 -6.791539 
+C -8.592676 -4.990402 -9.604686 -2.547193 -9.604686 0 
+C -9.604686 2.547193 -8.592676 4.990402 -6.791539 6.791539 
+C -4.990402 8.592676 -2.547193 9.604686 0 9.604686 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#mbfab57851f" x="301.998767" y="145.8378" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0005-FORMAL">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="391.841852" y="145.8378" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0005-STATIC">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="257.077224" y="145.8378" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0006-DYNAMIC">
+    <defs>
+     <path id="m297690d2d0" d="M 0 7.035624 
+C 1.865869 7.035624 3.655568 6.294306 4.974937 4.974937 
+C 6.294306 3.655568 7.035624 1.865869 7.035624 0 
+C 7.035624 -1.865869 6.294306 -3.655568 4.974937 -4.974937 
+C 3.655568 -6.294306 1.865869 -7.035624 0 -7.035624 
+C -1.865869 -7.035624 -3.655568 -6.294306 -4.974937 -4.974937 
+C -6.294306 -3.655568 -7.035624 -1.865869 -7.035624 0 
+C -7.035624 1.865869 -6.294306 3.655568 -4.974937 4.974937 
+C -3.655568 6.294306 -1.865869 7.035624 0 7.035624 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m297690d2d0" x="301.998767" y="167.3982" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0007-DYNAMIC">
+    <defs>
+     <path id="mc6f0a391c1" d="M 0 6 
+C 1.591219 6 3.117479 5.367802 4.242641 4.242641 
+C 5.367802 3.117479 6 1.591219 6 0 
+C 6 -1.591219 5.367802 -3.117479 4.242641 -4.242641 
+C 3.117479 -5.367802 1.591219 -6 0 -6 
+C -1.591219 -6 -3.117479 -5.367802 -4.242641 -4.242641 
+C -5.367802 -3.117479 -6 -1.591219 -6 0 
+C -6 1.591219 -5.367802 3.117479 -4.242641 4.242641 
+C -3.117479 5.367802 -1.591219 6 0 6 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#mc6f0a391c1" x="301.998767" y="188.9586" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0007-HYBRID">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="346.920309" y="188.9586" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0007-STATIC">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="257.077224" y="188.9586" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0008-DYNAMIC">
+    <defs>
+     <path id="mdba8d5abdd" d="M 0 2.598076 
+C 0.689018 2.598076 1.349908 2.324327 1.837117 1.837117 
+C 2.324327 1.349908 2.598076 0.689018 2.598076 0 
+C 2.598076 -0.689018 2.324327 -1.349908 1.837117 -1.837117 
+C 1.349908 -2.324327 0.689018 -2.598076 0 -2.598076 
+C -0.689018 -2.598076 -1.349908 -2.324327 -1.837117 -1.837117 
+C -2.324327 -1.349908 -2.598076 -0.689018 -2.598076 0 
+C -2.598076 0.689018 -2.324327 1.349908 -1.837117 1.837117 
+C -1.349908 2.324327 -0.689018 2.598076 0 2.598076 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#mdba8d5abdd" x="301.998767" y="210.519" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0008-FORMAL">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="391.841852" y="210.519" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0008-STATIC">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="257.077224" y="210.519" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0009-DYNAMIC">
+    <defs>
+     <path id="m6f8a8807cf" d="M 0 5.612486 
+C 1.488449 5.612486 2.916135 5.021119 3.968627 3.968627 
+C 5.021119 2.916135 5.612486 1.488449 5.612486 0 
+C 5.612486 -1.488449 5.021119 -2.916135 3.968627 -3.968627 
+C 2.916135 -5.021119 1.488449 -5.612486 0 -5.612486 
+C -1.488449 -5.612486 -2.916135 -5.021119 -3.968627 -3.968627 
+C -5.021119 -2.916135 -5.612486 -1.488449 -5.612486 0 
+C -5.612486 1.488449 -5.021119 2.916135 -3.968627 3.968627 
+C -2.916135 5.021119 -1.488449 5.612486 0 5.612486 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m6f8a8807cf" x="301.998767" y="232.0794" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0015-DYNAMIC">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m2404e0445d" x="301.998767" y="253.6398" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0015-HYBRID">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="346.920309" y="253.6398" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0016-DYNAMIC">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="301.998767" y="275.2002" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0017-DYNAMIC">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m2404e0445d" x="301.998767" y="296.7606" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0018-STATIC">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m2404e0445d" x="257.077224" y="318.321" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0019-DYNAMIC">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="301.998767" y="339.8814" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="cell-SYN-RQ2-C0020-DYNAMIC">
+    <g clip-path="url(#p319d947bbf)">
+     <use xlink:href="#m672d8fe416" x="301.998767" y="361.4418" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="count-SYN-RQ2-C0001-DYNAMIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="307.998767" y="61.675979" transform="rotate(-0 307.998767 61.675979)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0001-FORMAL">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="397.841852" y="61.675979" transform="rotate(-0 397.841852 61.675979)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0001-STATIC">
+    <text style="font-weight: 700; font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle; fill: #ffffff" x="257.077224" y="61.675979" transform="rotate(-0 257.077224 61.675979)">46</text>
+   </g>
+   <g id="count-SYN-RQ2-C0002-DYNAMIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="307.998767" y="83.236379" transform="rotate(-0 307.998767 83.236379)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0002-FORMAL">
+    <text style="font-weight: 700; font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle; fill: #ffffff" x="391.841852" y="83.236379" transform="rotate(-0 391.841852 83.236379)">23</text>
+   </g>
+   <g id="count-SYN-RQ2-C0002-HYBRID">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="352.920309" y="83.236379" transform="rotate(-0 352.920309 83.236379)">4</text>
+   </g>
+   <g id="count-SYN-RQ2-C0003-DYNAMIC">
+    <text style="font-weight: 700; font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle; fill: #ffffff" x="301.998767" y="104.796779" transform="rotate(-0 301.998767 104.796779)">53</text>
+   </g>
+   <g id="count-SYN-RQ2-C0003-FORMAL">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="397.841852" y="104.796779" transform="rotate(-0 397.841852 104.796779)">2</text>
+   </g>
+   <g id="count-SYN-RQ2-C0003-HYBRID">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="352.920309" y="104.796779" transform="rotate(-0 352.920309 104.796779)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0004-DYNAMIC">
+    <text style="font-weight: 700; font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle; fill: #ffffff" x="301.998767" y="126.357179" transform="rotate(-0 301.998767 126.357179)">32</text>
+   </g>
+   <g id="count-SYN-RQ2-C0005-DYNAMIC">
+    <text style="font-weight: 700; font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle; fill: #ffffff" x="301.998767" y="147.917579" transform="rotate(-0 301.998767 147.917579)">41</text>
+   </g>
+   <g id="count-SYN-RQ2-C0005-FORMAL">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="397.841852" y="147.917579" transform="rotate(-0 397.841852 147.917579)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0005-STATIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="263.077224" y="147.917579" transform="rotate(-0 263.077224 147.917579)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0006-DYNAMIC">
+    <text style="font-weight: 700; font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle; fill: #ffffff" x="301.998767" y="169.477979" transform="rotate(-0 301.998767 169.477979)">22</text>
+   </g>
+   <g id="count-SYN-RQ2-C0007-DYNAMIC">
+    <text style="font-weight: 700; font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle; fill: #ffffff" x="301.998767" y="191.038379" transform="rotate(-0 301.998767 191.038379)">16</text>
+   </g>
+   <g id="count-SYN-RQ2-C0007-HYBRID">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="352.920309" y="191.038379" transform="rotate(-0 352.920309 191.038379)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0007-STATIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="263.077224" y="191.038379" transform="rotate(-0 263.077224 191.038379)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0008-DYNAMIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="307.998767" y="212.598779" transform="rotate(-0 307.998767 212.598779)">3</text>
+   </g>
+   <g id="count-SYN-RQ2-C0008-FORMAL">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="397.841852" y="212.598779" transform="rotate(-0 397.841852 212.598779)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0008-STATIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="263.077224" y="212.598779" transform="rotate(-0 263.077224 212.598779)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0009-DYNAMIC">
+    <text style="font-weight: 700; font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: middle; fill: #ffffff" x="301.998767" y="234.159179" transform="rotate(-0 301.998767 234.159179)">14</text>
+   </g>
+   <g id="count-SYN-RQ2-C0015-DYNAMIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="307.998767" y="255.719579" transform="rotate(-0 307.998767 255.719579)">2</text>
+   </g>
+   <g id="count-SYN-RQ2-C0015-HYBRID">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="352.920309" y="255.719579" transform="rotate(-0 352.920309 255.719579)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0016-DYNAMIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="307.998767" y="277.279979" transform="rotate(-0 307.998767 277.279979)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0017-DYNAMIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="307.998767" y="298.840379" transform="rotate(-0 307.998767 298.840379)">2</text>
+   </g>
+   <g id="count-SYN-RQ2-C0018-STATIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="263.077224" y="320.400779" transform="rotate(-0 263.077224 320.400779)">2</text>
+   </g>
+   <g id="count-SYN-RQ2-C0019-DYNAMIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="307.998767" y="341.961179" transform="rotate(-0 307.998767 341.961179)">1</text>
+   </g>
+   <g id="count-SYN-RQ2-C0020-DYNAMIC">
+    <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="307.998767" y="363.521579" transform="rotate(-0 307.998767 363.521579)">1</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="PathCollection_1">
+    <g>
+     <use xlink:href="#m672d8fe416" x="257.467274" y="16.0686" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m8ee245e361" d="M 0 4.743416 
+C 1.257969 4.743416 2.464584 4.24362 3.354102 3.354102 
+C 4.24362 2.464584 4.743416 1.257969 4.743416 0 
+C 4.743416 -1.257969 4.24362 -2.464584 3.354102 -3.354102 
+C 2.464584 -4.24362 1.257969 -4.743416 0 -4.743416 
+C -1.257969 -4.743416 -2.464584 -4.24362 -3.354102 -3.354102 
+C -4.24362 -2.464584 -4.743416 -1.257969 -4.743416 0 
+C -4.743416 1.257969 -4.24362 2.464584 -3.354102 3.354102 
+C -2.464584 4.24362 -1.257969 4.743416 0 4.743416 
+z
+"/>
+    </defs>
+    <g>
+     <use xlink:href="#m8ee245e361" x="301.378082" y="16.0686" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m5fd729597d" d="M 0 7.5 
+C 1.989023 7.5 3.896849 6.709753 5.303301 5.303301 
+C 6.709753 3.896849 7.5 1.989023 7.5 0 
+C 7.5 -1.989023 6.709753 -3.896849 5.303301 -5.303301 
+C 3.896849 -6.709753 1.989023 -7.5 0 -7.5 
+C -1.989023 -7.5 -3.896849 -6.709753 -5.303301 -5.303301 
+C -6.709753 -3.896849 -7.5 -1.989023 -7.5 0 
+C -7.5 1.989023 -6.709753 3.896849 -5.303301 5.303301 
+C -3.896849 6.709753 -1.989023 7.5 0 7.5 
+z
+"/>
+    </defs>
+    <g>
+     <use xlink:href="#m5fd729597d" x="345.28889" y="16.0686" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m2be76206a0" d="M 0 10.606602 
+C 2.812904 10.606602 5.510977 9.489023 7.5 7.5 
+C 9.489023 5.510977 10.606602 2.812904 10.606602 0 
+C 10.606602 -2.812904 9.489023 -5.510977 7.5 -7.5 
+C 5.510977 -9.489023 2.812904 -10.606602 0 -10.606602 
+C -2.812904 -10.606602 -5.510977 -9.489023 -7.5 -7.5 
+C -9.489023 -5.510977 -10.606602 -2.812904 -10.606602 0 
+C -10.606602 2.812904 -9.489023 5.510977 -7.5 7.5 
+C -5.510977 9.489023 -2.812904 10.606602 0 10.606602 
+z
+"/>
+    </defs>
+    <g>
+     <use xlink:href="#m2be76206a0" x="389.199698" y="16.0686" style="fill: #166781"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.970112px; font-family: 'QCC Libertine'; text-anchor: middle" x="257.467274" y="38.631489" transform="rotate(-0 257.467274 38.631489)">1</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.970112px; font-family: 'QCC Libertine'; text-anchor: middle" x="301.378082" y="38.631489" transform="rotate(-0 301.378082 38.631489)">10</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.970112px; font-family: 'QCC Libertine'; text-anchor: middle" x="345.28889" y="38.631489" transform="rotate(-0 345.28889 38.631489)">25</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.970112px; font-family: 'QCC Libertine'; text-anchor: middle" x="389.199698" y="38.631489" transform="rotate(-0 389.199698 38.631489)">50</text>
+   </g>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 8.966376px; font-family: 'QCC Libertine'; text-anchor: start; fill: #182c38" x="10.709953" y="17.24185" transform="rotate(-0 10.709953 17.24185)">Distinct publication records per cell</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p319d947bbf">
+   <rect x="237.76096" y="48.816" width="175.643232" height="323.406"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,30 @@
+% Phase 8C editorial comparison; quantitative scientific tables are unchanged.
+\begin{table}[!htbp]
+\normalsize
+\caption{Selected comparators: purposes, analytical results, and relationship to the present survey}
+\label{tab:related-surveys}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.03}
+\begin{lrbox}{\qccbox}\begin{minipage}{\linewidth}
+\begin{tabularx}{\linewidth}{@{}>{\hsize=.72\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=.96\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.12\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.20\hsize\linewidth=\hsize\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Study} & \textbf{Purpose / unit} & \textbf{Evidence / result} & \textbf{Complementarity} \\
+\midrule
+QSE reviews\newline\cite{LC0299,Dwivedi2024,LC0061} & Research topics and lifecycle practices & Field mapping, development practices, tools, quality assurance and NISQ challenges & Engineering landscape; our synthesis relates individual assessments to their information and verdict scope \\[3pt]
+Testing surveys\newline\cite{LC0058,LC0252,LC0060} & Testing/validation families and workflows & Coverage, assertions, formal and relational methods; oracle and compilation concerns & Technique capabilities and limits; we connect these with problem provenance and represented information \\[3pt]
+\citeauthor{PaltenghiPradel2024Survey}\newline(\citeyear{PaltenghiPradel2024Survey}) & Testing and analysis of programs and platforms & Representations, checkable properties, oracles, guarantees, preservation and benchmarks & Already relates mechanisms and limits; we examine claim-specific evidence and open model-level obligations \\[3pt]
+\citeauthor{LC0161}\newline(\citeyear{LC0161}) & Bug patterns, testing and debugging & Benchmarks, reported evaluations, limitations and interactive debugging examples & Prior practical and methodological guidance; we compare evidence and open obligations for particular claims \\[3pt]
+\citeauthor{Li2026Methodological}\newline(\citeyear{Li2026Methodological}) & Design/reporting of empirical program testing & 59 studies; ten questions on subjects, oracles, evaluation, configuration and tools & Explicit methodological guidance; this survey also examines structural/formal and software-stack assessment claims \\[3pt]
+\citeauthor{MaciaOriol2026Quality}\newline(\citeyear{MaciaOriol2026Quality}) & Quality requirements and attribute mapping & 19 requirements from 16 publications; ISO/IEC 25010:2023 mapping & Requirement consolidation; our analysis examines the support and limits of a particular assessment \\[3pt]
+\citeauthor{Hacaloglu2026Size}\newline(\citeyear{Hacaloglu2026Size}) & Software size: measures, constructs and purposes & 16 studies; abstraction levels, classical adaptations and validation gaps & Measurement synthesis; our comparison spans numerical and nonnumerical criteria and their warranted conclusions \\[3pt]
+\citeauthor{Serrano2022Components}\newline(\citeyear{Serrano2022Components}) & Software components and platform requirements & Technology review and ISO/IEC 25010:2011-framed preliminary appraisal & Product/platform characterization; we distinguish criterion application from verdict support \\[3pt]
+\citeauthor{Dolcetti2026Static}\newline(\citeyear{Dolcetti2026Static}) & Semantic analysis, linters and research agenda & Guarantee/adoption trade-offs; programmatic proposals, without a feasibility study & Already contrasts guarantees; the synthesis relates such obligations to structural and observational assessment \\[3pt]
+\bottomrule
+\end{tabularx}
+\par\smallskip{\small\raggedright Grouped rows summarize complementary emphases, not identical coverage. Positive source accounts, not coverage scores or a claim of exhaustive comparator discovery. Recent contextual sources are used for positioning and do not extend the historical 243-publication cohort. Different populations, questions, and analytical units preclude interpreting study counts as comparative quality scores.\par}
+\end{minipage}\end{lrbox}
+\typeout{QCC-TABLE-1-WIDTH=\the\wd\qccbox}
+\typeout{QCC-TABLE-1-HEIGHT=\the\ht\qccbox}
+\typeout{QCC-TABLE-1-DEPTH=\the\dp\qccbox}
+\usebox{\qccbox}
+\end{table}

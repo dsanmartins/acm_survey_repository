@@ -1,0 +1,9 @@
+# Complementary B+D v1.1.2 — P04 canonical adoption
+
+Four existing P04 cases receive approved RQ1 phenomenon-family memberships: CASE-01 and CASE-04 use C0026; CASE-05 and CASE-07 use C0029. The exact canonical version is SA01-staging-definition-1. The communicated coauthor authorization dated December 4, 2026 is preserved verbatim in approval_receipt.json; no individual signatures or votes are asserted. canonical_adoption.json records execution separately from the original approval receipt's pre-execution flags.
+
+rq1_family_memberships.csv is the effective four-row membership relation. p04_case_status.csv retains all seven existing case identifiers: CASE-06 is pending with no approved family; CASE-02 and CASE-03 remain contextual. The unchanged p04_rq1_mappings.csv is a predecessor input snapshot, not the effective membership relation. Historical v1 records are preserved; equivalence between v1 and the canonical definitions is NOT asserted. This is prospective adoption of the precisely approved canonical definitions.
+
+243 historical publications plus seven complementary publications comprise 250 bibliographic records, not 250 independent experiments. Historical counts and memberships do not change. The nine reserved RQ2–RQ4 codings, contextual C02, and absence of additional implemented RQ5 checkers remain unchanged. Source dependencies P01/P02, P03/P08/LC0142 and P06/SEKE 2023 remain as documented in section.tex. No additional case items or axes are approved.
+
+Run `python3 -B validate.py` for bounded version checks. The new manifest binds this version and pins its predecessor without changing any historical seal. render_p04_table.py renders the P04 table from the effective case registry; its default output is stdout. Global legacy gates remain BLOCKED; passing this validator is not global certification or release permission.

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="356.4pt" viewBox="0 0 468 356.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>QCC Phase 3D Python renderer</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 356.4 
+L 468 356.4 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 9.36 219.24 
+L 158.4 219.24 
+Q 161.64 219.24 161.64 216 
+L 161.64 53.28 
+Q 161.64 50.04 158.4 50.04 
+L 9.36 50.04 
+Q 6.12 50.04 6.12 53.28 
+L 6.12 216 
+Q 6.12 219.24 9.36 219.24 
+z
+" clip-path="url(#p040e5e7ddd)" style="fill: #edf5fa; stroke: #7294aa; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 179.28 219.24 
+L 457.2 219.24 
+Q 460.44 219.24 460.44 216 
+L 460.44 53.28 
+Q 460.44 50.04 457.2 50.04 
+L 179.28 50.04 
+Q 176.04 50.04 176.04 53.28 
+L 176.04 216 
+Q 176.04 219.24 179.28 219.24 
+z
+" clip-path="url(#p040e5e7ddd)" style="fill: #f0f5ef; stroke: #7294aa; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 9.36 332.28 
+L 457.2 332.28 
+Q 460.44 332.28 460.44 329.04 
+L 460.44 275.76 
+Q 460.44 272.52 457.2 272.52 
+L 9.36 272.52 
+Q 6.12 272.52 6.12 275.76 
+L 6.12 329.04 
+Q 6.12 332.28 9.36 332.28 
+z
+" clip-path="url(#p040e5e7ddd)" style="fill: #fff3df; stroke-dasharray: 3.2,1.6; stroke-dashoffset: 0; stroke: #b77b25; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="7.2" y="15.218203" transform="rotate(-0 7.2 15.218203)">Reading one publication through five evidence lenses</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="7.2" y="34.882453" transform="rotate(-0 7.2 34.882453)">Two different targets within one publication (LC0110)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="15.84" y="70.050328" transform="rotate(-0 15.84 70.050328)">RQ1  Reported defect</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(15.84 92.482453)">Compiler / software stack</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(15.84 103.94441)">Incorrect commutation</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(15.84 115.406367)">analysis</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(15.84 145.762453)">Source report:</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(15.84 157.22441)">Table III, bug 1</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(15.84 185.362453)">A defect-to-assessment link</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(15.84 196.82441)">is not established by this</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(15.84 208.286367)">source-scoped comparison.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="185.76" y="70.050328" transform="rotate(-0 185.76 70.050328)">Reported simulator assessment</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="185.76" y="92.482453" transform="rotate(-0 185.76 92.482453)">RQ3  Outcome categories and distribution vectors</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(185.76 119.842453)">RQ4  Goodness-of-fit to a reference distribution</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(185.76 131.30441)">          under the test's assumptions</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(185.76 155.842453)">RQ2  Chi-square test; 1,024 sampled outcomes</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(185.76 167.30441)">          Rejection threshold p &lt; 0.01</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(185.76 194.002453)">Reject / fail to reject does not establish</text>
+    <text style="font-weight: 700; font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(185.76 205.541754)">general simulator correctness.</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="7.2" y="240.082453" transform="rotate(-0 7.2 240.082453)">Same-publication co-occurrence is not an established defect-to-test link.</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="7.2" y="269.490328" transform="rotate(-0 7.2 269.490328)">RQ5  Prospective model-level evaluation</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(15.84 289.762453)">Specify semantics and required observations; implement the proposed check;</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(15.84 301.22441)">evaluate it using independently justified reference judgments and faults.</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="15.84" y="321.442453" transform="rotate(-0 15.84 321.442453)">Author interpretation: no new checker or observed verdict.</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="7.2" y="348.802453" transform="rotate(-0 7.2 348.802453)">Solid: source-scoped records and limits. Dashed: prospective evaluation.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p040e5e7ddd">
+   <rect x="0" y="0" width="468" height="356.4"/>
+  </clipPath>
+ </defs>
+</svg>

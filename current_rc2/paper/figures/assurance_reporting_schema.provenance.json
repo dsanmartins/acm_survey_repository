@@ -1,0 +1,55 @@
+{
+  "purpose": "Editorial field-4 label alignment; no scientific computation",
+  "script_sha256": "f741aea17e1f8e27963ac80b5ca313ca91629183c3a23c383216cb00908ac651",
+  "figure_inches": [
+    8.7,
+    3.12
+  ],
+  "groups": [
+    [
+      "WHAT IS CHECKED?",
+      [
+        "1  Target artifact and property",
+        "2  Available representation",
+        "3  Required information / observations"
+      ]
+    ],
+    [
+      "HOW IS IT ASSESSED?",
+      [
+        "4  Assessment mechanism",
+        "5  Assumptions and premises"
+      ]
+    ],
+    [
+      "WHAT FOLLOWS?",
+      [
+        "6  Supported verdict",
+        "7  Limits of the conclusion"
+      ]
+    ]
+  ],
+  "example_lines": [
+    [
+      "Software-stack simulator;",
+      "exact reference distribution",
+      "and 1,024 sampled outcomes"
+    ],
+    [
+      "One-sample chi-square",
+      "goodness-of-fit test;",
+      "rejection threshold p < 0.01"
+    ],
+    [
+      "Possible: reject or fail to reject.",
+      "Failure to reject is not proof",
+      "of overall simulator correctness"
+    ]
+  ],
+  "matplotlib": "3.10.8",
+  "outputs": {
+    "assurance_reporting_schema.pdf": "ceb670712bfce764fa85a365a4299af45c9835baa0ebf0433d2c4164e2d43f2d",
+    "assurance_reporting_schema.png": "540d70372ce8ddc5943f1a068c22cfb8f341bef72783d794f5af31cc9afa06aa",
+    "assurance_reporting_schema.svg": "9a57a3a6bb52ceedb28805855e9e301adafeb4baadfdf8b9d7e150708fbf5ac6"
+  }
+}

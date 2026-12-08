@@ -1,0 +1,14 @@
+% RC1 PDF metadata only. Printed affiliations remain the approved e5 text.
+% hyperxmp 5.13 infers a contact region from a later affiliation when the
+% corresponding author's own address has no state. Do not infer a new region.
+% Clear that field after automatic acmart parsing, before XMP serialization.
+\makeatletter
+\@ifundefined{hyxmp@parse@acmart}{%
+  \PackageError{QCC-RC1}{Expected hyperxmp metadata parser unavailable}%
+    {Use the documented TeX toolchain and revalidate PDF metadata.}%
+}{%
+  \AddToHook{cmd/hyxmp@parse@acmart/after}{%
+    \hypersetup{pdfcontactregion={}}%
+  }%
+}
+\makeatother

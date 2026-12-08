@@ -1,0 +1,283 @@
+{
+  "F4": "PENDING_RESEARCHER_APPROVAL",
+  "canvas_inches": [
+    10.0,
+    6.71875
+  ],
+  "code_sha256": {
+    "paper/figures/fig02_taxonomy_tree.py": "88e88d52777f18610b40ce0c734f3f6782d177f1a7f6d76672f1bbe16f838801",
+    "src/qcc/figure_data.py": "3346de83428962561c112bc6eba13ecfd123d6a88f45c77d732d40cb9bfcff2a",
+    "src/qcc/figure_utils.py": "46c02819b21d17911cd8ffac5f8372acae43df05a195e3b7292ad180647cf8fb",
+    "src/qcc/manuscript_figures.py": "f55ad46fd157dbabaab2de80cd876cb1f57e8a5856eb22839e3de9cd9f9ea024",
+    "src/qcc/methodology.py": "d4d26532262a45551feed5e9603ee840b38fd4fc70d04d937ec11b99a437681d",
+    "src/qcc/pipeline.py": "ee1099a55d1e4a12d1a136e8bc8c1b2e30945fe49f36785eedeed7369ba5444f"
+  },
+  "display_records": [
+    {
+      "axis": "phenomenon_family",
+      "canonical_label": "Socio-technical community smells and quality phenomena",
+      "category_id": "SYN-RQ1-C0008",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Quality-relevant phenomena explicitly observed in software-development communities or repository social structures, including community smells and interaction or organizational anti-patterns. These phenomena remain distinct from code defects, runtime failures, and causal claims about software quality.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Socio-technical community smells and quality phenomena",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "phenomenon_family",
+      "canonical_label": "Generated/transformed artifact invalidity or incompleteness",
+      "category_id": "SYN-RQ1-C0009",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A software-generation or automated-transformation mechanism produces an artifact that source evidence shows to be syntactically invalid, semantically invalid, structurally invalid, incomplete, non-executable, or otherwise outside its declared supported validity conditions.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Generated/transformed artifact invalidity or incompleteness",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "phenomenon_family",
+      "canonical_label": "Program, state, or dependency consistency problem",
+      "category_id": "SYN-RQ1-C0026",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A source-supported problem in a program-required state/use/operation/dependency relation, retaining the precise initialization, operand/control, measurement or lifetime condition where actually established.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Program, state, or dependency consistency problem",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "phenomenon_family",
+      "canonical_label": "Numerical or computational stability problem",
+      "category_id": "SYN-RQ1-C0027",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A source-supported underlying numerical or computational stability problem, such as approximation/precision or stability of computation under stated conditions; numerical deviation as symptom alone is insufficient.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Numerical or computational stability problem",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "phenomenon_family",
+      "canonical_label": "Robustness or confidentiality weakness",
+      "category_id": "SYN-RQ1-C0028",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A source-supported software robustness/security weakness relative to its declared task, similarity, confidentiality or protection criterion.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Robustness or confidentiality weakness",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "phenomenon_family",
+      "canonical_label": "Structural, design, representation, or integration adequacy problem",
+      "category_id": "SYN-RQ1-C0029",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A source-supported underlying structural, design, representation or integration adequacy problem in a software structure, design organization, representation correspondence/abstraction or interface relationship.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Structural, design, representation, or integration adequacy problem",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "phenomenon_family",
+      "canonical_label": "Analysis or test-assessment adequacy problem",
+      "category_id": "SYN-RQ1-C0030",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A source-supported mismatch/limitation in analysis precision, test criteria or diagnostic assessment relative to the stated intended judgment.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Analysis or test-assessment adequacy problem",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "origin",
+      "canonical_label": "Deliberately constructed fault or mutation",
+      "category_id": "SYN-RQ1-C0010",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "An analytical macro-group for explicitly deliberate fault construction, consisting of items whose frozen evidence nature is SYNTHETIC_INJECTED or MUTATION_OPERATOR.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Deliberately constructed fault or mutation",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "HYPOTHETICAL_EXAMPLE",
+      "category_id": "SYN-RQ1-C0001",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value HYPOTHETICAL_EXAMPLE; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "Hypothetical example",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "MUTATION_OPERATOR",
+      "category_id": "SYN-RQ1-C0002",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value MUTATION_OPERATOR; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "Mutation operator",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "REAL_OBSERVED",
+      "category_id": "SYN-RQ1-C0003",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value REAL_OBSERVED; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "Real observed",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "REPOSITORY_REPORTED",
+      "category_id": "SYN-RQ1-C0004",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value REPOSITORY_REPORTED; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "Repository reported",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "SYNTHETIC_INJECTED",
+      "category_id": "SYN-RQ1-C0005",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value SYNTHETIC_INJECTED; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "Synthetic injected",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "TAXONOMY_ONLY",
+      "category_id": "SYN-RQ1-C0006",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value TAXONOMY_ONLY; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "Taxonomy only",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "UNCLEAR",
+      "category_id": "SYN-RQ1-C0007",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value UNCLEAR; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "Unclear",
+      "rq": "RQ1"
+    }
+  ],
+  "domain_to_rq": {
+    "Model-Level Operationalization": "RQ5",
+    "Quality Phenomena": "RQ1",
+    "Software Representations": "RQ3",
+    "Validation Conditions": "RQ4",
+    "Verification and Validation": "RQ2"
+  },
+  "generator": "paper/figures/fig02_taxonomy_tree.py",
+  "inputs": {
+    "config/morphq_manifestations.json": "50a2929afc3d4777b0c48dc04e61794810eb8ba094443c11c7fd1b3cf99038d8",
+    "data/scopes.csv": "1dd44977fc20f5b58f38be42b841829c9d9dca132fdbf3fd6adffe39948f891e",
+    "results/provenance.json": "45afb157752fdcb3c0db6aba2ffcea81b91fd5954c1ffbf418dcff6764531c10",
+    "src/qcc/evidence_view.py": "0d1de8582f9209e09ed0cf49f0c9e8c0263de753743c279942b4ffc5c21136d8",
+    "taxonomies/categories.csv": "dc8cbe3c151cf8bdba1d18d8a026b9e92e47bfb81ac18c475e8a969a1235b249"
+  },
+  "layout_validation": {
+    "minimum_category_font_points": 10.5,
+    "text_overflow": 0,
+    "text_overlap": 0
+  },
+  "matplotlib_version": "3.10.8",
+  "origin_note": "Registered taxonomic predicate for deliberately constructed faults only; not a comprehensive causal taxonomy.",
+  "output_sha256": {
+    "taxonomy_rq1_page2.pdf": "14319aa09a6db9136e3610f7e4c572e3382da6f3317aa74e1baf40afeecba8ab",
+    "taxonomy_rq1_page2.png": "821f3b380aed9319daa4625c5ceed2611fc8f4e73bbc9f0b6a5229b20101ed7f",
+    "taxonomy_rq1_page2.svg": "1b242ef1c3bb26725330ccc6402bd08fc966e2d531287ad35f17ec4d59a0bdde"
+  },
+  "part": [
+    2,
+    2
+  ],
+  "qualification": "Visual grouping organizes classification vocabulary, not empirical, semantic, or causal relationships.",
+  "registered_nodes": 15,
+  "scientific_context": {
+    "counting_unit": "consolidated evidence groups; classification objects unchanged",
+    "incomplete": {
+      "RQ1": 419,
+      "RQ3": 114,
+      "RQ5": 3
+    },
+    "observability_proposals": 47,
+    "pairing_proposals": 42,
+    "undecided_pairings": 58
+  },
+  "scientific_decisions_changed": 0,
+  "view": "RQ1",
+  "visualization_parameters": {
+    "bbox_inches": "tight",
+    "colors": {
+      "container": "#f4f5f6",
+      "descriptor": "#946419",
+      "descriptor_fill": "#fbf6eb",
+      "ink": "#233442",
+      "muted": "#53616d",
+      "provenance": "#71508e",
+      "provenance_fill": "#f7f3fa",
+      "rule": "#cbd1d6",
+      "taxonomy": "#176582",
+      "taxonomy_fill": "#f1f7fa",
+      "white": "#ffffff"
+    },
+    "dpi": 300,
+    "font_family": "DejaVu Sans",
+    "font_sizes": {
+      "axis": 10.0,
+      "base": 10.5,
+      "category": 10.5,
+      "domain": 11.0,
+      "legend": 9.0,
+      "metadata": 8.2,
+      "note": 9.0,
+      "subtitle": 9.5,
+      "title": 14.0
+    },
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ],
+    "height": null,
+    "labels": {
+      "compact_subtitle": "Five scientific dimensions \u00b7 representative categories",
+      "complete_subtitle": "Scientific categories and their dimensions",
+      "title": "Quantum Software Quality"
+    },
+    "layout": {
+      "axis_gap": 0.08,
+      "band_gap": 0.07,
+      "border_width": 0.55,
+      "complete_axis_columns": {
+        "analysis_mode": 4,
+        "checkability_status": 4,
+        "constraint_form_role": 4
+      },
+      "complete_body_height": 5.7,
+      "complete_columns": 3,
+      "domain_width": 1.55,
+      "facet_gap": 0.1,
+      "footer_height": 0.62,
+      "gutter": 0.1,
+      "header_height": 0.78,
+      "legend_x": [
+        0.14,
+        1.95,
+        5.1
+      ],
+      "line_height": 1.22,
+      "margin": 0.14,
+      "metadata_gap": 0.035,
+      "panel_padding": 0.08,
+      "separator_width": 1.1
+    },
+    "minimum_category_font": 10.0,
+    "padding": 0.04,
+    "width": 10.0
+  }
+}

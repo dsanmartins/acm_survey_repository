@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "assessed": 253,
+    "candidates": 343,
+    "excluded_ft": 10,
+    "excluded_ta": 87,
+    "full_text": 256,
+    "identity": 1,
+    "not_found": 2,
+    "primary": 508,
+    "primary_duplicates": 188,
+    "primary_unique": 320,
+    "removed": 206,
+    "s4_additions": 23,
+    "s4_duplicates": 15,
+    "s4_overlap": 3,
+    "s4_unique": 26,
+    "selected": 243,
+    "supplementary": 41,
+    "total": 549
+  },
+  "generator_sha256": "c387576240d11a821d714677d392f459538803b2ee20d40142fee7621304f4a6",
+  "inputs": {
+    "data/selection/candidates_343.csv": "2c2de30d73351887afa5aeb052f5d858a532b4424e2e06e1d30299e90136f9ca",
+    "data/selection/primary_duplicate_occurrences_188.csv": "eb97b3ebe6a0292e9b89f34013a7e5915a03cae75eca176b9b3f9b682c8a744e",
+    "data/selection/search_runs_8.csv": "0652962ec6b104eaf9f67b7d9fba209a9d9df5d669129b9b73685c6f8d777343",
+    "data/selection/stage_summary.csv": "9c8f4ac36a5bd6941cd08ab90c7aa6d04831fdfde48b1e9426a2864d20a61a0a",
+    "data/selection/supplementary_s4_occurrences_41.csv": "a1ce4cde91b2958237040ed76462ec446da91c62260151f4768c649cd0e90779"
+  },
+  "matplotlib": "3.10.8",
+  "outputs": {
+    "study_selection_clean_editorial_revision_01.pdf": "5bea4c1274e540caddcd04641505622a89bc653bfd4da2e6bdf02cdcd48be5e4",
+    "study_selection_clean_editorial_revision_01.png": "9f95d61a28abfd21d65135b4dc3dfd3d841dc273a33167e44b8947abe08d3059",
+    "study_selection_clean_editorial_revision_01.svg": "c1a195696a06d2abe16dd32b4bac3f1a9127fdc171ffd8fe496fe8336d7da47e"
+  },
+  "purpose": "Editorial layout only; approved RC2 figure retained separately",
+  "style": {
+    "arrow_size": 10,
+    "border": "#56788a",
+    "dpi": 200,
+    "fill": "#f4f7f9",
+    "font": "DejaVu Sans",
+    "fontsize": 11.0,
+    "heading_size": 11.0,
+    "height": 4.8,
+    "ink": "#263746",
+    "line_width": 0.85,
+    "side_fill": "#fafafa",
+    "stage_size": 10.0,
+    "width": 8.6
+  }
+}

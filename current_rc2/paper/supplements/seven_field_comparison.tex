@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\caption{Illustrative application of the seven reporting fields to distinct assurance obligations. Entries summarize source-scoped claims, not independently evaluated properties of the schema. ``Not established'' concerns the evidence reported for the stated obligation, not proof that the approach lacks that capability.}
+\label{tab:seven-field-comparison-supp}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}p{.115\linewidth}XXXX@{}}
+\toprule
+Field & QASMInfer simulator~\cite{LC0110} & Twist runtime \texttt{splitP}~\cite{LC0315} & AutoFid controller~\cite{LC0065} & CoQuaDe layer rule~\cite{LC0040} \\
+\midrule
+Target/property & Simulator output distribution & Purity/factorization over stated qubit partitions & Fidelity-based stopping decision & Layer-exclusivity condition \\
+Available representation & Outcome categories and distribution vectors & Annotated program, qubit partitions, and state semantics & Controller state and sampling-window structure & Circuit-composition metamodel: operands, layers, containment \\
+Required information / observations & Exact reference values and sampled simulator outcomes & Runtime state for the specified partition & Observed fidelity samples; window and effective-sample statistics & Instance-specific operand identities and layer membership \\
+Assessment mechanism & Chi-square goodness-of-fit test & Runtime assertion & Adaptive stopping criteria & Source-stated structural rule; independent execution not established here \\
+Assumptions & Valid reference and test/sampling premises & Runtime assertion and semantic premises & Reported sampling/stability/precision premises & Rule interpreted within the source metamodel \\
+Supported verdict & Reject or fail to reject reference distribution & Scoped assertion result & Controller stopping decision under its criteria & Formulable structural obligation; executed verdict not established here \\
+Limits & Non-rejection is not general correctness & No unrestricted state-correctness guarantee & Not independently certified by this survey & Representation of rule does not establish checker effectiveness \\
+\bottomrule
+\end{tabularx}
+\par\smallskip{\footnotesize\raggedright Field 2 states the representation and the entities or abstractions it exposes. Field 3 identifies inputs required to assess the property; these may already be represented or may still need to be obtained. Requirements for information are distinct from the assumptions under which a verdict is justified. These four source-scoped applications illustrate reporting distinctions, not an independent validation sample.\par}
+\end{table}

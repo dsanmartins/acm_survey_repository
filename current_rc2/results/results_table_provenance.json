@@ -1,0 +1,27 @@
+{
+  "aggregation": "Exact approved category/version keys; distinct items and within-category publication unions; full RQ source-inventory denominators; no new cross-RQ association.",
+  "inputs": {
+    "data/items.csv": "c1eda17d240ec33b3a2b78d79f242b62dae6f51969b4604cdbde4600262e58c6",
+    "data/manuscript/results_claims.json": "d87995beb4016834b0942a346d3c06c7cf14a24c7d4737bfee3863bfcf91f33b",
+    "data/manuscript/verdict_mechanisms.json": "73123a2b698a8d03ef2f904be93ce884c071b6c5408e8c10aef9714b11445d7d",
+    "data/memberships.csv": "bfce855802cefe3d22f1193ec6820c045e54c94efaa0cd6486906d9d3bbe9cda",
+    "data/provenance/reference_categories.csv": "e7089cd9292a3266a132c190babf8496b226da78b868cd77aee4dc5db20959b8",
+    "data/provenance/reference_totals.json": "f10457189385e9356faed24181018c58e472c001f54a68f6477307ffef8b5a64",
+    "data/scopes.csv": "1dd44977fc20f5b58f38be42b841829c9d9dca132fdbf3fd6adffe39948f891e",
+    "taxonomies/categories.csv": "dc8cbe3c151cf8bdba1d18d8a026b9e92e47bfb81ac18c475e8a969a1235b249"
+  },
+  "outputs": {
+    "paper/tables/results_coverage.tex": "4cde928db1fb33c774ee1daa5f3a2359273c416621ed2bf77aea4b7cb9168400",
+    "paper/tables/rq1_phenomena.tex": "9ee85f02a3c718bed21c85c0d197953b331bd6dff25d5db48fcbce82951f6132",
+    "paper/tables/rq2_distribution.tex": "af5580c4c57e3c684b708c0e16b923db0f2062bc26d13f73abd9e500567bd571",
+    "paper/tables/rq3_representations.tex": "198166db180c2a32c10278ee2b6ba4bea4ed272ac5020163d3752f276c8277c5",
+    "paper/tables/rq4_conditions.tex": "34a1a235cad95821057e1179622d7df0ec305b75f42455c8e2ab81a995e04364",
+    "paper/tables/rq5_candidates.tex": "76d9f98e1572783f2d1037c3edece6711ceb762dca7d10e835c1a4f6a5c99636",
+    "paper/tables/verdict_mechanisms.tex": "3dbcaf9865a7250bb5267336bfc35645fd3dc5ff2856351734b9214060db7a4c",
+    "results/results_axis_coverage.csv": "13fb71328bb810bf0fb802fd0d5935b369562a10277022f44eafb090cd01ba3e",
+    "results/results_claim_evidence.json": "91b3c2aee505ba20d844875e22a52362f47bad91aeae8eca9341692fc947f1e8",
+    "results/results_scope_statistics.json": "d6b7ec389e93f48cea4cee43369714aed5762ecc9ad8bc1f46bac8d283c13c3b",
+    "results/results_table_support.json": "43493ecf602ec52266ecb46c82b5d21d1d4af0c89587e1e7ce6e3c5cf01d5c49"
+  },
+  "scientific_decisions_changed": 0
+}

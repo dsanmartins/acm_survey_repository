@@ -1,0 +1,141 @@
+\section{Results}
+\label{sec:results}
+The results address five questions about quantum-software quality: the problems reported, the techniques used to assess them, the representations involved, the validation conditions specified, and opportunities for model-level checking. Table~\ref{tab:rq-synthesis} summarizes the principal findings. Detailed category frequencies and coverage are available in the supplement.
+\input{presentation_tables/rq_synthesis_overview}
+
+\subsection{RQ1: Reported quality phenomena}
+\label{sec:results-rq1}
+% QCC-CLAIM: RQ1-ANSWER
+Reported problems concern both quantum-program behavior and the software that represents, transforms, and executes computations. The reviewed accounts describe quantum-state and dependency assumptions, diagnostic indicators, output discrepancies, and operational failures across programs, circuits, models, and supporting tools. Their supporting evidence ranges from encountered observations and repository reports to deliberately constructed violations. Supplementary Table~S1 details these categories. Their overlapping frequencies characterize the reviewed evidence, not how often defects occur in practice.
+
+% QCC-CLAIM: RQ1-FINDINGS
+Four complementary questions organize interpretation: which artifact is affected, which phenomenon is described, how it manifests, and what evidence supports the report. Program behavior and supporting-tool behavior are not exclusive problem classes: an output discrepancy may involve a circuit, a transformation, and a simulator. Quantum-state assumptions, dependencies, or structural inconsistencies describe phenomena; an indicator, discrepancy, crash, or noncompletion describes a manifestation. Encountered reports and constructed violations identify evidence provenance. A generated artifact can exhibit a problem, but its production history alone identifies neither an additional defect type nor its causal origin.
+
+These accounts provide different engineering evidence. Indicators characterize selected properties, whereas repository reports and observed failures document source-scoped problems. Constructed variants provide controlled subjects: mutation operators define alterations, whereas injected faults instantiate them. Detecting these variants supports a result for that evaluation; sensitivity to encountered defects requires separately justified cases~\cite{LC0077,LC0219,LC0226}. Diagnostics, output discrepancies, and operational failures require distinct reference judgments; none alone identifies a causal mechanism.
+
+Figure~\ref{fig:rq1-concept-map} summarizes three complementary facets of a reported quality problem: the affected artifact, the phenomenon described, and the reported manifestation. The columns illustrate distinct facets rather than one-to-one correspondences or causal pathways. Source evidence determines which facets apply to a particular report.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.98\linewidth]{figures/rq1_concept_map.pdf}
+\caption{Conceptual organization of the quality phenomena reported in RQ1. Affected artifact, phenomenon family, and manifestation describe complementary facets of a report. The examples are drawn from categories supported in the reviewed literature; boxes aligned horizontally do not establish one-to-one correspondences or causal relationships.}
+\Description{Three independent columns with representative examples: affected quantum-software artifacts, quality phenomenon families, and manifestations. No line or causal arrow connects entries between columns.}
+\label{fig:rq1-concept-map}
+\end{figure}
+
+% QCC-CLAIM: RQ1-EXAMPLES
+Source examples illustrate different evidential roles. Luo et al. describe repository/forum-supported fixes involving API misuse and outdated clients~\cite{LC0025}, whereas Paltenghi and Pradel study bugs found in platform repositories~\cite{LC0079}. QASMInfer reports stack defects such as incorrect commutation analysis and lost classical conditionals~\cite{LC0110}. These accounts support the reported defects or repair contexts under their respective study designs. They do not yield a corpus-wide taxonomy of causal origins. By contrast, Openja et al. report assessed code-quality indicators~\cite{LC0291}, which must not be counted automatically as independently observed execution failures.
+
+% QCC-CLAIM: RQ1-DIVERSITY
+The evidence also distinguishes framework defects from maintainability indicators. A quantum machine-learning framework study documents a corrected wire-count condition in the PennyLane software framework~\cite{LC0046}. In contrast, \emph{The Smelly Eight} reports quantum-specific smell metrics and explicitly separates observed smells from defined categories absent in its evaluated programs~\cite{LC0333}. Smell definitions and diagnostic thresholds therefore cannot be counted indiscriminately as observed execution defects.
+
+Further studies distinguish program flakiness~\cite{LC0140} from transpilation-related maintainability smells~\cite{LC0045}. Output-oracle design and noise--bug discrimination involve different observations~\cite{LC0029,LC0098}; encountered-fault benchmarks and noisy property-based tests provide distinct evaluation contexts~\cite{LC0077,LC0121}. These records broaden documented quality phenomena without establishing their prevalence or a common detection rate.
+
+% QCC-CLAIM: RQ1-BOUNDARY
+The resulting account relates each problem report to its affected artifact, manifestation, and evidential basis. These facets guide interpretation of detection claims without treating controlled violations and encountered defects as interchangeable evaluation subjects.
+
+\subsection{RQ2: Verification and validation mechanisms}
+\label{sec:results-rq2}
+% QCC-CLAIM: RQ2-ANSWER
+The reviewed mechanisms generate test subjects, judge outcomes using oracles or relations, and investigate properties through static analysis, formal reasoning, or hybrid combinations. These functions address programs, transformations, simulators, and fidelity measurement with different inputs and premises. Supplementary Table~S2 reports their overlapping support. Lifecycle phase, execution environment, analysis mode, and test level describe different aspects of an assessment. Here, runtime checks include simulated executions. Paltenghi and Pradel group simulation-based analysis under static analysis because it does not require a physical quantum device~\cite{PaltenghiPradel2024Survey}. These conventions do not imply different observed capabilities.
+
+% QCC-CLAIM: RQ2-FINDINGS
+Generation and judgment play complementary roles in a testing workflow. Generation constructs or selects assessment subjects, while an oracle or relation supplies the criterion for interpreting their outcomes. Static analyses and formal arguments establish properties using their own information and premises, and hybrid workflows combine these functions. Coverage measurements describe what was exercised. A correctness judgment additionally requires a specification or acceptance criterion.
+
+The unit of testing also shapes what can be concluded. Long and Zhao investigate multi-subroutine programs from unit testing through integration testing, including interactions among subroutines~\cite{LC0294}. This extends the assessment target beyond isolated operations without making component-level tests equivalent to integration tests. Observation choice matters as well: Oldfield et al. investigate specification reduction and projective measurements in mixed Hadamard bases to expose phase-flip faults that conventional computational-basis distributions may miss~\cite{LC0116}. The former illustrates a change in the \emph{scope of the tested subject}; the latter illustrates a change in the \emph{observable used by the oracle}. Neither difference can be summarized by the broad label ``dynamic testing'' alone.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics{figures/consolidated/rq2_bubble.pdf}
+\caption{RQ2 evidence map relating technique family and analysis mode within the same reported mechanism. Circle area and labels indicate the number of distinct supporting evidence groups for each observed combination; groups may appear in multiple cells. The two manifestations of MorphQ++ contribute once. A blank cell means that no supported combination was recorded in the reviewed evidence, not that the combination is impossible. The map describes the distribution of reported approaches, not their comparative effectiveness.}
+\Description{Analysis modes on the horizontal axis and technique families on the vertical axis. Bubble area encodes evidence-group support within exact same-item combinations.}
+\label{fig:rq2-bubble}
+\end{figure}
+
+A wider comparison clarifies why these mechanisms cannot be ranked on a single scale. Lochau and Schaefer specify model-based tests through probabilistic transition systems, distinguishing controllable from observable behavior~\cite{LC0164}. Feng and Li relate quantum abstract interpretation to Hoare and incorrectness logics under explicit assumptions on assertion domains~\cite{LC0020}. This is a logical result rather than an observed fault-detection rate. Two empirical settings ask different questions: the MorphQ++ reproducibility study revisits metamorphic relations on a newer software platform~\cite{LC0173}, whereas Mendiluze Usandizaga et al. investigate how circuit and mutation characteristics relate to mutant survival~\cite{LC0226}. These studies respectively concern trace-based test obligations, deductive validity, version-dependent relational testing, and constructed-fault benchmarks. Their reported outcomes are not directly comparable measures of effectiveness against encountered defects. Other records likewise distinguish test generation and property-based assessment~\cite{LC0294,LC0208}, coverage and hardware-sensitive analysis~\cite{LC0125,LC0272}, and hybrid reasoning or cross-platform comparison~\cite{LC0136,LC0090}; their target properties and observations must remain explicit.
+
+% QCC-CLAIM: RQ2-VERDICTS
+Table~\ref{tab:verdict-mechanisms} contrasts source-specific verdict requirements. QASMInfer reports exact-distribution checks for transformations, sampled simulator assessment against an exact oracle, and a distinct mechanized argument in the Coq proof assistant concerning inference operations~\cite{LC0110}. These are not one check on the same subject. MorphQ uses source/follow-up relations~\cite{LC0175}, whereas QDiff compares variants across software stacks using source-specific filtering~\cite{LC0214}. QuCAT distinguishes covering-array test generation from statistical acceptance~\cite{LC0258}, and the QMutPy mutation-testing tool assesses supplied tests through mutant survival~\cite{LC0219}. The resulting mutation score concerns that workflow, not sensitivity to all naturally occurring defects.
+\input{tables/verdict_mechanisms}
+
+% QCC-CLAIM: RQ2-STATIC-RUNTIME
+Static, formal, and runtime mechanisms also have different requirements. Twist combines purity typing and fractional-history reasoning with runtime purity assertions and a soundness argument under its semantics~\cite{LC0315}. The AutoFid adaptive fidelity-measurement framework separates graph-based planning from a controller that consumes runtime observations~\cite{LC0065}. The FuzzQ simulator-testing framework uses the Alloy modeling language for constraint-guided circuit generation and simulator comparisons. Admissibility of its generated seeds and agreement of simulator behavior are distinct assessment questions~\cite{LC0277}. The extracted Twist mechanisms span design-stage formal reasoning, implementation-stage typing, and testing-stage runtime assertions. Its runtime item uses ideal pure/mixed-state simulation; that environment must not be generalized to every Twist mechanism~\cite{LC0315}. AutoFid targets testing and runtime fidelity-estimation accuracy and stability on real backends and a simulator, while its dependency-graph planning item targets measurement-budget efficiency~\cite{LC0065}. These source findings document complementary assessment designs, rather than interchangeable forms of correctness evidence.
+
+% QCC-CLAIM: RQ2-JOINT
+Figure~\ref{fig:rq2-bubble} indicates that execution-oriented assessment is prominent in the reviewed literature, particularly approaches using assertions and statistical oracles. Static analysis and formal reasoning appear alongside these methods rather than as interchangeable alternatives. The figure reveals combinations of technique family and analysis mode, but the size of a circle indicates how many evidence groups support that combination, not how reliably it detects faults. The corresponding studies must still be read against their target property, oracle, and execution assumptions.
+
+% QCC-CLAIM: RQ2-DIVERSITY
+Additional mechanisms clarify the limits of the technique categories. The QChecker static-analysis tool inspects abstract syntax trees (ASTs) through pattern detectors and explicitly identifies output-error cases outside its detection scope~\cite{LC0212}. The Proq runtime-assertion method instead evaluates projection-based predicates through measurement, with continuation or abort defined by the assertion semantics~\cite{LC0207}. Dynamic analysis also includes D-Wave trace-based reverse engineering for program comprehension and maintainability~\cite{LC0103}. Execution-based analysis is not necessarily a test of functional correctness. These examples also differ by lifecycle purpose: QChecker supports source-level implementation analysis, Proq evaluates runtime assertions, and D-Wave trace analysis serves program comprehension and maintenance~\cite{LC0212,LC0207,LC0103}.
+
+% QCC-CLAIM: RQ2-BOUNDARY
+Assessment context is a further source of noncomparability. Unit-, integration-, and system-level labels are not uniformly reported, and even similarly named techniques may evaluate different subjects under ideal simulation, noise-aware simulation, or hardware execution. Source analysis may target implementation defects without specifying an execution backend; runtime tracing may serve program comprehension rather than functional testing. Consequently, the synthesis establishes which mechanisms and assessment targets have been reported, but it does not yield a common ranking of detection effectiveness or justify transferring one study's verdict to another environment.
+
+\FloatBarrier
+\subsection{RQ3: Software representations}
+\label{sec:results-rq3}
+% QCC-CLAIM: RQ3-ANSWER
+The reviewed representations make circuit structure, program dependencies, semantic abstractions, design relationships, and architectural responsibilities explicit in different ways. Their uses include reasoning, transformation, testing, configuration, generation, and execution support. We distinguish the representation family from its role: the form of a representation and its purpose supply different information about an assessment. Supplementary Tables~S3 and S8 give the distributions and unresolved classifications.
+
+% QCC-CLAIM: RQ3-FINDINGS
+A representation-family label alone does not establish which properties an assessment can address. Metamodels expose design elements and relationships; intermediate representations can make compiler-level dependencies explicit; semantic abstractions can support reasoning about state properties; and architectural models organize components and adaptation responsibilities. The role of a representation---reasoning, transformation, generation, configuration, or testing---is therefore not a second kind of representation. Distinguishing form from purpose prevents the presence of a graph, UML model, or intermediate language from being treated as evidence that an arbitrary quantum property has been validated.
+
+% QCC-CLAIM: RQ3-EXAMPLES
+The graph-based metamodel of Alonso et al. makes circuits, nodes, edges, qubits, gates, and control links explicit, with a measurement extension adding classical-bit and measurement information~\cite{LC0034}. The composition-based framework separates circuit instances from operation/library definitions and textual authoring, exposing containment, references, parameters, and operand selection~\cite{LC0040}. The UML-to-Qiskit work represents ordered actions and controlled-gate relationships for code generation~\cite{LC0084}. Use of UML alone is not treated as proof that the source defines a new metamodel.
+
+% QCC-CLAIM: RQ3-SEMANTIC
+Semantic representations expose different information. \emph{Abstracting Entanglement} uses qubit partitions and refinement relations for separability reasoning~\cite{LC0019}; Twist represents purity annotations, typing judgments, and semantic transitions~\cite{LC0315}. AutoFid's dependency graph and the debugging framework's interaction graph instead serve analysis, planning, or diagnostic roles~\cite{LC0065,LC0031}. Our interpretation of these examples is that the information exposed by a representation bounds the particular questions a checker can address. The examples do not establish a universal hierarchy of representations or equate structural connectivity with entanglement.
+
+% QCC-CLAIM: RQ3-DIVERSITY
+Representation evidence extends beyond circuit structure. ScaffML, a behavioral specification language for the quantum language Scaffold, associates preconditions, postconditions, and behavior clauses with its modules~\cite{LC0275}. A dynamic software product-line position paper describes feature dependencies and an adaptation architecture for hybrid systems~\cite{LC0330}. The former specifies behavioral obligations; the latter represents configuration alternatives and adaptation responsibilities. These source descriptions do not establish equivalent semantic guarantees or experimentally demonstrated adaptation benefits.
+
+% QCC-CLAIM: RQ3-BOUNDARY
+Additional approaches expose other kinds of information. The QSSA compiler intermediate representation organizes quantum operations in static single-assignment (SSA) form, enabling no-cloning checks through def--use analysis~\cite{LC0222}. The QuanUML modeling language introduces quantum-oriented design constructs~\cite{LC0257}. The M2QCode model-driven framework generates code for multiple target languages~\cite{LC0157}. Neither a design model nor the existence of generated code alone establishes behavioral preservation. Feng and Li instead study abstract assertion domains that relate quantum abstract interpretation to Hoare and incorrectness logics~\cite{LC0020}. Thus design expressibility, compiler-level invariants, transformation correspondence, and deductive reasoning involve different representations and proof obligations. Additional gate models, UML representations, embedded domain-specific language (eDSL) abstractions, and effect-typing accounts~\cite{LC0037,LC0096,LC0094,LC0083} reinforce that distinction rather than defining an interchangeable validation layer.
+
+The recurring pattern is information dependence rather than a hierarchy of representations. Operand identities support structural conditions, while purity requires semantic information. Preservation across transformations additionally requires justified artifact correspondences. An undocumented use remains undetermined rather than a demonstrated incapability.
+
+\subsection{RQ4: Constraints and validation conditions}
+\label{sec:results-rq4}
+% QCC-CLAIM: RQ4-ANSWER
+Reported validation conditions range from structural, consistency, and type rules to semantic, resource, temporal, and statistical obligations. Static checking, formal reasoning, and runtime procedures use represented relationships, semantic premises, or execution observations. Reported checkability identifies a stated capability, not an executed check or successful verdict. For 100 of the 371 extracted condition records, the available evidence provides insufficient information about checkability (Supplementary Table~S4). This gap leaves an assessment obligation open rather than demonstrating technical impossibility.
+
+% QCC-CLAIM: RQ4-FINDINGS
+The clearest contrast is between conditions whose inputs are already present in a representation and those that require further evidence. Operand identities, layer membership, or register references can make a structural predicate evaluable over a model; purity assertions depend on the chosen semantics and, in some cases, runtime state; statistical stopping conditions require observed samples and sampling assumptions. Thus the stage at which a rule is written does not by itself determine the stage at which its satisfaction can be established.
+
+% QCC-CLAIM: RQ4-STRUCTURE
+Concrete rules delimit stated assessment obligations. A rule description alone does not establish an executed check. The graph-based circuit model specifies distinct operands and control/target separation~\cite{LC0034}. The composition-based framework constrains layer operand exclusivity, recursive composition, and register relationships~\cite{LC0040}. FuzzQ's Alloy facts include distinct control and target references~\cite{LC0277}. These are source-specific construction or model-consistency obligations; satisfying them does not independently certify simulator behavior, algorithmic correctness, or hardware compatibility.
+
+% QCC-CLAIM: RQ4-RUNTIME
+Twist illustrates a different obligation: its \texttt{splitP} check concerns state factorization at runtime, while \texttt{castP} relies on static histories and purity judgments under the source semantics~\cite{LC0315}. QASMInfer assesses sampled simulator distributions against an exact oracle~\cite{LC0110}. AutoFid's stopping criterion combines window stability, precision, and an effective-sample guard~\cite{LC0065}. Interpreting the latter requires measurement observations and the source's statistical assumptions; independently evaluating its confidence guarantee is outside this survey's analysis. Calling each condition an assertion would hide these differences in property and required evidence.
+
+% QCC-CLAIM: RQ4-DIVERSITY
+The distinction between stating a condition and enforcing it is visible in further examples. Proq gives a measurement-based continuation/abort semantics for a projection assertion~\cite{LC0207}, whereas ScaffML expresses behavioral contracts, including a source-printed Bell-state example~\cite{LC0275}. Recording the latter expression does not independently certify its semantics or demonstrate an implemented checker for every contract. Source-printed predicates retain their original interpretation limits.
+
+% QCC-CLAIM: RQ4-BOUNDARY
+{\emergencystretch=1em
+Assertion-related studies further distinguish \emph{what} is checked from \emph{where} the check is placed. Proq defines measurement-based projection assertions~\cite{LC0207}; Rovara et al. investigate assertion refinement and placement as a means of localizing faults~\cite{LC0069}. ScaffML instead expresses source-level behavioral contracts~\cite{LC0275}. A contract, a placement strategy, and a runtime assertion verdict address different tasks: specifying an obligation, choosing an assertion location, and obtaining a runtime decision. Each has its own inputs and evidential requirements. Related conditions include multi-qubit assertions, structural coverage, metamorphic and equivalence checks, and proof-oriented verification~\cite{LC0256,LC0118,LC0160,LC0108,LC0304}; each requires its own specification and acceptance evidence.\par}
+
+Formulating a condition, supplying its required information, and providing a mechanism address different obligations from executing a check, obtaining a verdict, and justifying a conclusion. These distinctions organize reported evidence rather than prescribe a universal sequence. Proofs and statistical tests discharge different obligations under their respective premises. Insufficient checking information leaves an open question, not evidence of an unsuccessful check or an impossible assessment.
+
+\subsection{RQ5: Model-level checking opportunities}
+\label{sec:results-rq5}
+
+
+% QCC-CLAIM: RQ5-ANSWER
+The reviewed literature suggests opportunities for model-level assessment based on structural relationships, state information, and execution observations. We distinguish conditions reported by the original studies from checking and benchmark scenarios proposed by the survey authors (Supplementary Table~S5). These author-proposed scenarios specify information needs and questions for future implementation and evaluation.
+
+% QCC-CLAIM: RQ5-FINDINGS
+The information required by a candidate determines what further work is needed. Operand identities and composition references can support formulation of structural conditions. Candidates involving quantum states or sampled behavior also require semantic information or observations beyond a structural model. A source-defined condition can motivate an author-derived violating scenario, but the scenario retains its separate authorship and evaluation status.
+
+% QCC-CLAIM: RQ5-STRUCTURAL
+The structural candidates grounded in the graph-based model retain control/target and same-node operand relationships~\cite{LC0034}; those grounded in composition-based design address layer exclusivity and recursive composition~\cite{LC0040}. The review records derive violating mutations or benchmark scenarios from those source rules. A source-explicit rule may motivate a mutation proposed by the survey authors, but the mutation is not thereby a contribution of the original authors. The UML class/filename candidate concerns a generator-specific correspondence~\cite{LC0084}, while the Alloy control/target condition is source-explicit~\cite{LC0277}. We did not identify an independent evaluation of these proposed checks against naturally occurring faults in the evidence used for these candidates.
+
+% QCC-CLAIM: RQ5-RUNTIME
+Runtime-dependent examples expose the information boundary. AutoFid requires fidelity samples and information about dispersion and effective sample size~\cite{LC0065}. A static circuit graph does not supply those observed values. The survey authors derived the seed-reuse scenario from the source-reported sampler problem~\cite{LC0075}. A declared seed policy and evidence of dependence between sampled outputs are distinct. For the debugging-graph candidate~\cite{LC0031}, the extracted evidence does not establish the entanglement information that its proposed check would require. Graph connectivity alone does not supply that information.
+
+% QCC-CLAIM: RQ5-DIVERSITY
+A further candidate proposed by the survey authors uses the corrected wire-count guard from a QML decomposition patch, restricted to that source fix rather than a universal gate-arity contract~\cite{LC0046}. Bugs4Q, a benchmark of real quantum-program bugs, provides reproduced buggy/fixed versions and tests~\cite{LC0078}. Such encountered-fault resources offer an evaluation basis; their availability does not validate this review's candidate-to-benchmark pairings or establish a new evidence-backed link.
+
+% QCC-CLAIM: RQ5-BOUNDARY
+Other source-scoped opportunities include modeling and no-cloning restrictions~\cite{LC0051,LC0039}, logical abstractions~\cite{LC0020}, formal accounts of construction and hybrid behavior~\cite{LC0129,LC0136,LC0302}, and assertion or intermediate-representation mechanisms~\cite{LC0032,LC0222}. These broaden the kinds of properties a candidate checker might address, but not the strength of evidence that any such checker is effective. In particular, the co-occurrence of a reported defect, representation, and rule in one paper does not establish an executable link between them. The survey therefore identifies bounded opportunities for model-level assessment, rather than a verified end-to-end validation chain or a universal constraint catalogue.
+
+% Continue naturally into Cross-RQ Synthesis; no forced page break is needed.

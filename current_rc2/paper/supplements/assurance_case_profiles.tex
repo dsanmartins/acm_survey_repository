@@ -1,0 +1,26 @@
+\paragraph{Twist: common property vocabulary, different evidence.}
+% QCC-XRQ-CLAIM: XR-KF3-A
+The source language makes purity annotations and semantic judgments explicit~\cite{LC0315}.
+% QCC-XRQ-CLAIM: XR-KF2-A
+Its static mechanism consumes type/fractional-history information, while its soundness argument relates accepted pure expressions to semantic purity under its hypotheses~\cite{LC0315}.
+% QCC-XRQ-CLAIM: XR-KF4-A
+The runtime \texttt{splitP} condition instead concerns factorization over specified qubit partitions~\cite{LC0315}; the exact runtime item's state-access regime is reported separately in the RQ2 results section and mechanism table in the main manuscript.
+% QCC-XRQ-CLAIM: XR-KF4-D
+These static, dynamic, and formal components address related purity properties through different mechanisms. A runtime assertion concerns the stated state partitions; a semantic soundness result depends on its formal premises.
+
+\paragraph{AutoFid: acceptance criteria and their guarantee differ.}
+% QCC-XRQ-CLAIM: XR-KF7-D
+The controller consumes fidelity samples and window statistics and stops subject to stability, precision, and an effective-sample guard~\cite{LC0065}. Meeting those criteria is distinct from this review independently certifying their confidence guarantee. Stable-window batch quantities and effective shot weights retain separate source meanings.
+% QCC-XRQ-CLAIM: XR-KF4-C
+The reported controller requires runtime fidelity observations; a model of measurement dependencies alone does not supply those observations~\cite{LC0065}. A separate seed-policy benchmark suggests another possible validation scenario, but it has not been established as a formal independence checker~\cite{LC0075}.
+
+\paragraph{Structural metamodels: intended predicates and demonstrated checking differ.}
+% QCC-XRQ-CLAIM: XR-KF3-A
+The graph-based circuit model and the CoQuaDe composition-based circuit-design framework represent operands, containment, and composition relationships~\cite{LC0034,LC0040}.
+% QCC-XRQ-CLAIM: XR-KF3-C
+The graph-based model specifies an intended invariant on operands within a circuit node~\cite{LC0034}. The published description identifies the structural condition, although the reported material does not establish the outcome of executing a checker for this invariant or resolve an ambiguity in its printed expression.
+% QCC-XRQ-CLAIM: XR-KF5-D
+CoQuaDe's layer rule suggests a possible test scenario in which a deliberately invalid layer is constructed~\cite{LC0040}. Such a scenario would test a checker's response to that structural violation, rather than its ability to detect naturally occurring defects. Supplementary Table~S9 compares the required information for these examples.
+% QCC-XRQ-CLAIM: XR-KF3-D
+Together, these examples separate the information needed to express a condition, the existence of a checking mechanism, and the evidence required to interpret its verdict. A representation's expressiveness alone does not establish that an assessment has been performed correctly.
+

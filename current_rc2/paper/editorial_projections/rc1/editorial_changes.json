@@ -1,0 +1,16 @@
+[
+  {
+    "section": "03_methodology.tex",
+    "line": 72,
+    "before": "A reconciled 20-publication pilot informed extraction and coding. To retain the basis for each classification, we recorded what publications report, with supporting passages and locators (pages, sections, tables, and figures) for problems, methods, representations, conditions, and potential model-level checks. Distinguishing not reported, not applicable, and unclear information preserved different evidence states. Automated drafts and candidate classifications assisted by artificial intelligence (AI) received the researcher oversight described in Section~3.5.",
+    "after": "A reconciled 20-publication pilot informed extraction and coding. To retain the basis for each classification, we recorded what publications report, with supporting passages and locators (pages, sections, tables, and figures) for problems, methods, representations, conditions, and potential model-level checks. Distinguishing not reported, not applicable, and unclear information preserved different evidence states. Automated drafts and candidate classifications received the researcher oversight described in Section~3.5.",
+    "reason": "Restore neutral e4 wording; research AI uses and oversight remain fully disclosed in immutable \u00a73.5."
+  },
+  {
+    "section": "05_results.tex",
+    "line": 14,
+    "before": "The evidential basis determines which engineering question a report can answer. Indicators characterize selected properties, while repository reports and observed failures document source-scoped problems. Constructed variants instead supply controlled subjects: mutation operators define alterations and injected faults instantiate them. Detection on those subjects supports that evaluation, while sensitivity to encountered defects needs separately justified cases~\\cite{LC0077,LC0219,LC0226}. Distinct reference judgments---expected decisions justified independently of the evaluated mechanism---are consequently needed for diagnostics, output discrepancies, and operational failures, whose manifestations alone do not explain causation.",
+    "after": "The evidential basis determines which engineering question a report can answer. Indicators characterize selected properties, while repository reports and observed failures document source-scoped problems. Constructed variants instead supply controlled subjects: mutation operators define alterations and injected faults instantiate them. Detection on those subjects supports that evaluation, while sensitivity to encountered defects needs separately justified cases~\\cite{LC0077,LC0219,LC0226}. Where used, reference judgments---expected decisions justified independently of the evaluated mechanism, in a form appropriate to the assessment claim---help interpret diagnostics, output discrepancies, and operational failures; those manifestations alone do not explain causation.",
+    "reason": "Make reference judgments conditional and claim-appropriate without conflating them with the mechanism or prescribing one reference form for every technique."
+  }
+]

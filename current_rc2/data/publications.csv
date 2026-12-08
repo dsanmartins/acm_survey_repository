@@ -1,0 +1,243 @@
+paper_id,title,year,doi,publication_type
+LC0019,Abstracting Entanglement,2024,10.1145/3689609.3689998,Conference paper
+LC0020,"Abstract interpretation, Hoare logic, and incorrectness logic for quantum programs",2023,10.1016/j.ic.2023.105077,Article
+LC0021,Abstractions and Modularity in Quantum Programs Design,2025,10.1109/chilecon66915.2025.11476283,Conference paper
+LC0022,Abstract resource cost derivation for logical quantum circuit descriptions,2013,10.1145/2505351.2505358,Conference paper
+LC0024,A Comprehensive Analysis of Anomaly-Driven Fuzzing for Quantum Circuits,2026,10.1145/3787109.3816398,Conference paper
+LC0025,A Comprehensive Study of Bug Fixes in Quantum Programs,2022,10.1109/saner53432.2022.00147,Conference paper
+LC0026,Addressing Recurring Bugs and Workflow Challenges in Quantum Software Engineering,2025,10.1109/icse-companion66252.2025.00054,Conference paper
+LC0027,Advancing Quantum Software Engineering: A Vision of Hybrid Full-Stack Iterative Model,2025,10.1145/3672608.3707725,Conference paper
+LC0028,A Dynamic Testing Strategy With Incremental Learning Model for Quantum Programs,2026,10.1109/tqe.2025.3626745,Article
+LC0029,A Dynamic Test Oracle for Quantum Programs With Separable Output States,2026,10.1109/tse.2026.3670211,Article
+LC0031,A Framework for Debugging Quantum Programs,2025,10.1109/qsw67625.2025.00024,Conference paper
+LC0032,A Framework for the Efficient Evaluation of Runtime Assertions on Quantum Computers,2026,10.1109/qsw72780.2026.00029,Conference paper
+LC0034,A Graph-Based Approach for Modelling Quantum Circuits,2023,10.3390/app132111794,Article
+LC0037,A Metamodel-Based Approach for Describing Quantum Gates,2025,10.1002/spe.70023,Article
+LC0038,A Metamodel-Based Approach to Quantum Software Development,2025,10.1109/ms.2025.3531951,Article
+LC0039,A Metamodeling Approach to Enforcing the No-Cloning Theorem in Quantum Software Engineering,2025,10.32604/cmc.2025.066190,Article
+LC0040,A Model-Driven Framework for Composition-Based Quantum Circuit Design,2024,10.1145/3688856,Article
+LC0041,A Multi-Lingual Benchmark for Property-Based Testing of Quantum Programs,2023,10.1145/3528230.3528395,Conference paper
+LC0042,An Adaptation of the UML Testing Profile for Quantum Software Testing,2024,10.36561/ing.27.18,Article
+LC0043,Analysis of quantum entanglement in quantum programs using stabilizer formalism,2015,10.4204/eptcs.195.19,Conference paper
+LC0045,An empirical study into the effects of transpilation on quantum circuit smells,2024,10.1007/s10664-024-10461-9,Article
+LC0046,An Empirical Study of Bugs in Quantum Machine Learning Frameworks,2023,10.1109/qsw59989.2023.00018,Conference paper
+LC0047,Application of Combinatorial Testing to Quantum Programs,2021,10.1109/qrs54544.2021.00029,Conference paper
+LC0048,A Preliminary Study on Generating Well-Formed Q# Quantum Programs for Fuzz Testing,2022,10.1109/icstw55395.2022.00033,Conference paper
+LC0049,AQUA: An Agile Process to Develop Quantum Annealing Applications,2026,10.1109/access.2026.3728144,Article
+LC0051,A quantum software modeling language,2022,10.1007/978-3-031-05324-5_6,Book chapter
+LC0052,"Asdf: A Compiler for Qwerty, a Basis-Oriented Quantum Programming Language",2025,10.1145/3696443.3708966,Conference paper
+LC0053,Assessing the Effectiveness of Input and Output Coverage Criteria for Testing Quantum Programs,2021,10.1109/icst49551.2021.00014,Conference paper
+LC0055,A Static Analysis of Entanglement,2025,10.1007/978-3-031-82703-7_3,Conference paper
+LC0056,A Strategy of Dynamic Random Testing with Hybrid Distance Metrics for Quantum Programs,2024,10.1109/qrs62785.2024.00011,Conference paper
+LC0057,A Structured Lifecycle Model for Quantum Software Engineering: Bridging Technical Challenges and Future Directions,2026,10.1049/sfw2/7827044,Article
+LC0058,A Survey of Functional Testing and Validation of Quantum Circuits,2026,10.1109/mdat.2026.3698368,Article
+LC0060,A Survey on Fuzz Testing for Quantum Computing,2025,10.1109/chilecon66915.2025.11476310,Conference paper
+LC0061,"A systematic exploration of quantum software engineering in the NISQ era: Methods, lifecycle practices, and a taxonomy of challenges",2026,10.1016/j.neucom.2026.132809,Review
+LC0062,A Testing Pipeline for Quantum Computing Applications,2023,10.1109/qsw59989.2023.00016,Conference paper
+LC0063,A tool for quantum software evolution,2020,,Conference paper
+LC0064,A Unified Interface for Framework-Agnostic Quantum Circuit Construction Based on Tokenized Text Input,2026,10.1002/spe.70051,Article
+LC0065,AutoFid: Adaptive and Noise-Aware Fidelity Measurement for Quantum Programs via Circuit Graph Analysis,2025,10.1109/ase63991.2025.00216,Conference paper
+LC0066,Automated Flakiness Detection in Quantum Software Bug Reports,2024,10.1109/qce60285.2024.10274,Conference paper
+LC0067,Automated quantum algorithm design using a domain-specific language,2026,10.1140/epjqt/s40507-026-00472-4,Article
+LC0068,Automated Testing and Deployment Strategies for Quantum Algorithms,2024,10.1109/ic3i61595.2024.10829232,Conference paper
+LC0069,Automatically Refining Assertions for Efficient Debugging of Quantum Programs,2025,10.1109/qce65121.2025.00088,Conference paper
+LC0070,Automatic Diagnosis of Quantum Software Bug-Fix Motifs,2023,10.18293/seke2023-196,Conference paper
+LC0071,Automatic generation of test circuits for the verification of Quantum deterministic algorithms,2022,10.1145/3549036.3562055,Conference paper
+LC0072,"Benchmarking the performance of quantum computing software for quantum circuit creation, manipulation and compilation",2025,10.1038/s43588-025-00792-y,Article
+LC0073,Bounding Rounding Errors in the Simulation of Quantum Circuits,2024,10.1109/qsw62656.2024.00024,Conference paper
+LC0074,Bridging the Quantum Divide: Aligning Academic and Industry Goals in Software Engineering,2025,10.1109/q-se66736.2025.00013,Conference paper
+LC0075,Bug Classification in quantum software: a rule-based framework and its evaluation,2026,10.1007/s10515-025-00585-7,Article
+LC0076,Bug-Locating Method Based on Statistical Testing for Quantum Programs,2025,10.1109/tse.2025.3597316,Article
+LC0077,Bugs4Q: A benchmark of existing bugs to enable controlled testing and debugging studies for quantum programs,2023,10.1016/j.jss.2023.111805,Article
+LC0078,Bugs4Q: A Benchmark of Real Bugs for Quantum Programs,2021,10.1109/ase51524.2021.9678908,Conference paper
+LC0079,Bugs in Quantum computing platforms: An empirical study,2022,10.1145/3527330,Article
+LC0081,Challenges in Quantum Programs Analysis,2026,10.1007/s10009-026-00845-1,Article
+LC0082,"CircInspect: Integrating Visual Circuit Analysis, Abstraction, and Real-Time Development in Quantum Debugging",2024,10.1109/qce60285.2024.00119,Conference paper
+LC0083,Circuit Width Estimation via Effect Typing and Linear Dependency,2025,10.1145/3737282,Article
+LC0084,Code generation for classical-quantum software systems modeled in UML,2025,10.1007/s10270-024-01259-w,Article
+LC0085,Cognitive Software Engineering with QoS Awareness for Hybrid Quantum Systems,2026,10.1109/esmarta70636.2026.11652082,Conference paper
+LC0087,Compiling Quantamorphisms for the IBM Q Experience,2022,10.1109/tse.2021.3117515,Article
+LC0089,Cross-Ecosystem Bug Classification in Quantum Software,2026,10.1109/iccmc69250.2026.11624722,Conference paper
+LC0090,Cross-Platform Testing of Quantum Computing Platforms,2022,10.1109/icse-companion55297.2022.9793819,Conference paper
+LC0092,Delta Debugging for Property-Based Regression Testing of Quantum Programs,2024,10.1145/3643667.3648219,Conference paper
+LC0093,Design by Contract Framework for Quantum Software,2023,10.1109/q-se59154.2023.00010,Conference paper
+LC0094,Designing a Meta-Model for the Eclipse Qrisp eDSL for High-Level Quantum Programming,2025,10.5220/0013121000003896,Conference paper
+LC0096,Design of classical-quantum systems with UML,2022,10.1007/s00607-022-01091-4,Article
+LC0098,Distinguishing Quantum Software Bugs from Hardware Noise: A Statistical Approach,2025,10.1109/qce65121.2025.00096,Conference paper
+LC0099,Distributing Quantum Computation Across Multiple NISQ Computers,2024,10.1109/qce60285.2024.10346,Conference paper
+LC0101,Domain-Driven Modeling of Combinatorial Constraint Satisfaction Problems for Quantum Solvers,2026,10.5220/0014833500004015,Conference paper
+LC0103,Dynamic analysis of quantum annealing programs,2023,10.1016/j.jss.2023.111683,Article
+LC0104,EmuPlat: A Framework-Agnostic Platform for Quantum Hardware Emulation with Validated Transpiler-to-Pulse Pipeline,2026,10.1145/3773656.3773674,Conference paper
+LC0105,Engineering Hybrid Software Systems,2024,10.1007/978-3-031-64136-7_9,Book chapter
+LC0106,Engineering the development of quantum programs: Application to the Boolean satisfiability problem,2022,10.1016/j.advengsoft.2022.103216,Article
+LC0107,Enhancing LLM-based Quantum Code Generation with Multi-Agent Optimization and Quantum Error Correction,2025,10.1109/dac63849.2025.11133316,Conference paper
+LC0108,"Equivalence, identity, and unitarity checking in black-box testing of quantum programs",2024,10.1016/j.jss.2024.112000,Article
+LC0110,Exact Inference for Quantum Circuits: A Testing Oracle for Quantum Software Stacks,2025,10.1109/ase63991.2025.00203,Conference paper
+LC0111,Exploiting Quantum Assertions for Error Mitigation and Quantum Program Debugging,2022,10.1109/iccd56317.2022.00028,Conference paper
+LC0112,Exploring design patterns in quantum software: a case study,2025,10.1007/s00607-025-01467-2,Article
+LC0113,Extending C++ for Heterogeneous Quantum-Classical Computing,2021,10.1145/3462670,Article
+LC0114,Extending classical test to quantum,2005,10.1117/12.623715,Conference paper
+LC0115,Extending Python for Quantum-classical Computing via Quantum Just-in-time Compilation,2022,10.1145/3544496,Article
+LC0116,Faster and Better Quantum Software Testing through Specification Reduction and Projective Measurements,2025,10.1145/3714468,Article
+LC0117,First experiences of teaching quantum computing,2021,10.1007/s11227-020-03376-x,Article
+LC0118,Formalization of Structural Test Cases Coverage Criteria for Quantum Software Testing,2023,10.1007/s10773-022-05271-y,Article
+LC0120,From Constraint to Code: DQI-Kit-A Software Framework for Decoded Quantum Interferometry,2026,10.1109/qsw72780.2026.00022,Conference paper
+LC0121,From Ideal to Noisy: Adapting Property-Based Testing for Real-World Noisy Quantum Computers,2025,10.1109/qce65121.2025.00053,Conference paper
+LC0125,Gate Branch Coverage: A Metric for Quantum Software Testing,2024,10.1145/3663531.3664753,Conference paper
+LC0126,Generating Compilers for Qubit Mapping and Routing,2026,10.1145/3776720,Article
+LC0127,Generating Failing Test Suites for Quantum Programs With Search,2021,10.1007/978-3-030-88106-1_2,Conference paper
+LC0128,Generating failing test suites for quantum programs with search (hot off the press track at GECCO 2022),2022,10.1145/3520304.3534067,Conference paper
+LC0129,Generating Formally Verified Quantum Fourier Transform Algorithms,2024,10.1007/978-3-031-66997-2_15,Conference paper
+LC0130,Generating Property-Based Tests for Quantum Algorithms,2026,10.1007/978-981-96-7423-7_2,Conference paper
+LC0131,Generation of Classical-Quantum Code from UML models,2023,10.1109/qce57702.2023.10202,Conference paper
+LC0132,How Aware Are We of Test Smells in Quantum Software Systems? A Preliminary Empirical Evaluation,2024,10.1145/3701625.3701676,Conference paper
+LC0133,How to Bake Quantum into Your Pet Petri Nets and Have Your Net Theory Too,2021,10.1007/978-3-030-87568-8_1,Conference paper
+LC0136,Hybrid Path-Sums for Hybrid Quantum Programs,2026,10.1145/3808314,Article
+LC0137,Hybrid (Quantum-Classical) Service Applications Deployment Configuration System,2026,10.1007/978-981-96-7423-7_1,Conference paper
+LC0139,Identifying Bug Patterns in Quantum Programs,2021,10.1109/q-se52541.2021.00011,Conference paper
+LC0140,Identifying Flakiness in Quantum Programs,2023,10.1109/esem56168.2023.10304850,Conference paper
+LC0141,Identifying Flaky Tests in Quantum Code: A Machine Learning Approach,2025,10.1109/saner-c66551.2025.00031,Conference paper
+LC0142,Implementing an environment for hybrid software evaluation,2024,10.1016/j.scico.2024.103109,Article
+LC0143,Industry Expectations and Skill Demands in Quantum Software Testing,2026,10.1145/3786150.3788614,Conference paper
+LC0145,"Insights on Quantum Software Functional Size Measurement: Key Concepts, Challenges and Motivations",2025,10.1109/gcet68529.2025.11450896,Conference paper
+LC0147,Investigating Quantum Cause-Effect Graphs,2023,10.1145/3528230.3529186,Conference paper
+LC0148,Is Measurement Enough? Rethinking Output Validation in Quantum Program Testing,2025,10.1109/ase63991.2025.00324,Conference paper
+LC0149,Is Your quantum Program Bug-Free?,2020,10.1145/3377816.3381731,Conference paper
+LC0150,KDM to UML Model Transformation for Quantum Software Modernization,2021,10.1007/978-3-030-85347-1_16,Conference paper
+LC0152,Let's do it right the first time: Survey on security concerns in the way to quantum software engineering,2023,10.1016/j.neucom.2023.03.060,Article
+LC0154,Liquifying Quantum-Classical Software-Intensive System of Systems,2024,10.1109/saner-c62648.2024.00028,Conference paper
+LC0155,Locating Buggy Segments in Quantum Program Debugging,2024,10.1145/3639476.3639761,Conference paper
+LC0157,M2QCode: A Model-Driven Framework for Generating Multi-Platform Quantum Programs,2025,10.1109/ase63991.2025.00301,Conference paper
+LC0158,"Metamodel and Formalization to Model, Transform, Deploy, and Execute Quantum Workflows",2024,10.1007/978-3-031-68165-3_6,Conference paper
+LC0159,Metamorphic testing of oracle quantum programs,2023,10.1145/3528230.3529189,Conference paper
+LC0160,MetaMorphQ: Physics-Based Metamorphic Testing of Variational Quantum Circuits,2026,10.1109/qsw72780.2026.00026,Conference paper
+LC0161,Methods and tools to improve quantum software quality: a survey,2024,10.1515/9783111342276-012,Book chapter
+LC0162,MindLint: A Static Analysis Tool for MindQuantum-Based Applications,2025,10.1109/qrs-c65679.2025.00098,Conference paper
+LC0163,Mitigating Noise in Quantum Software Testing Using Machine Learning,2024,10.1109/tse.2024.3462974,Article
+LC0164,Model-Based Testing of Quantum Computations,2025,10.1007/978-3-031-72044-4_7,Conference paper
+LC0165,Model-driven development of heterogeneous quantum models for multi-vehicle route planning,2025,10.24132/csrn.2025-a29,Conference paper
+LC0166,Model-Driven Engineering for Quantum Programming: A Case Study on Ground State Energy Calculation,2024,10.1109/compsac61105.2024.00378,Conference paper
+LC0167,Model-Driven Optimization for Quantum Program Synthesis with MOMoT,2023,10.1109/models-c59198.2023.00100,Conference paper
+LC0169,"Modeling Quantum programs: Challenges, initial results, and research directions",2020,10.1145/3412451.3428499,Conference paper
+LC0170,Modelling Quantum Circuits with UML,2021,10.1109/q-se52541.2021.00009,Conference paper
+LC0171,Modelling Quantum Software: An Annotated Bibliography,2024,10.36561/ing.27.19,Article
+LC0172,Modular Architecture for Classical Simulation of Quantum Circuits,2022,10.1109/qce53715.2022.00127,Conference paper
+LC0173,MorphQ++: A Reproducibility Study of Metamorphic Testing on Quantum Compilers,2024,10.1145/3691621.3694959,Conference paper
+LC0174,MorphQ++: A Reproducibility Study of Metamorphic Testing on Quantum Compilers,2024,10.1145/3695750.3695823,Conference paper
+LC0175,MorphQ: Metamorphic Testing of the Qiskit Quantum Computing Platform,2023,10.1109/icse48619.2023.00202,Conference paper
+LC0176,Muskit: A Mutation Analysis Tool for Quantum Software Testing,2021,10.1109/ase51524.2021.9678563,Conference paper
+LC0177,Mutation-based test generation for quantum programs with multi-objective search,2022,10.1145/3512290.3528869,Conference paper
+LC0178,Mutation Testing of Quantum Programs: A Case Study With Qiskit,2022,10.1109/tqe.2022.3195061,Article
+LC0179,Mutation Testing of Quantum Programs Written in QISKit,2022,10.1109/icse-companion55297.2022.9793776,Conference paper
+LC0181,Non-functional requirements for quantum programs,2021,,Conference paper
+LC0182,NovaQ: Improving Quantum Program Testing through Diversity-Guided Test Case Generation,2025,10.1109/ase63991.2025.00335,Conference paper
+LC0183,On Repairing Quantum Programs Using ChatGPT,2024,10.1145/3643667.3648223,Conference paper
+LC0184,On testing quantum programs,2019,10.1109/icse-nier.2019.00023,Conference paper
+LC0185,On the Impact of Affine Loop Transformations in Qubit Allocation,2021,10.1145/3465409,Article
+LC0187,Operations Patterns for Hybrid Quantum Applications,2025,10.5220/0013246900003950,Conference paper
+LC0189,Optimization of Quantum Symbolic Execution; [量子符号执行的优化],2023,10.11936/bjutxb2022090045,Article
+LC0191,Poster: Fuzz Testing of Quantum Program,2021,10.1109/icst49551.2021.00061,Conference paper
+LC0192,Pre-execution Preventability of Bugs in GPU-Accelerated Quantum Software Stacks: An Empirical Study,2026,10.1007/978-3-032-29918-5_5,Conference paper
+LC0194,Preparation and Utilization of Mixed States for Testing Quantum Programs—RCR Report,2026,10.1145/3786776,Article
+LC0207,Projection-based runtime assertions for testing and debugging Quantum programs,2020,10.1145/3428218,Article
+LC0208,Property-based Testing of Quantum Programs in Q#,2020,10.1145/3387940.3391459,Conference paper
+LC0210,QBugLM: An Agentic Benchmarking Framework for LLM-based Quantum Software Debugging,2026,10.1109/qsw72780.2026.00028,Conference paper
+LC0211,QBugs: A Collection of Reproducible Bugs in Quantum Algorithms and a Supporting Infrastructure to Enable Controlled Quantum Software Testing and Debugging Experiments,2021,10.1109/q-se52541.2021.00013,Conference paper
+LC0212,QChecker: Detecting Bugs in Quantum Programs via Static Analysis,2023,10.1109/q-se59154.2023.00014,Conference paper
+LC0214,QDiff: Differential Testing of Quantum Software Stacks,2021,10.1109/ase51524.2021.9678792,Conference paper
+LC0215,QEMI: A Quantum Software Stacks Testing Framework via Equivalence Modulo Inputs,2026,10.1007/978-3-032-22774-4_8,Conference paper
+LC0216,Q#: Enabling scalable quantum computing and development with a high-level DSL,2018,10.1145/3183895.3183901,Conference paper
+LC0217,QGMR: A New Quantum Mutation Testing Operator,2026,10.1109/saner-c67878.2026.00056,Conference paper
+LC0218,Qiskit HumanEval: An Evaluation Benchmark for Quantum Code Generative Models,2024,10.1109/qce60285.2024.00137,Conference paper
+LC0219,QMutPy: A mutation testing tool for Quantum algorithms and applications in Qiskit,2022,10.1145/3533767.3543296,Conference paper
+LC0220,QRev: migrating quantum code towards hybrid information systems,2022,10.1007/s11219-021-09574-x,Article
+LC0221,QSOC: Quantum Service-Oriented Computing,2021,10.1007/978-3-030-87568-8_3,Conference paper
+LC0222,QSSA: An SSA-Based IR for Quantum Computing,2022,10.1145/3497776.3517772,Conference paper
+LC0223,QuaFL: A typed DSL for quantum programming,2013,10.1145/2505351.2505357,Conference paper
+LC0224,QuanTest: Entanglement-Guided Testing of Quantum Neural Network Systems,2025,10.1145/3688840,Article
+LC0225,Quantum assistant: Specialization of multimodal vision-language models for quantum computing,2027,10.1016/j.eswa.2026.133931,Article
+LC0226,Quantum circuit mutants: Empirical analysis and recommendations,2025,10.1007/s10664-025-10643-z,Article
+LC0228,QuantumCode2Vec: Towards Learned Representations for Quantum Software Engineering Tasks,2026,10.1145/3803437.3805593,Conference paper
+LC0229,Quantum entanglement analysis based on abstract interpretation,2008,10.1007/978-3-540-69166-2_18,Conference paper
+LC0230,Quantum Program Linting with LLMs: Emerging Results from a Comparative Study,2025,10.1109/qce65121.2025.10316,Conference paper
+LC0231,Quantum Program Testing Through Commuting Pauli Strings on IBM's Quantum Computers,2024,10.1145/3691620.3695275,Conference paper
+LC0232,"Quantum Resource Management in the NISQ Era: Challenges, Vision, and a Runtime Framework",2025,10.1109/chilecon66915.2025.11476009,Conference paper
+LC0233,Quantum Serverless paradigm and application development using the QFaaS framework,2025,10.1016/b978-0-443-29096-1.00002-7,Book chapter
+LC0234,"Quantum Services Engineering: development, quality, testing, and security (Q-SERV Project)",2024,,Conference paper
+LC0236,Quantum Software Ecosystem Design,2024,10.1007/978-3-031-64136-7_7,Book chapter
+LC0238,Quantum Software Engineering 101,2026,10.1145/3774748.3776595,Conference paper
+LC0240,Quantum Software Engineering: A New Genre of Computing,2024,10.1145/3663531.3664750,Conference paper
+LC0241,Quantum Software Engineering Challenges from Developers' Perspective: Mapping Research Challenges to the Proposed Workflow Model,2023,10.1109/qce57702.2023.10204,Conference paper
+LC0242,Quantum Software Engineering: Roadmap and Challenges Ahead,2025,10.1145/3712002,Article
+LC0243,Quantum software models: Density matrix for universal software design,2022,10.1007/978-3-031-05324-5_7,Book chapter
+LC0244,Quantum Software Models: Quantum Modules Tomography and Recovery Theorem,2023,10.18293/seke2023-214,Conference paper
+LC0245,Quantum Software Models: Software Density Matrix is a Perfect Direct Sum of Module Matrices,2022,10.18293/seke2022-158,Conference paper
+LC0246,Quantum Software Models: The Density Matrix for Classical and Quantum Software Systems Design,2021,10.1109/q-se52541.2021.00008,Conference paper
+LC0247,Quantum software testing,2020,,Conference paper
+LC0248,Quantum Software Testing 101,2024,10.1145/3639478.3643059,Conference paper
+LC0249,Quantum Software Testing: A Brief Introduction,2023,10.1109/icse-companion58688.2023.00093,Conference paper
+LC0250,"Quantum Software Testing: Challenges, Early Achievements, and Opportunities",2022,,Article
+LC0251,Quantum software testing: Current trends and emerging proposals,2022,10.1007/978-3-031-05324-5_9,Book chapter
+LC0252,Quantum software testing: State of the art,2023,10.1002/smr.2419,Review
+LC0253,Quantum symbolic execution,2023,10.1007/s11128-023-04144-5,Article
+LC0255,Quantum Testing in the Wild: A Case Study with Qiskit Algorithms,2025,10.1109/saner64311.2025.00079,Conference paper
+LC0256,QuantumUnit: A Proposal for Classic Multi-qubit Assertion Development,2025,10.1007/978-3-031-70807-7_9,Conference paper
+LC0257,QuanUML: Towards A Modeling Language for Model-Driven Quantum Software Development,2025,10.1109/compsac65507.2025.00168,Conference paper
+LC0258,QuCAT: A Combinatorial Testing Tool for Quantum Software,2023,10.1109/ase56229.2023.00062,Conference paper
+LC0259,Quingo: A Programming Framework for Heterogeneous Quantum-Classical Computing with NISQ Features,2021,10.1145/3483528,Article
+LC0260,Quito: A Coverage-Guided Test Generator for Quantum Programs,2021,10.1109/ase51524.2021.9678798,Conference paper
+LC0261,QuMuS: A scalable tool for quantum mutant testing on NISQ hardware,2026,10.1016/j.softx.2026.102651,Article
+LC0262,QuraTest: Integrating Quantum Specific Features in Quantum Program Testing,2023,10.1109/ase56229.2023.00196,Conference paper
+LC0263,QuSBT: Search-Based Testing of Quantum Programs,2022,10.1109/icse-companion55297.2022.9793826,Conference paper
+LC0264,QuSecVerify: Automated Verification Framework for Quantum Cybersecurity Software,2026,10.1109/qpain69676.2026.11546456,Conference paper
+LC0265,qWard: A Unified Toolkit for Pre- and Post-Runtime Quantum Circuit Metrics,2025,10.1109/chilecon66915.2025.11476435,Conference paper
+LC0266,Reo coordination model for simulation of quantum internet software,2018,10.1007/978-3-030-04771-9_23,Conference paper
+LC0267,Requirements for quantum software platforms,2020,,Conference paper
+LC0268,Reverse Engineering of Classical-Quantum Programs,2024,10.5220/0012535000003687,Conference paper
+LC0269,Reverse Engineering of Hamiltonian Expressions from D-Wave programs,2022,10.1109/qsw55613.2022.00018,Conference paper
+LC0270,Reverse Engineering of OpenQASM3 Quantum Programs to KDM Models,2023,10.5220/0011963000003464,Conference paper
+LC0271,Reverse engineering of quantum programs toward kdm models,2020,10.1007/978-3-030-58793-2_20,Conference paper
+LC0272,Rule-Based Hardware-Configurable Static Analysis for Quantum Programs,2025,10.1109/qce65121.2025.00087,Conference paper
+LC0275,ScaffML: A Quantum Behavioral Interface Specification Language for Scaffold,2023,10.1109/qsw59989.2023.00024,Conference paper
+LC0277,Shaking Up Quantum Simulators with Fuzzing and Rigour,2025,10.1145/3763100,Article
+LC0278,Software architecture for quantum computing systems — A systematic review,2023,10.1016/j.jss.2023.111682,Article
+LC0279,Software modernization to embrace quantum technology,2021,10.1016/j.advengsoft.2020.102933,Note
+LC0280,Software Testing in the Quantum World,2026,10.1109/mc.2026.3655854,Article
+LC0281,Static Analysis and Transformation for Quantum Programming Languages,2025,10.1109/ms.2025.3566634,Article
+LC0283,Static Analysis of Quantum Programs,2025,10.1007/978-3-031-74776-2_1,Conference paper
+LC0284,Statistical Assertions for Debugging Quantum Circuits and States in CUDA-Q,2025,10.1109/qce65121.2025.00227,Conference paper
+LC0285,Statistical assertions for validating patterns and finding bugs in quantum programs,2019,10.1145/3307650.3322213,Conference paper
+LC0286,Statistical Testing of Quantum Programs via Fixed-Point Amplitude Amplification,2024,10.1145/3689716,Article
+LC0287,Superoperators for Quantum Software Engineering,2024,10.1007/978-3-031-64136-7_3,Book chapter
+LC0288,Supporting Static Program Analysis and Transformation of Quantum-Based Languages,2024,10.1109/qce60285.2024.00103,Conference paper
+LC0289,Symbolic Quantum Programming for Supporting Applications of Quantum Computing Technologies,2023,10.1145/3594671.3594688,Conference paper
+LC0291,Technical debts and faults in open-source quantum software systems: An empirical study,2022,10.1016/j.jss.2022.111458,Article
+LC0292,Testing and Debugging Quantum Circuits,2024,10.1109/tqe.2024.3374879,Article
+LC0293,Testing and Debugging Quantum Programs: The Road to 2030,2025,10.1145/3715106,Article
+LC0294,Testing Multi-Subroutine Quantum Programs: From Unit Testing to Integration Testing,2024,10.1145/3656339,Article
+LC0295,Testing quantum programs using Q# and Microsoft quantum development kit,2021,,Conference paper
+LC0298,The Landscape of Quantum Software Testing Tools,2025,10.1109/ms.2025.3578154,Article
+LC0299,The quantum frontier of software engineering: A systematic mapping study,2024,10.1016/j.infsof.2024.107525,Review
+LC0300,The Quantum Program Dependence Graph and its uses in Quantum Software Development,2025,10.1109/q-se66736.2025.00014,Conference paper
+LC0302,Tierkreis: a Dataflow Framework for Hybrid Quantum-Classical Computing,2022,10.1109/qcs56647.2022.00007,Conference paper
+LC0304,Toward automatic verification of quantum programs,2019,10.1007/s00165-018-0465-3,Article
+LC0305,Toward Reliable Oracle Verification of Quantum Programs Under Noise and Resource Constraints,2026,10.1145/3803437.3804871,Conference paper
+LC0306,Towards a Quantum Software Modeling Language,2020,10.1145/3387940.3392183,Conference paper
+LC0307,Towards Defect Prediction for Quantum Software,2025,10.1109/q-se66736.2025.00007,Conference paper
+LC0308,Towards Model-Driven Quantum Software Engineering,2021,10.1109/q-se52541.2021.00010,Conference paper
+LC0309,Towards Quantum Program Bug Datasets and Benchmarking,2026,10.1145/3770855.3817560,Conference paper
+LC0310,Towards Quantum Requirements Engineering,2023,10.1109/rew57809.2023.00072,Conference paper
+LC0311,Towards Quantum Software for Quantum Simulation,2026,10.1145/3786150.3788611,Conference paper
+LC0312,Towards Quantum Software Requirements Engineering,2023,10.1109/qce57702.2023.10201,Conference paper
+LC0313,Transforming Quantum Programmes in KDM to Quantum Design Models in UML,2025,10.15388/24-infor582,Article
+LC0315,Twist: Sound reasoning for purity and entanglement in Quantum programs,2022,10.1145/3498691,Article
+LC0316,Understanding the Impact of Quantum Noise on Quantum Programs,2023,10.1109/saner56733.2023.00047,Conference paper
+LC0318,Verification and Validation of Quantum Software,2024,10.1007/978-3-031-64136-7_5,Book chapter
+LC0320,When Abstraction Breaks Physics: Rethinking Modular Design in Quantum Software,2025,10.1109/ase63991.2025.00336,Conference paper
+LC0322,Generation of Quantum Software From Truth Tables,2025,10.1002/spe.3426,Article
+LC0327,Socio-Technical Well-Being of Quantum Software Communities: An Overview on Community Smells,2026,10.1007/978-3-032-04207-1_4,Conference paper
+LC0330,Dynamic Software Product Lines for Run-Time Adaptations in Quantum Software,2025,10.1109/QCE65121.2025.10312,Conference paper
+LC0331,A software product line approach for developing hybrid software systems,2025,10.1016/j.infsof.2024.107625,Article
+LC0333,The Smelly Eight: An Empirical Study on the Prevalence of Code Smells in Quantum Computing,2023,10.1109/ICSE48619.2023.00041,Conference paper
+LC0334,QNet: exploring deep learning for quantum code smell detection,2025,10.1007/s11219-025-09724-5,Article
+LC0335,Undermining Quantum Circuit Obfuscation: Insights from Structural Analysis,2025,10.1109/HOST64725.2025.11050070,Conference paper

@@ -1,0 +1,1045 @@
+{
+  "F4": "PENDING_RESEARCHER_APPROVAL",
+  "additional_code_sha256": {
+    "src/qcc/acm_figure_support.py": "25aab3a694768c5978f6ad18266cf31112a9adf99937966e4de3d427918b9ca9"
+  },
+  "approved_support": {
+    "cells": [
+      {
+        "family_id": "SYN-RQ2-C0001",
+        "item_ids": [
+          "LC0293-RQ2-012"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0293"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0001",
+        "item_ids": [
+          "LC0229-RQ2-001"
+        ],
+        "mode": "FORMAL",
+        "paper_ids": [
+          "LC0229"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0001",
+        "item_ids": [
+          "LC0019-RQ2-001",
+          "LC0026-RQ2-001",
+          "LC0031-RQ2-002",
+          "LC0031-RQ2-003",
+          "LC0032-RQ2-003",
+          "LC0034-RQ2-001",
+          "LC0040-RQ2-001",
+          "LC0043-RQ2-001",
+          "LC0043-RQ2-002",
+          "LC0052-RQ2-001",
+          "LC0055-RQ2-001",
+          "LC0061-RQ2-007",
+          "LC0070-RQ2-001",
+          "LC0081-RQ2-001",
+          "LC0081-RQ2-002",
+          "LC0083-RQ2-001",
+          "LC0104-RQ2-001",
+          "LC0104-RQ2-002",
+          "LC0112-RQ2-001",
+          "LC0115-RQ2-001",
+          "LC0118-RQ2-001",
+          "LC0126-RQ2-002",
+          "LC0132-RQ2-001",
+          "LC0133-RQ2-001",
+          "LC0141-RQ2-001",
+          "LC0141-RQ2-002",
+          "LC0141-RQ2-003",
+          "LC0141-RQ2-004",
+          "LC0141-RQ2-005",
+          "LC0142-RQ2-001",
+          "LC0152-RQ2-007",
+          "LC0152-RQ2-008",
+          "LC0152-RQ2-009",
+          "LC0157-RQ2-001",
+          "LC0161-RQ2-001",
+          "LC0162-RQ2-001",
+          "LC0185-RQ2-001",
+          "LC0212-RQ2-001",
+          "LC0216-RQ2-002",
+          "LC0221-RQ2-001",
+          "LC0222-RQ2-001",
+          "LC0223-RQ2-001",
+          "LC0230-RQ2-001",
+          "LC0230-RQ2-002",
+          "LC0242-RQ2-006",
+          "LC0246-RQ2-001",
+          "LC0272-RQ2-001",
+          "LC0283-RQ2-001",
+          "LC0283-RQ2-002",
+          "LC0291-RQ2-001",
+          "LC0300-RQ2-001",
+          "LC0302-RQ2-001",
+          "LC0307-RQ2-001",
+          "LC0315-RQ2-001",
+          "LC0318-RQ2-003",
+          "LC0318-RQ2-005",
+          "LC0318-RQ2-006",
+          "LC0318-RQ2-008",
+          "LC0333-RQ2-001",
+          "LC0334-RQ2-002",
+          "LC0335-RQ2-001"
+        ],
+        "mode": "STATIC",
+        "paper_ids": [
+          "LC0019",
+          "LC0026",
+          "LC0031",
+          "LC0032",
+          "LC0034",
+          "LC0040",
+          "LC0043",
+          "LC0052",
+          "LC0055",
+          "LC0061",
+          "LC0070",
+          "LC0081",
+          "LC0083",
+          "LC0104",
+          "LC0112",
+          "LC0115",
+          "LC0118",
+          "LC0126",
+          "LC0132",
+          "LC0133",
+          "LC0141",
+          "LC0142",
+          "LC0152",
+          "LC0157",
+          "LC0161",
+          "LC0162",
+          "LC0185",
+          "LC0212",
+          "LC0216",
+          "LC0221",
+          "LC0222",
+          "LC0223",
+          "LC0230",
+          "LC0242",
+          "LC0246",
+          "LC0272",
+          "LC0283",
+          "LC0291",
+          "LC0300",
+          "LC0302",
+          "LC0307",
+          "LC0315",
+          "LC0318",
+          "LC0333",
+          "LC0334",
+          "LC0335"
+        ],
+        "publications": 46
+      },
+      {
+        "family_id": "SYN-RQ2-C0002",
+        "item_ids": [
+          "LC0310-RQ2-003"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0310"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0002",
+        "item_ids": [
+          "LC0020-RQ2-002",
+          "LC0020-RQ2-003",
+          "LC0058-RQ2-011",
+          "LC0061-RQ2-003",
+          "LC0073-RQ2-001",
+          "LC0087-RQ2-001",
+          "LC0110-RQ2-003",
+          "LC0126-RQ2-001",
+          "LC0129-RQ2-001",
+          "LC0136-RQ2-001",
+          "LC0136-RQ2-002",
+          "LC0137-RQ2-001",
+          "LC0161-RQ2-008",
+          "LC0171-RQ2-003",
+          "LC0187-RQ2-005",
+          "LC0236-RQ2-004",
+          "LC0241-RQ2-001",
+          "LC0242-RQ2-007",
+          "LC0251-RQ2-003",
+          "LC0252-RQ2-003",
+          "LC0264-RQ2-001",
+          "LC0275-RQ2-001",
+          "LC0304-RQ2-001",
+          "LC0304-RQ2-002",
+          "LC0310-RQ2-001",
+          "LC0310-RQ2-002",
+          "LC0318-RQ2-001",
+          "LC0318-RQ2-002"
+        ],
+        "mode": "FORMAL",
+        "paper_ids": [
+          "LC0020",
+          "LC0058",
+          "LC0061",
+          "LC0073",
+          "LC0087",
+          "LC0110",
+          "LC0126",
+          "LC0129",
+          "LC0136",
+          "LC0137",
+          "LC0161",
+          "LC0171",
+          "LC0187",
+          "LC0236",
+          "LC0241",
+          "LC0242",
+          "LC0251",
+          "LC0252",
+          "LC0264",
+          "LC0275",
+          "LC0304",
+          "LC0310",
+          "LC0318"
+        ],
+        "publications": 23
+      },
+      {
+        "family_id": "SYN-RQ2-C0002",
+        "item_ids": [
+          "LC0024-RQ2-002",
+          "LC0058-RQ2-015",
+          "LC0189-RQ2-001",
+          "LC0253-RQ2-001"
+        ],
+        "mode": "HYBRID",
+        "paper_ids": [
+          "LC0024",
+          "LC0058",
+          "LC0189",
+          "LC0253"
+        ],
+        "publications": 4
+      },
+      {
+        "family_id": "SYN-RQ2-C0003",
+        "item_ids": [
+          "LC0028-RQ2-002",
+          "LC0031-RQ2-001",
+          "LC0032-RQ2-001",
+          "LC0032-RQ2-002",
+          "LC0037-RQ2-002",
+          "LC0047-RQ2-002",
+          "LC0053-RQ2-002",
+          "LC0056-RQ2-002",
+          "LC0057-RQ2-001",
+          "LC0058-RQ2-003",
+          "LC0058-RQ2-004",
+          "LC0058-RQ2-005",
+          "LC0058-RQ2-006",
+          "LC0058-RQ2-007",
+          "LC0058-RQ2-008",
+          "LC0058-RQ2-012",
+          "LC0058-RQ2-013",
+          "LC0058-RQ2-014",
+          "LC0062-RQ2-001",
+          "LC0093-RQ2-001",
+          "LC0098-RQ2-001",
+          "LC0108-RQ2-001",
+          "LC0108-RQ2-002",
+          "LC0108-RQ2-003",
+          "LC0110-RQ2-002",
+          "LC0111-RQ2-001",
+          "LC0111-RQ2-002",
+          "LC0111-RQ2-003",
+          "LC0111-RQ2-004",
+          "LC0111-RQ2-005",
+          "LC0116-RQ2-002",
+          "LC0127-RQ2-002",
+          "LC0128-RQ2-002",
+          "LC0148-RQ2-001",
+          "LC0152-RQ2-005",
+          "LC0152-RQ2-006",
+          "LC0155-RQ2-002",
+          "LC0161-RQ2-009",
+          "LC0176-RQ2-002",
+          "LC0184-RQ2-002",
+          "LC0187-RQ2-004",
+          "LC0194-RQ2-003",
+          "LC0207-RQ2-001",
+          "LC0208-RQ2-002",
+          "LC0214-RQ2-002",
+          "LC0216-RQ2-001",
+          "LC0231-RQ2-002",
+          "LC0238-RQ2-001",
+          "LC0238-RQ2-002",
+          "LC0242-RQ2-005",
+          "LC0249-RQ2-002",
+          "LC0251-RQ2-002",
+          "LC0252-RQ2-002",
+          "LC0252-RQ2-004",
+          "LC0255-RQ2-002",
+          "LC0256-RQ2-001",
+          "LC0258-RQ2-002",
+          "LC0260-RQ2-002",
+          "LC0263-RQ2-002",
+          "LC0264-RQ2-003",
+          "LC0264-RQ2-004",
+          "LC0265-RQ2-001",
+          "LC0277-RQ2-004",
+          "LC0284-RQ2-001",
+          "LC0284-RQ2-002",
+          "LC0284-RQ2-003",
+          "LC0285-RQ2-001",
+          "LC0285-RQ2-002",
+          "LC0285-RQ2-003",
+          "LC0286-RQ2-001",
+          "LC0293-RQ2-008",
+          "LC0293-RQ2-009",
+          "LC0293-RQ2-010",
+          "LC0295-RQ2-002",
+          "LC0295-RQ2-003",
+          "LC0295-RQ2-004",
+          "LC0298-RQ2-009",
+          "LC0298-RQ2-010",
+          "LC0315-RQ2-002",
+          "LC0316-RQ2-001",
+          "LC0318-RQ2-016"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0028",
+          "LC0031",
+          "LC0032",
+          "LC0037",
+          "LC0047",
+          "LC0053",
+          "LC0056",
+          "LC0057",
+          "LC0058",
+          "LC0062",
+          "LC0093",
+          "LC0098",
+          "LC0108",
+          "LC0110",
+          "LC0111",
+          "LC0116",
+          "LC0127",
+          "LC0128",
+          "LC0148",
+          "LC0152",
+          "LC0155",
+          "LC0161",
+          "LC0176",
+          "LC0184",
+          "LC0187",
+          "LC0194",
+          "LC0207",
+          "LC0208",
+          "LC0214",
+          "LC0216",
+          "LC0231",
+          "LC0238",
+          "LC0242",
+          "LC0249",
+          "LC0251",
+          "LC0252",
+          "LC0255",
+          "LC0256",
+          "LC0258",
+          "LC0260",
+          "LC0263",
+          "LC0264",
+          "LC0265",
+          "LC0277",
+          "LC0284",
+          "LC0285",
+          "LC0286",
+          "LC0293",
+          "LC0295",
+          "LC0298",
+          "LC0315",
+          "LC0316",
+          "LC0318"
+        ],
+        "publications": 53
+      },
+      {
+        "family_id": "SYN-RQ2-C0003",
+        "item_ids": [
+          "LC0171-RQ2-001",
+          "LC0275-RQ2-002"
+        ],
+        "mode": "FORMAL",
+        "paper_ids": [
+          "LC0171",
+          "LC0275"
+        ],
+        "publications": 2
+      },
+      {
+        "family_id": "SYN-RQ2-C0003",
+        "item_ids": [
+          "LC0069-RQ2-001"
+        ],
+        "mode": "HYBRID",
+        "paper_ids": [
+          "LC0069"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0004",
+        "item_ids": [
+          "LC0024-RQ2-004",
+          "LC0024-RQ2-005",
+          "LC0037-RQ2-001",
+          "LC0041-RQ2-001",
+          "LC0041-RQ2-003",
+          "LC0058-RQ2-009",
+          "LC0058-RQ2-019",
+          "LC0058-RQ2-020",
+          "LC0058-RQ2-021",
+          "LC0060-RQ2-004",
+          "LC0060-RQ2-005",
+          "LC0061-RQ2-004",
+          "LC0061-RQ2-006",
+          "LC0090-RQ2-001",
+          "LC0092-RQ2-002",
+          "LC0110-RQ2-001",
+          "LC0121-RQ2-001",
+          "LC0130-RQ2-001",
+          "LC0152-RQ2-002",
+          "LC0157-RQ2-002",
+          "LC0159-RQ2-001",
+          "LC0160-RQ2-001",
+          "LC0161-RQ2-004",
+          "LC0161-RQ2-005",
+          "LC0173-RQ2-001",
+          "LC0174-RQ2-001",
+          "LC0175-RQ2-002",
+          "LC0208-RQ2-001",
+          "LC0210-RQ2-002",
+          "LC0214-RQ2-001",
+          "LC0215-RQ2-002",
+          "LC0242-RQ2-001",
+          "LC0242-RQ2-002",
+          "LC0242-RQ2-004",
+          "LC0251-RQ2-001",
+          "LC0252-RQ2-001",
+          "LC0255-RQ2-003",
+          "LC0277-RQ2-002",
+          "LC0280-RQ2-001",
+          "LC0293-RQ2-004",
+          "LC0293-RQ2-007",
+          "LC0298-RQ2-003",
+          "LC0298-RQ2-007",
+          "LC0318-RQ2-010",
+          "LC0318-RQ2-012",
+          "LC0318-RQ2-013"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0024",
+          "LC0037",
+          "LC0041",
+          "LC0058",
+          "LC0060",
+          "LC0061",
+          "LC0090",
+          "LC0092",
+          "LC0110",
+          "LC0121",
+          "LC0130",
+          "LC0152",
+          "LC0157",
+          "LC0159",
+          "LC0160",
+          "LC0161",
+          "LC0173",
+          "LC0174",
+          "LC0175",
+          "LC0208",
+          "LC0210",
+          "LC0214",
+          "LC0215",
+          "LC0242",
+          "LC0251",
+          "LC0252",
+          "LC0255",
+          "LC0277",
+          "LC0280",
+          "LC0293",
+          "LC0298",
+          "LC0318"
+        ],
+        "publications": 32
+      },
+      {
+        "family_id": "SYN-RQ2-C0005",
+        "item_ids": [
+          "LC0024-RQ2-001",
+          "LC0024-RQ2-003",
+          "LC0024-RQ2-006",
+          "LC0028-RQ2-001",
+          "LC0047-RQ2-001",
+          "LC0053-RQ2-001",
+          "LC0056-RQ2-001",
+          "LC0058-RQ2-001",
+          "LC0058-RQ2-017",
+          "LC0058-RQ2-018",
+          "LC0060-RQ2-001",
+          "LC0060-RQ2-002",
+          "LC0060-RQ2-003",
+          "LC0060-RQ2-006",
+          "LC0060-RQ2-010",
+          "LC0060-RQ2-011",
+          "LC0060-RQ2-012",
+          "LC0071-RQ2-001",
+          "LC0114-RQ2-001",
+          "LC0114-RQ2-002",
+          "LC0116-RQ2-001",
+          "LC0127-RQ2-001",
+          "LC0128-RQ2-001",
+          "LC0152-RQ2-001",
+          "LC0152-RQ2-003",
+          "LC0161-RQ2-002",
+          "LC0161-RQ2-006",
+          "LC0161-RQ2-007",
+          "LC0173-RQ2-002",
+          "LC0174-RQ2-002",
+          "LC0175-RQ2-001",
+          "LC0177-RQ2-001",
+          "LC0182-RQ2-001",
+          "LC0191-RQ2-001",
+          "LC0194-RQ2-001",
+          "LC0215-RQ2-001",
+          "LC0224-RQ2-001",
+          "LC0225-RQ2-002",
+          "LC0231-RQ2-001",
+          "LC0248-RQ2-001",
+          "LC0249-RQ2-001",
+          "LC0249-RQ2-003",
+          "LC0250-RQ2-001",
+          "LC0250-RQ2-002",
+          "LC0251-RQ2-004",
+          "LC0252-RQ2-006",
+          "LC0258-RQ2-001",
+          "LC0260-RQ2-001",
+          "LC0262-RQ2-001",
+          "LC0262-RQ2-002",
+          "LC0262-RQ2-003",
+          "LC0263-RQ2-001",
+          "LC0277-RQ2-001",
+          "LC0280-RQ2-003",
+          "LC0293-RQ2-001",
+          "LC0293-RQ2-002",
+          "LC0293-RQ2-003",
+          "LC0294-RQ2-004",
+          "LC0298-RQ2-004",
+          "LC0298-RQ2-005",
+          "LC0298-RQ2-006",
+          "LC0298-RQ2-008",
+          "LC0316-RQ2-002",
+          "LC0318-RQ2-009",
+          "LC0318-RQ2-011",
+          "LC0318-RQ2-014",
+          "LC0318-RQ2-015"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0024",
+          "LC0028",
+          "LC0047",
+          "LC0053",
+          "LC0056",
+          "LC0058",
+          "LC0060",
+          "LC0071",
+          "LC0114",
+          "LC0116",
+          "LC0127",
+          "LC0128",
+          "LC0152",
+          "LC0161",
+          "LC0173",
+          "LC0174",
+          "LC0175",
+          "LC0177",
+          "LC0182",
+          "LC0191",
+          "LC0194",
+          "LC0215",
+          "LC0224",
+          "LC0225",
+          "LC0231",
+          "LC0248",
+          "LC0249",
+          "LC0250",
+          "LC0251",
+          "LC0252",
+          "LC0258",
+          "LC0260",
+          "LC0262",
+          "LC0263",
+          "LC0277",
+          "LC0280",
+          "LC0293",
+          "LC0294",
+          "LC0298",
+          "LC0316",
+          "LC0318"
+        ],
+        "publications": 41
+      },
+      {
+        "family_id": "SYN-RQ2-C0005",
+        "item_ids": [
+          "LC0289-RQ2-001"
+        ],
+        "mode": "FORMAL",
+        "paper_ids": [
+          "LC0289"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0005",
+        "item_ids": [
+          "LC0048-RQ2-001"
+        ],
+        "mode": "STATIC",
+        "paper_ids": [
+          "LC0048"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0006",
+        "item_ids": [
+          "LC0041-RQ2-002",
+          "LC0058-RQ2-016",
+          "LC0060-RQ2-007",
+          "LC0061-RQ2-005",
+          "LC0161-RQ2-003",
+          "LC0176-RQ2-001",
+          "LC0177-RQ2-002",
+          "LC0178-RQ2-001",
+          "LC0179-RQ2-001",
+          "LC0217-RQ2-001",
+          "LC0219-RQ2-001",
+          "LC0226-RQ2-001",
+          "LC0242-RQ2-003",
+          "LC0247-RQ2-002",
+          "LC0251-RQ2-005",
+          "LC0261-RQ2-001",
+          "LC0262-RQ2-004",
+          "LC0264-RQ2-002",
+          "LC0293-RQ2-005",
+          "LC0294-RQ2-003",
+          "LC0298-RQ2-001",
+          "LC0298-RQ2-002",
+          "LC0318-RQ2-017",
+          "LC0318-RQ2-018"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0041",
+          "LC0058",
+          "LC0060",
+          "LC0061",
+          "LC0161",
+          "LC0176",
+          "LC0177",
+          "LC0178",
+          "LC0179",
+          "LC0217",
+          "LC0219",
+          "LC0226",
+          "LC0242",
+          "LC0247",
+          "LC0251",
+          "LC0261",
+          "LC0262",
+          "LC0264",
+          "LC0293",
+          "LC0294",
+          "LC0298",
+          "LC0318"
+        ],
+        "publications": 22
+      },
+      {
+        "family_id": "SYN-RQ2-C0007",
+        "item_ids": [
+          "LC0058-RQ2-010",
+          "LC0076-RQ2-001",
+          "LC0082-RQ2-001",
+          "LC0092-RQ2-001",
+          "LC0107-RQ2-001",
+          "LC0149-RQ2-003",
+          "LC0149-RQ2-004",
+          "LC0155-RQ2-001",
+          "LC0161-RQ2-010",
+          "LC0172-RQ2-001",
+          "LC0183-RQ2-001",
+          "LC0184-RQ2-001",
+          "LC0210-RQ2-001",
+          "LC0252-RQ2-005",
+          "LC0284-RQ2-004",
+          "LC0292-RQ2-002",
+          "LC0293-RQ2-011"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0058",
+          "LC0076",
+          "LC0082",
+          "LC0092",
+          "LC0107",
+          "LC0149",
+          "LC0155",
+          "LC0161",
+          "LC0172",
+          "LC0183",
+          "LC0184",
+          "LC0210",
+          "LC0252",
+          "LC0284",
+          "LC0292",
+          "LC0293"
+        ],
+        "publications": 16
+      },
+      {
+        "family_id": "SYN-RQ2-C0007",
+        "item_ids": [
+          "LC0149-RQ2-002",
+          "LC0149-RQ2-005"
+        ],
+        "mode": "HYBRID",
+        "paper_ids": [
+          "LC0149"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0007",
+        "item_ids": [
+          "LC0149-RQ2-001"
+        ],
+        "mode": "STATIC",
+        "paper_ids": [
+          "LC0149"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0008",
+        "item_ids": [
+          "LC0106-RQ2-001",
+          "LC0247-RQ2-003",
+          "LC0277-RQ2-003"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0106",
+          "LC0247",
+          "LC0277"
+        ],
+        "publications": 3
+      },
+      {
+        "family_id": "SYN-RQ2-C0008",
+        "item_ids": [
+          "LC0164-RQ2-001"
+        ],
+        "mode": "FORMAL",
+        "paper_ids": [
+          "LC0164"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0008",
+        "item_ids": [
+          "LC0147-RQ2-001"
+        ],
+        "mode": "STATIC",
+        "paper_ids": [
+          "LC0147"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0009",
+        "item_ids": [
+          "LC0031-RQ2-004",
+          "LC0072-RQ2-001",
+          "LC0103-RQ2-001",
+          "LC0104-RQ2-003",
+          "LC0104-RQ2-004",
+          "LC0148-RQ2-002",
+          "LC0187-RQ2-006",
+          "LC0221-RQ2-002",
+          "LC0269-RQ2-001",
+          "LC0300-RQ2-002",
+          "LC0302-RQ2-002",
+          "LC0305-RQ2-001",
+          "LC0318-RQ2-004",
+          "LC0333-RQ2-002",
+          "LC0334-RQ2-001"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0031",
+          "LC0072",
+          "LC0103",
+          "LC0104",
+          "LC0148",
+          "LC0187",
+          "LC0221",
+          "LC0269",
+          "LC0300",
+          "LC0302",
+          "LC0305",
+          "LC0318",
+          "LC0333",
+          "LC0334"
+        ],
+        "publications": 14
+      },
+      {
+        "family_id": "SYN-RQ2-C0015",
+        "item_ids": [
+          "LC0058-RQ2-002",
+          "LC0293-RQ2-014",
+          "LC0293-RQ2-015",
+          "LC0293-RQ2-016",
+          "LC0293-RQ2-017",
+          "LC0293-RQ2-018",
+          "LC0293-RQ2-019",
+          "LC0293-RQ2-020",
+          "LC0293-RQ2-021",
+          "LC0293-RQ2-022"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0058",
+          "LC0293"
+        ],
+        "publications": 2
+      },
+      {
+        "family_id": "SYN-RQ2-C0015",
+        "item_ids": [
+          "LC0118-RQ2-002",
+          "LC0118-RQ2-003",
+          "LC0118-RQ2-004"
+        ],
+        "mode": "HYBRID",
+        "paper_ids": [
+          "LC0118"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0016",
+        "item_ids": [
+          "LC0294-RQ2-005",
+          "LC0294-RQ2-006",
+          "LC0294-RQ2-007",
+          "LC0294-RQ2-008",
+          "LC0294-RQ2-009"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0294"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0017",
+        "item_ids": [
+          "LC0163-RQ2-001",
+          "LC0305-RQ2-002"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0163",
+          "LC0305"
+        ],
+        "publications": 2
+      },
+      {
+        "family_id": "SYN-RQ2-C0018",
+        "item_ids": [
+          "LC0220-RQ2-002",
+          "LC0270-RQ2-001"
+        ],
+        "mode": "STATIC",
+        "paper_ids": [
+          "LC0220",
+          "LC0270"
+        ],
+        "publications": 2
+      },
+      {
+        "family_id": "SYN-RQ2-C0019",
+        "item_ids": [
+          "LC0309-RQ2-001"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0309"
+        ],
+        "publications": 1
+      },
+      {
+        "family_id": "SYN-RQ2-C0020",
+        "item_ids": [
+          "LC0322-RQ2-001"
+        ],
+        "mode": "DYNAMIC",
+        "paper_ids": [
+          "LC0322"
+        ],
+        "publications": 1
+      }
+    ],
+    "excluded_family_scoped_nonpositive": 68,
+    "full_items": 451,
+    "full_publications": 182,
+    "items": 383,
+    "labels": 28,
+    "matrix": [
+      15,
+      4
+    ],
+    "minimum_font_tex_pt": 8,
+    "positive_cells": 28,
+    "publication_union": 161,
+    "reading_size_not_scaled": true
+  },
+  "canvas_inches": [
+    5.94997398643974,
+    5.65
+  ],
+  "code_sha256": {
+    "paper/figures/fig03_rq2_bubble.py": "e02c4fa66a646d7f770d3bd8b7e8bbe5ca272b6accabc1ff909698081b549350",
+    "src/qcc/figure_data.py": "3346de83428962561c112bc6eba13ecfd123d6a88f45c77d732d40cb9bfcff2a",
+    "src/qcc/figure_utils.py": "46c02819b21d17911cd8ffac5f8372acae43df05a195e3b7292ad180647cf8fb",
+    "src/qcc/manuscript_figures.py": "f55ad46fd157dbabaab2de80cd876cb1f57e8a5856eb22839e3de9cd9f9ea024",
+    "src/qcc/methodology.py": "d4d26532262a45551feed5e9603ee840b38fd4fc70d04d937ec11b99a437681d",
+    "src/qcc/pipeline.py": "ee1099a55d1e4a12d1a136e8bc8c1b2e30945fe49f36785eedeed7369ba5444f"
+  },
+  "font_provenance": [
+    {
+      "drawing_copy": ".cache/qcc_figures/fonts/6332761e4fc08e30-Regular-q1.ttf",
+      "maximum_cubic_to_quadratic_error_font_units": 1.0,
+      "sha256": "26e1fd8ccd98c96b94dd3446496afd3b684bafa2059fe104d8b750ca085a1b54",
+      "source": "LinLibertine_R.otf",
+      "source_sha256": "6332761e4fc08e30bce6f47e4a08e7d5332abe000ab6ca06c8e86bd88f456114"
+    },
+    {
+      "drawing_copy": ".cache/qcc_figures/fonts/5a7e41f3610e8b2e-Bold-q1.ttf",
+      "maximum_cubic_to_quadratic_error_font_units": 1.0,
+      "sha256": "1b25ccf91f23957452408f8c1f3493a4a8c29bb7e1796f7abfd84898db16a818",
+      "source": "LinLibertine_RB.otf",
+      "source_sha256": "5a7e41f3610e8b2ed91e53a2d0db975ce31dc81477217702728bfec3c3933d84"
+    },
+    {
+      "name": "6332761e4fc08e30-Regular-q1.ttf",
+      "sha256": "26e1fd8ccd98c96b94dd3446496afd3b684bafa2059fe104d8b750ca085a1b54"
+    }
+  ],
+  "generator": "paper/figures/fig03_rq2_bubble.py",
+  "inputs": {
+    "data/authorities.csv": "2c8d96311146abdfc64daa1ccdb08a5d3c7dfedb445eb8aacf6ca3d3caca7c39",
+    "data/claim_links.csv": "cb12145b1776ee5d15505c9cc81dc02120fbf315b242ad2ca71f6aea099cecd8",
+    "data/items.csv": "c1eda17d240ec33b3a2b78d79f242b62dae6f51969b4604cdbde4600262e58c6",
+    "data/memberships.csv": "bfce855802cefe3d22f1193ec6820c045e54c94efaa0cd6486906d9d3bbe9cda",
+    "data/provenance/reference_categories.csv": "e7089cd9292a3266a132c190babf8496b226da78b868cd77aee4dc5db20959b8",
+    "data/provenance/reference_rq2_bubble.csv": "23c5b6a06c946940a46540491cde8a6cc7420136d8f37dc7afa912c68c802879",
+    "data/provenance/reference_totals.json": "f10457189385e9356faed24181018c58e472c001f54a68f6477307ffef8b5a64",
+    "data/publications.csv": "9ef9bd06141e12831ffdf4bd18030d6500e2764c41d694b9e89e4fba106d6cb4",
+    "data/rq5_item_references.csv": "7edb490330b72d156b4d74993a663683f10ad76eef306e9b7829f13e285bdbda",
+    "data/scopes.csv": "1dd44977fc20f5b58f38be42b841829c9d9dca132fdbf3fd6adffe39948f891e",
+    "results/rq2_bubble.csv": "57835bc7a3df3b88e515b8671fded66f6e6a243d309d9b173654219e1ac27a47",
+    "taxonomies/categories.csv": "dc8cbe3c151cf8bdba1d18d8a026b9e92e47bfb81ac18c475e8a969a1235b249"
+  },
+  "matplotlib_version": "3.10.8",
+  "output_sha256": {
+    "rq2_bubble.pdf": "5bea1180d362345e98b78d31b8fa59fe097b936596d998c70872c3b57f3b18ad",
+    "rq2_bubble.png": "ed77a97258d9a8dcfb05e3988ffa13edaa79eb378b174d71f9f88d8c488cf0c7",
+    "rq2_bubble.svg": "b05745dc19871ab73ff8e15fc21b932fc1f357bfbf7e4a1eb8a3847aca0b95fa"
+  },
+  "scientific_decisions_changed": 0,
+  "scientific_statistics": {
+    "excluded_items": 68,
+    "joint_items": 383,
+    "observed_cells": 28,
+    "total_items": 451
+  },
+  "visualization_parameters": {
+    "area_per_publication": 9.0,
+    "band": "#f0f4f6",
+    "bbox_inches": null,
+    "bottom": 0.085,
+    "color": "#166781",
+    "dpi": 220,
+    "family_wrap": 47,
+    "font_family": "QCC Libertine",
+    "font_sizes": {
+      "base": 9.0,
+      "category": 9.0,
+      "count": 9.0,
+      "legend": 8.0
+    },
+    "font_units": "TeX pt",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ],
+    "grid": "#d4dce1",
+    "height": 5.65,
+    "ink": "#182c38",
+    "label_inside_min": 8,
+    "left": 0.555,
+    "legend_counts": [
+      1,
+      10,
+      25,
+      50
+    ],
+    "mode_labels": [
+      "Static",
+      "Dynamic",
+      "Hybrid",
+      "Formal"
+    ],
+    "mode_order": [
+      "STATIC",
+      "DYNAMIC",
+      "HYBRID",
+      "FORMAL"
+    ],
+    "outline_width": 0,
+    "padding": 0,
+    "right": 0.965,
+    "small_label_offset_pt": 6,
+    "top": 0.88,
+    "width": 5.94997398643974
+  }
+}

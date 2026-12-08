@@ -1,0 +1,166 @@
+{
+  "scope": "Phase 4C presentation only; no scientific labels, values or original identifiers are modified",
+  "templates": {
+    "paper/presentation_tables/practical_implications.tex": {
+      "template": "paper/editorial/phase4c_sources/practical_implications.tex",
+      "sha256": "4b01e52da91cd426dd7c93942bcecb5474b96384c2e71d117c6982bdc079c003"
+    },
+    "paper/supplements/editorial_traceability.tex": {
+      "template": "paper/editorial/phase4c_sources/editorial_traceability.tex",
+      "sha256": "0880e50d471aa04428c7eae7edb66755d000bd723c0686ef461b5ca5faa5777c"
+    },
+    "paper/supplements/research_agenda.tex": {
+      "template": "paper/editorial/phase4c_sources/research_agenda.tex",
+      "sha256": "7660e0a7ecaca40ba674e153283e1ea5037306ea24649d5f7eee8180135099ae"
+    },
+    "paper/supplements/consolidated_scope_notes.tex": {
+      "template": "paper/editorial/phase4c_sources/consolidated_scope_notes.tex",
+      "sha256": "ae75fb453678cc5a6944d152446aa5c4fa5d4ac6f14735bbebb02acf9233cd9c"
+    },
+    "paper/supplements/rq_counting_details.tex": {
+      "template": "paper/editorial/phase4c_sources/rq_counting_details.tex",
+      "sha256": "86a27640f791e3e04675d54cfa0e10fe2ed2b64ca12cc2bc58b1e7a17910892a"
+    },
+    "paper/supplements/operational_category_definitions.tex": {
+      "template": "paper/editorial/phase4c_sources/operational_category_definitions.tex",
+      "sha256": "648f3e6a7ce9790db883beff1808529f9e15d56abebe229c5bc7a7c97e714082"
+    },
+    "paper/tables/rq4_conditions.tex": {
+      "native_generated_sha256": "bca49bd65c1dab2ab66898e6d90331056c2903d8d1da0483e46864e2e72db8a5"
+    },
+    "paper/tables/rq5_candidates.tex": {
+      "native_generated_sha256": "1038f22a3a2ad1e9cb8a86de8cf614f19867a56a1ff938019b1de765441895f8"
+    }
+  },
+  "table5": {
+    "caption": "Research and practice implications of the survey findings",
+    "previous_caption": "Bounded evidence summaries and proposed actions",
+    "headers": [
+      "Survey finding",
+      "Proposed research action",
+      "Proposed practice action"
+    ],
+    "previous_headers": [
+      "Evidence / bounded synthesis",
+      "Proposed research action",
+      "Proposed practice action"
+    ],
+    "fractions": [
+      0.38,
+      0.3,
+      0.32
+    ],
+    "note": "The two action columns outline possible research and practice directions; these recommendations have not been independently evaluated.",
+    "previous_note": "The two action columns outline possible research and practice directions; these recommendations have not been independently evaluated.",
+    "generator": "qcc.acm_editorial_tables.table",
+    "rows": [
+      [
+        "Encountered and constructed faults provide different evidence; coverage is incomplete.",
+        "Retain fault provenance when designing benchmarks.",
+        "Specify the artifact and property; do not infer a common cause from a symptom."
+      ],
+      [
+        "Oracles, relations and formal arguments support different verdicts; no common effectiveness scale follows.",
+        "Align properties, subjects, assumptions and outcome measures.",
+        "Choose a mechanism whose oracle, relation or proof premises address the property."
+      ],
+      [
+        "Representations expose different information; family alone does not establish suitability. Coverage is incomplete.",
+        "Specify predicate inputs and investigate unsupported correspondence.",
+        "Check available entities, relations and annotations for missing information."
+      ],
+      [
+        "Structural, purity and runtime obligations use different inputs; checkability is source-reported.",
+        "Separate rule definition, implementation checks, proof and empirical evaluation.",
+        "Confirm checking stage and observations; bound every verdict by its premises."
+      ],
+      [
+        "Candidates have source or reviewer ownership; coverage and pairing decisions remain incomplete.",
+        "Evaluate candidate checkers beyond rule-derived violations; report errors and limits.",
+        "Require implementation and evaluation evidence; retain complementary checks."
+      ]
+    ],
+    "citation_keys": [
+      [
+        "LC0025",
+        "LC0079"
+      ],
+      [
+        "LC0110",
+        "LC0175",
+        "LC0315"
+      ],
+      [
+        "LC0034",
+        "LC0040",
+        "LC0019",
+        "LC0315"
+      ],
+      [
+        "LC0034",
+        "LC0315",
+        "LC0065"
+      ],
+      [
+        "LC0034",
+        "LC0040",
+        "LC0065"
+      ]
+    ],
+    "preserved_parent_record": {
+      "path": "paper/editorial/acm_v2_content.json",
+      "sha256": "b33d94dc74a2b3ecac8686eb240df7d041f4c6f89bb73c7b8e50605cdb6f281b",
+      "scope": "Only the five existing rows and citation keys are installed; exact regeneration of the prior consolidated table is required."
+    },
+    "row_text_edits": [
+      {
+        "row": 5,
+        "column": 1,
+        "before": "Candidates have source or reviewer ownership",
+        "after": "Candidates originate in the source studies or the survey authors' synthesis",
+        "authority": "Researcher Phase 5A point 0.3; equivalent provenance wording only"
+      },
+      {
+        "row": 1,
+        "column": 1,
+        "before": "coverage is incomplete.",
+        "after": "classification coverage is incomplete."
+      },
+      {
+        "row": 3,
+        "column": 1,
+        "before": "Coverage is incomplete.",
+        "after": "Some representation-family and role classifications remain unresolved."
+      },
+      {
+        "row": 5,
+        "column": 1,
+        "before": "coverage and pairing decisions remain incomplete.",
+        "after": "information-requirement classifications are incomplete; proposed associations remain unresolved."
+      }
+    ]
+  },
+  "category_aliases": {
+    "SYN-RQ4-C0016": {
+      "canonical": "NR",
+      "display": "Not reported"
+    },
+    "SYN-RQ5-C0001": {
+      "canonical": "REVIEWER_DERIVED",
+      "display": "Proposed by the survey authors"
+    },
+    "SYN-RQ5-C0002": {
+      "canonical": "SOURCE_EXPLICIT",
+      "display": "Explicitly reported in the source"
+    },
+    "SYN-RQ5-C0008": {
+      "canonical": "Source-explicit rule with reviewer-derived mutation/benchmark",
+      "display": "Source-explicit rule with mutation or benchmark proposed by the survey authors"
+    }
+  },
+  "consolidated_inputs": {
+    "category_support.csv": "6edce7f5d8a9f06e9feda2ec47eab4237da1ab1b47c9001dc1fcca8092732261",
+    "coverage.csv": "fb964134ae09bf5a6fc03138e88c63e687c75e632086a9b585dcc43e5431c7b1",
+    "axis_coverage.csv": "e91d0a4818247e187637d3506694c5cf88ff9dee5d0599200907993429966eae"
+  }
+}

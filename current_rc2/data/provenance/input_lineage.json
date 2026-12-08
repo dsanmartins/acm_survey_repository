@@ -1,0 +1,65 @@
+{
+  "projection": "Public analytical columns only; no private review notes, PDF texts or new approvals.",
+  "source_packages": [
+    {
+      "artifact": "scientific_synthesis_all_rqs_v1/ITEM_EVIDENCE_CONTEXT.csv",
+      "sha256": "ee26303c05b211996e823b3b8995c7f2b65e390ae4dd71dc05826232db5e0aee"
+    },
+    {
+      "artifact": "scientific_synthesis_all_rqs_v1/SCIENTIFIC_MEMBERSHIPS.csv",
+      "sha256": "9be1938d4f9b5b2f6732b2ed6a249a9fd74052084ee834cd0ceb872e67700076"
+    },
+    {
+      "artifact": "scientific_synthesis_all_rqs_v1/APPROVED_SCOPES_RQ3_RQ5.csv",
+      "sha256": "e3892fd6486dbe133a4d0058573db94e0f6ab7191529d4e6f864daf5b2873970"
+    },
+    {
+      "artifact": "scientific_synthesis_all_rqs_v1/CATEGORY_SUPPORT.csv",
+      "sha256": "d7687642e50e777f064403c7d2b94f90aee2bbaf01d9f133cfac812ccd77176c"
+    },
+    {
+      "artifact": "scientific_synthesis_all_rqs_v1/SCIENTIFIC_COVERAGE.csv",
+      "sha256": "91534c1492d675a837579d3b0494d70fff527b14d48626ca625364a4872ff464"
+    },
+    {
+      "artifact": "scientific_synthesis_all_rqs_v1/BUBBLE_RQ2_JOINT_DATA.csv",
+      "sha256": "bde0fced47323608641b8a4d764b764a07f12878b34ef8eb66176d97b4491743"
+    },
+    {
+      "artifact": "scientific_synthesis_all_rqs_v1/PUBLICATION_IDENTITIES.csv",
+      "sha256": "26d9a633d1180da3cf49b68ba0dd16efbef3057756bdee6bb543cec0156d368e"
+    },
+    {
+      "artifact": "RQ1/aprobados/rq1_final_scientific_synthesis_v1/RQ1_OFFICIAL_ANALYTICAL_DATASET.csv",
+      "sha256": "c89ef38ec0a552c4f9686f2bf571b3a7584992e30d3bd80d598098bb4745ba43"
+    },
+    {
+      "artifact": "RQ2/aprobados/rq2_final_scientific_synthesis_v1/RQ2_OFFICIAL_ANALYTICAL_DATASET.csv",
+      "sha256": "72de11b74c06874d8ed06158b8f4689cd8d0157d383bf97e085a8bacced60a0e"
+    },
+    {
+      "artifact": "RQ4/aprobados/rq4_final_scientific_synthesis_v1/RQ4_OFFICIAL_ANALYTICAL_DATASET.csv",
+      "sha256": "0d5c8772cf7b7dea017c3ed1cabe8ea3b31c1ad4e3018dab0878ff733eaba824"
+    },
+    {
+      "artifact": "RQ3/aprobados/rq3_exact272_researcher_approvals_v1/RECORDED_APPROVED_SCOPES.csv",
+      "sha256": "f6f0232371bd31b6c65203f71ee8a695ec9ee4f2fb4281f7a78ee13453ebaf37"
+    },
+    {
+      "artifact": "RQ3/aprobados/rq3_exact8_O1_P1_authorization_recording_v1/RECORDED_APPROVED_SCOPES.csv",
+      "sha256": "7d7a569041e5d7981ebc98022d6c6c7f69e870a70a36a3f232182ba8014036d7"
+    },
+    {
+      "artifact": "RQ5/aprobados/rq5_exact96_researcher_approvals_v1/RECORDED_APPROVED_SCOPES.csv",
+      "sha256": "c74ad326f5386ec505e91144de89d34d32b87c6827187b4332e74d711b3d1350"
+    },
+    {
+      "artifact": "scientific_synthesis_all_rqs_v1/FROZEN_RQ5_ITEM_REFERENCES.csv",
+      "sha256": "343cd7f6721df19b190c05e5b77b03fb4806fe20a552983c280bada9584f60c5"
+    },
+    {
+      "artifact": "scientific_synthesis_all_rqs_v1/EVIDENCE_CLAIM_TRACEABILITY.csv",
+      "sha256": "fc6946804cba871407ccbf4642f01107ea55e1da1dc8a17fa8667f9048eb13e9"
+    }
+  ]
+}

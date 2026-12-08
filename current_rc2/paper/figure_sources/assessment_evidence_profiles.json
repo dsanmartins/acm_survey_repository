@@ -1,0 +1,88 @@
+{
+  "status": "Source-scoped editorial comparison; no new experiment or approved RQ links",
+  "columns": [
+    "Claim /\nartifact",
+    "Source-reported\nevidence",
+    "Supported\nconclusion",
+    "Open obligations /\nlimits"
+  ],
+  "panels": [
+    {
+      "title": "QASMInfer  |  Lee et al. (2025)",
+      "accent": "#176A83",
+      "rows": [
+        [
+          "Core\ninference",
+          "Coq density-matrix proof\nfor valid inputs (Thm. 7)",
+          "Validity preserved under\ncore semantics",
+          "Desugaring unverified;\nno end-to-end proof"
+        ],
+        [
+          "Transformed\ncircuit",
+          "Exact distributions\ncompared (Fig. 11a)",
+          "Distribution agreement /\ndisagreement for cases",
+          "No all-input correctness\nor full-state guarantee"
+        ],
+        [
+          "Simulator\noutputs",
+          "Sampled counts vs exact\nreference (Fig. 11b)",
+          "Statistical verdict under\nreference/test premises",
+          "Nonrejection does not\nestablish correctness"
+        ]
+      ]
+    },
+    {
+      "title": "Twist  |  Yuan et al. (2022)",
+      "accent": "#69528B",
+      "rows": [
+        [
+          "Conservative\nrejection",
+          "Teleport-Measure valid;\nstatic analysis rejects;\nruntime passes (Table 1)",
+          "Rejection need not mean\na purity violation\n(§9.4)",
+          "One source case;\nno general rejection rate"
+        ],
+        [
+          "Purity /\nruntime",
+          "Typed program passes\nanalysis (Thm. 8.2);\nruntime splitP premise",
+          "Purity under semantics;\nevaluation additionally\nneeds runtime verification",
+          "Not complete algorithm\ncorrectness or a new\nexecution by this survey"
+        ]
+      ]
+    },
+    {
+      "title": "Structural models  |  Alonso et al. (2023); Gemeinhardt et al. (2024)",
+      "accent": "#93601A",
+      "rows": [
+        [
+          "Model:\noperands",
+          "Control / target distinct\nin source-defined scope\n(§4.4 / §§4.1–4.2)",
+          "Condition expressible;\nexecuted verdict not\nestablished here",
+          "Checker efficacy needs\nevidence; CoQuaDe itself\nhas reported evaluation"
+        ]
+      ]
+    }
+  ],
+  "footer": "Source reports at left; survey interpretation of conclusion and limits at right.",
+  "sources": [
+    {
+      "id": "LC0110",
+      "source_pdf_sha256": "8b166073b4eae15562ad857cb8f495cbf9a45f04e1e1fb82323a28ef9ccc6044",
+      "locators": "PDF pp.6,8,11: Theorem7; Figure11; §V-E"
+    },
+    {
+      "id": "LC0315",
+      "source_pdf_sha256": "af73f850183c6ca0ad7172d7559a3848b9816b77f3512afdbb80830e43901fe6",
+      "locators": "PDF pp.23–25: §8.2/Theorem8.2; Table1/§9.4"
+    },
+    {
+      "id": "LC0034",
+      "source_pdf_sha256": "f4546e75621115a61363b6aac4d1e2b7476a2e6ae2987c7970b2c41367270797",
+      "locators": "PDF pp.9–10: §4.4/Listing1"
+    },
+    {
+      "id": "LC0040",
+      "source_pdf_sha256": "6fe97c61c7392636d43287a22a8e0a49a1f72b23b897fb723914f36e84eaa9ae",
+      "locators": "PDF pp.11,25–26: restrictions; evaluation limits"
+    }
+  ]
+}

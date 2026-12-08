@@ -1,0 +1,99 @@
+\section{Discussion and Research Agenda}
+\label{sec:discussion}
+The synthesis in Section~\ref{sec:cross-rq-synthesis} shifts attention from selecting a technique to justifying the quality claim it will support. We develop the implications for representation choices, evaluation design, and engineering practice, then use the remaining evidence obligations to motivate a research agenda.
+
+\subsection{Interpreting Assessment Claims}
+\label{sec:discussion-assurance}
+A useful engineering decision must identify which conclusion an assessment warrants. QASMInfer's transformation checks, simulator tests, and inference-operation proofs rely on different subjects and premises~\cite{LC0110}. Operand checks and distribution tests likewise require different targets and inputs~\cite{LC0034,LC0110}. Applying Section~\ref{sec:foundations-evidence}, we interpret these contrasts as a need to carry the claim's scope alongside its result. The seven-field record makes that scope inspectable across published assessments, with practical benefit remaining a question for evaluation.
+\subsection{Representation and Information Boundaries}
+\label{sec:discussion-information}
+Representation choice should begin with the information the intended assessment needs. Operand and composition relations can support structural predicates, whereas purity reasoning and fidelity stopping require semantic information or observations~\cite{LC0034,LC0040,LC0315,LC0065}. AutoFid's samples and window statistics exemplify the latter~\cite{LC0065}; a suitable formal proof may instead establish a semantic result without runtime measurement. The design issue is thus the fit between question and information, rather than a general ranking of representations.
+
+The obligations in Section~\ref{sec:foundations-evidence} help locate what is missing from that fit. Operand relations permit condition formulation~\cite{LC0034,LC0040}; purity reasoning and distribution tests add their respective premises~\cite{LC0315,LC0110}; UML-to-code correspondence and distribution preservation require different transformation support~\cite{LC0084,LC0110}. These distinctions guide the search for additional evidence without prescribing a fixed technique sequence.
+
+For model-driven development, this makes correspondence a research problem in its own right. QSSA exposes def--use constraints for no-cloning analysis~\cite{LC0222}, while M2QCode generates code from model-level descriptions~\cite{LC0157}. Their separate contributions illustrate the need to identify which source properties should survive a transformation and how source and target entities correspond. Checking each artifact locally addresses its own conditions; preservation additionally needs evidence of that relation.
+
+Figure~\ref{fig:rq3-rq5-paths} contrasts source-reported evidence, scoped conclusions, and open obligations for QASMInfer, Twist, and structural model conditions~\cite{LC0110,LC0315,LC0034,LC0040}. Its panels compare claims, not stages of an implemented pipeline.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.98\linewidth]{figures/assessment_evidence_profiles.pdf}
+\caption{Source-scoped evidence and verdict boundaries. Left columns report source claims; right columns interpret their conclusions and open obligations. Parenthetical locators refer to the cited primary sources. QASMInfer's three assessments, Twist's conservative rejection and conditional guarantees, and structural conditions remain distinct. The panels imply neither an integrated tool nor new executions or empirical RQ associations.}
+\Description{Three independent panels compare claim and artifact, source-reported evidence, supported conclusion, and open obligations. QASMInfer separates valid-state preservation in the formal core, exact distribution comparison for transformations, and statistical simulator assessment. Twist separates conservative rejection of a valid Teleport-Measure example from purity and runtime premises. Structural models supply expressible operand conditions, while an executed verdict is not established here and checker efficacy needs separate evidence. No arrows, integrated workflow, new experiment, or newly approved RQ association is shown.}
+\label{fig:rq3-rq5-paths}
+\end{figure}
+
+\subsection{Comparability and Support for Assessment Claims}
+\label{sec:discussion-comparability}
+Choosing an evaluation design requires the same attention to claim scope. Empirical verdicts need subjects, observations, procedures, and reference judgments; formal conclusions need semantics and premises. QASMInfer's inference-operation proof, Twist's soundness result, and AutoFid's stopping procedure make these different requirements concrete~\cite{LC0110,LC0315,LC0065}. A meaningful comparison must first identify which conclusion is common to the designs being compared.
+
+Within testing, comparability depends on both subject and observable. Unit and integration tests exercise different program boundaries~\cite{LC0294}, while computational-basis sampling and projective measurements can reveal different fault effects~\cite{LC0116}. Matching a broad technique name therefore leaves two substantive design choices unresolved.
+
+A comparative effectiveness study would need compatible properties and subjects, independent reference judgments, specified observation access, and outcome measures with suitable denominators and uncertainty. The contrasts among sampled outcomes, formal conclusions, and runtime criteria~\cite{LC0110,LC0315,LC0065} identify what such a design must reconcile. They motivate that prospective evaluation rather than supply its results.
+
+% QCC-XRQ-CLAIM: XR-KF5-D
+The same issue arises when source rules motivate survey-proposed violating scenarios~\cite{LC0034,LC0040}. Detecting a deliberately violated predicate tests that controlled case. Assessing implementation correctness and sensitivity to encountered faults additionally requires independent reference judgments and suitably selected cases. This distinction links the evidence comparison to the two evaluation objectives below.
+
+\subsection{Implications for Quantum Software Engineering}
+\label{sec:discussion-implications}
+Table~\ref{tab:practical-implications} translates Table~\ref{tab:rq-synthesis}'s findings into proposed actions addressing the reviewed evidence requirements.
+
+\input{presentation_tables/practical_implications}
+
+\subsubsection{Implications for Researchers}
+For researchers, the first decision is the evaluation objective. \emph{Predicate-conformance evaluation} asks whether deliberately violated conditions are detected; \emph{defect-detection evaluation} asks about independently established faults. Mutations can serve either design, but reference judgments must establish which question their outcomes answer.
+
+The objective then determines the reporting and reference evidence: proofs need explicit semantics, statistical tests need sampling assumptions, and defect studies need subjects, provenance, baselines, and outcomes. Independent expected judgments make the intended interpretation testable. Section~\ref{sec:discussion-agenda} develops research directions for obtaining and evaluating that support.
+
+\Needspace{7\baselineskip}
+\subsubsection{Implications for Practitioners}
+For practitioners, Section~\ref{sec:synthesis-representation}'s seven-field schema suggests six inspection steps. They connect the decision to be made to the information and support available, grouping the mechanism and its assumptions in the fourth step:
+\begin{center}
+\small
+Target artifact and property $\rightarrow$ Available representation\\
+$\rightarrow$ Required information and observations $\rightarrow$ Assessment mechanism\\
+$\rightarrow$ Assumptions $\rightarrow$ Supported verdict $\rightarrow$ Limits of the conclusion.
+\end{center}
+The display retains all seven fields; the numbered guidance groups fields 4 and 5 into one inspection step.
+
+\begin{enumerate}
+\item \textbf{Specify the target artifact and property.} State the decision to be supported, such as operand exclusivity in a circuit model or an expected relation between execution outcomes. Avoid an undifferentiated goal of overall correctness.
+\item \textbf{Inspect the available representation.} Identify its actual entities, relations, annotations, and version. A graph or language name alone does not show that the information needed for the property is present.
+\item \textbf{List required information and observations.} Determine which inputs are available and which require additional annotations, an oracle, execution samples, or another source. If essential evidence is unavailable, record that the property cannot yet be assessed rather than report a violation or a pass.
+\item \textbf{Select the assessment mechanism and check its assumptions.} Match its predicate, oracle, relation, or proof obligation to the target. Record semantic premises, configuration, execution context, and any sampling assumptions; confirm that an implementation or proof supports the intended use.
+\item \textbf{State only the supported verdict.} Identify the condition assessed and the observations or argument supporting the result. Statistical nonrejection does not establish unrestricted correctness, and a formal conclusion retains its premises.
+\item \textbf{Record limits of the conclusion and complementary checks.} Identify obligations outside the verdict. A structural pass may leave behavioral preservation, generator correctness, or hardware compatibility unassessed; choose separate checks when these properties are required, with their own evidence and assumptions.
+\end{enumerate}
+Figure~\ref{fig:ideal-state-circuits} shows why the observation step matters: agreement for the illustrated input and basis leaves arbitrary-input equivalence, hardware behavior, and detection effectiveness outside that conclusion.
+
+\FloatBarrier
+
+\subsection{Prioritized Research Agenda}
+\label{sec:discussion-agenda}
+The remaining obligations motivate six directions on evidence, correspondence, and assessment. RA2 addresses reproducibility and comparison of evaluations; RA6 addresses schema use and assessor agreement. Supplementary Table~S6 connects this interpretive ordering to source evidence and prospective designs.
+
+% QCC-XRQ-CLAIM: XR-KF1-D
+\paragraph{RA1: Representative fault benchmarks.}
+Repository-documented defects and constructed faults support different evaluation questions~\cite{LC0025,LC0079}. \emph{Which candidate fault operators reproduce independently identified defects across software artifacts?} Answering this would require retained provenance, comparison with independently confirmed defects, and separate evaluation on held-out encountered faults and constructed cases. Reporting unmatched defects and operator limitations would distinguish reproduced conditions from merely valid mutations. Separate denominators by evidence origin would keep success on rule-derived mutants attributable to those controlled cases.
+
+% QCC-XRQ-CLAIM: XR-REPORTING
+\paragraph{RA2: Comparable evaluation and reporting contracts.}
+Reconstructing a verdict requires its environment, noise assumptions, and checking stage; missing context leaves the reason for disagreement uncertain. \emph{Can a reporting contract enable independent teams to reproduce claims and recognize incompatible comparisons?} A prospective study would record properties, subjects, versions, oracles, execution settings, sampling policies, and outcomes, then compare independent reproductions and disagreements attributable to missing context. This would test whether richer reporting improves comparability instead of assuming that benefit from the schema's structure.
+
+% QCC-XRQ-CLAIM: XR-KF6-D
+\paragraph{RA3: Explicit semantics and model-to-execution correspondence.}
+Code generation and distribution preservation address different obligations~\cite{LC0084,LC0110}. \emph{Under what transformation assumptions does a checked source property correspond to target behavior?} A study could define related source and target properties, trace translation steps, and assess preservation using proofs or counterexamples. Including failures would distinguish naming or structural correspondence from semantic preservation. The mapping must identify which entities and predicates are meaningfully related across the transformation.
+
+% QCC-XRQ-CLAIM: XR-KF4-D
+\paragraph{RA4: Runtime observation requirements.}
+Fidelity stopping and seed-policy scenarios need support beyond structural metadata~\cite{LC0065,LC0075}. \emph{Which observations and assumptions suffice for a particular runtime verdict?} Varying declared execution conditions and sampling information could reveal when missing observations make a condition unassessable rather than false. Such an analysis would retain the original sampling and reference assumptions for observational claims, while allowing formal semantic claims that require no runtime measurement.
+
+% QCC-XRQ-CLAIM: XR-KF5-D
+\paragraph{RA5: Operationalization and independent checker evaluation.}
+The survey-proposed structural checks still need implementation and evaluation~\cite{LC0034,LC0040}. \emph{Can a checker enforce the source predicate and detect relevant defects beyond rule-constructed examples?} Independent expected judgments could assess predicate interpretation, with controlled violations and encountered faults evaluated separately. Reporting false positives, omissions, and applicability limits where reference cases permit would clarify both implementation correctness and generalization beyond design instances.
+
+% QCC-XRQ-CLAIM: XR-COVERAGE
+\paragraph{RA6: Coverage-aware assurance reporting.}
+\emph{Can independent analysts consistently identify the property, representation, observations, checking mechanism, and verdict reported by a source?} Comparing judgments before and after applying the proposed schema to diverse claim types could test its usability and inter-assessor consistency. A prospective study would record unreported fields and disagreements, then examine whether they concern representations, oracles, assumptions, or particular claim types. Agreement gains remain an outcome to measure, not a premise.
+
+The supplement provides additional design detail for these evaluations.

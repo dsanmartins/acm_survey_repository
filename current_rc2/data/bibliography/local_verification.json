@@ -1,0 +1,613 @@
+{
+  "external_source_queries": 0,
+  "original_metadata_records": 343,
+  "original_metadata_reference": "literature/metadata/corpus_extended.csv",
+  "original_metadata_sha256": "fa0383b6a93954556036292873bd221ec52889d6ec2b1878fe8e51c9540cffde",
+  "private_pdf_files_copied": 0,
+  "records": [
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Local PDF is Corrected Version of Record V.1.1, published April 15, 2025; retain NSAD 2024 bibliographic identity and year, as recorded in the existing pilot identity mapping.",
+      "paper_id": "LC0019",
+      "pdf_sha256": "ddf8cd56c075b948c5622ad210bddfe56e75c230b8bdb649ecd5069a5c69e77a",
+      "private_pdf_reference": "sha256:ddf8cd56c075b948c5622ad210bddfe56e75c230b8bdb649ecd5069a5c69e77a",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0025",
+      "pdf_sha256": "3abacfdc4203c568cbfd73663f71728d3cafdcf73c15d7b1e3dd648dd3345426",
+      "private_pdf_reference": "sha256:3abacfdc4203c568cbfd73663f71728d3cafdcf73c15d7b1e3dd648dd3345426",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0031",
+      "pdf_sha256": "dc6de96e478deb0b492c4374e47be4c5ce63e85b793f4dae1b8ec1fde89fb029",
+      "private_pdf_reference": "sha256:dc6de96e478deb0b492c4374e47be4c5ce63e85b793f4dae1b8ec1fde89fb029",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "11794"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0034",
+      "pdf_sha256": "f4546e75621115a61363b6aac4d1e2b7476a2e6ae2987c7970b2c41367270797",
+      "private_pdf_reference": "sha256:f4546e75621115a61363b6aac4d1e2b7476a2e6ae2987c7970b2c41367270797",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "23",
+        "numpages": "36"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0040",
+      "pdf_sha256": "6fe97c61c7392636d43287a22a8e0a49a1f72b23b897fb723914f36e84eaa9ae",
+      "private_pdf_reference": "sha256:6fe97c61c7392636d43287a22a8e0a49a1f72b23b897fb723914f36e84eaa9ae",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0065",
+      "pdf_sha256": "9ebd608d9067cc53aa710f41350eea55b76b56bac2ac204dec2359169468c710",
+      "private_pdf_reference": "sha256:9ebd608d9067cc53aa710f41350eea55b76b56bac2ac204dec2359169468c710",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "39"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Local PDF p. 1 identifies Automated Software Engineering (2026) 33:39; retain recorded 2026 year. An original alternate metadata record gives 2025; it is not substituted for the issue year.",
+      "paper_id": "LC0075",
+      "pdf_sha256": "70445ad298a3380041f4a9eb019e223a759d66a870514e0f86a17f16f35ce31c",
+      "private_pdf_reference": "sha256:70445ad298a3380041f4a9eb019e223a759d66a870514e0f86a17f16f35ce31c",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "86",
+        "numpages": "27"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0079",
+      "pdf_sha256": "e61b137261f5378cb1a54d4a7d16b44453e878d9699affc9d7e6282a93975a2b",
+      "private_pdf_reference": "sha256:e61b137261f5378cb1a54d4a7d16b44453e878d9699affc9d7e6282a93975a2b",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0084",
+      "pdf_sha256": "219b36a2ecacce4cea0ae219a87b116010ff76cc2f62ea010a4e4a764ecf9f46",
+      "private_pdf_reference": "sha256:219b36a2ecacce4cea0ae219a87b116010ff76cc2f62ea010a4e4a764ecf9f46",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0110",
+      "pdf_sha256": "8b166073b4eae15562ad857cb8f495cbf9a45f04e1e1fb82323a28ef9ccc6044",
+      "private_pdf_reference": "sha256:8b166073b4eae15562ad857cb8f495cbf9a45f04e1e1fb82323a28ef9ccc6044",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0175",
+      "pdf_sha256": "5750877c1a50f82bf082c52e4d90af7e2f8e4eb03bae223a602c15dddfd15802",
+      "private_pdf_reference": "sha256:5750877c1a50f82bf082c52e4d90af7e2f8e4eb03bae223a602c15dddfd15802",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0214",
+      "pdf_sha256": "cde7f0ae202702b136cf03ffa62cde12cffa56223a4f63ab685c1d8c861821ae",
+      "private_pdf_reference": "sha256:cde7f0ae202702b136cf03ffa62cde12cffa56223a4f63ab685c1d8c861821ae",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0219",
+      "pdf_sha256": "69d146b78bb862ead756c5474cb49dd90a810db74bc2651fcc12b1f49bbfc01d",
+      "private_pdf_reference": "sha256:69d146b78bb862ead756c5474cb49dd90a810db74bc2651fcc12b1f49bbfc01d",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0258",
+      "pdf_sha256": "0f152eada1c096dbbea8021b9278f4d6ce84b106c9739c320d344b601c7154a9",
+      "private_pdf_reference": "sha256:0f152eada1c096dbbea8021b9278f4d6ce84b106c9739c320d344b601c7154a9",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "322",
+        "numpages": "29"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0277",
+      "pdf_sha256": "ba6ec2f65ca0a6b4a2294a57024a58d20a66607866334ed0f657ba406b0d4b80",
+      "private_pdf_reference": "sha256:ba6ec2f65ca0a6b4a2294a57024a58d20a66607866334ed0f657ba406b0d4b80",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "111458"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0291",
+      "pdf_sha256": "fbd8896ac4905f46ce3576d7bbec3aaf3369f6432646b7e21e85f9e12954d81d",
+      "private_pdf_reference": "sha256:fbd8896ac4905f46ce3576d7bbec3aaf3369f6432646b7e21e85f9e12954d81d",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "30",
+        "numpages": "32"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0315",
+      "pdf_sha256": "af73f850183c6ca0ad7172d7559a3848b9816b77f3512afdbb80830e43901fe6",
+      "private_pdf_reference": "sha256:af73f850183c6ca0ad7172d7559a3848b9816b77f3512afdbb80830e43901fe6",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0058",
+      "pdf_sha256": "4bb8f82184e61b922a0259796b4f5252b12adc992ddec3a45c6cddaf98cbe134",
+      "private_pdf_reference": "sha256:4bb8f82184e61b922a0259796b4f5252b12adc992ddec3a45c6cddaf98cbe134",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Local metadata and PDF p. 1 agree on the accented surname Sánchez; supersedes the prior malformed external author field.",
+      "paper_id": "LC0060",
+      "pdf_sha256": "1224d8ffd69d93fb12ccbda39a99baf54796eeb4c9de92f1f29e760fb9842bc9",
+      "private_pdf_reference": "sha256:1224d8ffd69d93fb12ccbda39a99baf54796eeb4c9de92f1f29e760fb9842bc9",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "132809"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0061",
+      "pdf_sha256": "eb0aaa75f9955d549ca02155e537bc25884a2f6e6df3efd9941da371ad18a11d",
+      "private_pdf_reference": "sha256:eb0aaa75f9955d549ca02155e537bc25884a2f6e6df3efd9941da371ad18a11d",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "126199"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0152",
+      "pdf_sha256": "701c81475a5ea12ca1cf3c64e81226b84181b31ea8b5336712895caeb26e7105",
+      "private_pdf_reference": "sha256:701c81475a5ea12ca1cf3c64e81226b84181b31ea8b5336712895caeb26e7105",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2; terminal p. 27, blank p. 28",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": false
+      },
+      "notes": "Container title Quantum Computing and year 2024 retained from the original local metadata record (scopus_s1:0167); chapter DOI and identity confirmed on PDF p. 1; printed page range 245-271 confirmed through PDF p. 27. PDF p. 28 is blank. The chapter PDF does not independently establish container title or year. No editor, publisher, ISBN, or generic volume is inferred; prior external container values remain non-authoritative. Independent container-title corroboration remains an internal bibliographic limitation.",
+      "paper_id": "LC0161",
+      "pdf_sha256": "6cf3fdbfd2421625f4a669a300b12a19fb29f82c5b1aceda1e329c02cd18d6fe",
+      "private_pdf_reference": "sha256:6cf3fdbfd2421625f4a669a300b12a19fb29f82c5b1aceda1e329c02cd18d6fe",
+      "status": "LOCAL_IDENTITY_VERIFIED_CONTAINER_FROM_ORIGINAL_METADATA",
+      "venue_status": "LOCAL_METADATA_RECORDED_CONTAINER_NOT_PDF_CONFIRMED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "111682"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0278",
+      "pdf_sha256": "eddf56edc61ed950c50b79cebe28ab5ecc43e8567087a8b7976c9f6de8400c59",
+      "private_pdf_reference": "sha256:eddf56edc61ed950c50b79cebe28ab5ecc43e8567087a8b7976c9f6de8400c59",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {
+        "article_number": "107525"
+      },
+      "claim_support_basis": "LOCAL_PASSAGE_SCOPE_CHECK; broad section-1/2 examples only; no new scientific classification",
+      "claim_support_locator": "PDF pp. 1-2, abstract/introduction",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "",
+      "paper_id": "LC0299",
+      "pdf_sha256": "f53de8834fc60820edd90bf1d563dc5c2003cd147b98b9f42124e73bb84ae6db",
+      "private_pdf_reference": "sha256:f53de8834fc60820edd90bf1d563dc5c2003cd147b98b9f42124e73bb84ae6db",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "REUSED_FROZEN_SCIENTIFIC_ITEMS; targeted local PDF passage cross-check",
+      "claim_support_locator": "Exact frozen item locators in data/items.csv",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Targeted citation expansion; no scientific extraction or classification change.",
+      "paper_id": "LC0046",
+      "pdf_sha256": "cf9a1797397f977087ea9f4268ccf56d32bc7b3b32499d5bb82356236c2c62a6",
+      "private_pdf_reference": "sha256:cf9a1797397f977087ea9f4268ccf56d32bc7b3b32499d5bb82356236c2c62a6",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "REUSED_FROZEN_SCIENTIFIC_ITEMS; targeted local PDF passage cross-check",
+      "claim_support_locator": "Exact frozen item locators in data/items.csv",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Targeted citation expansion; no scientific extraction or classification change.",
+      "paper_id": "LC0078",
+      "pdf_sha256": "710e270fdca74aa3321101be95737c90ebbd46eb2ff638c00e818ef3ce8e2ec5",
+      "private_pdf_reference": "sha256:710e270fdca74aa3321101be95737c90ebbd46eb2ff638c00e818ef3ce8e2ec5",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "REUSED_FROZEN_SCIENTIFIC_ITEMS; targeted local PDF passage cross-check",
+      "claim_support_locator": "Exact frozen item locators in data/items.csv",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Targeted citation expansion; no scientific extraction or classification change.",
+      "paper_id": "LC0103",
+      "pdf_sha256": "4b4046ee542481deaffdd29753ea389eb62efc1747b0c97767e61ba1a5459911",
+      "private_pdf_reference": "sha256:4b4046ee542481deaffdd29753ea389eb62efc1747b0c97767e61ba1a5459911",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "REUSED_FROZEN_SCIENTIFIC_ITEMS; targeted local PDF passage cross-check",
+      "claim_support_locator": "Exact frozen item locators in data/items.csv",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Targeted citation expansion; no scientific extraction or classification change.",
+      "paper_id": "LC0207",
+      "pdf_sha256": "7833e05e85a8e38777edd01b093f16b711f67bdc6a3ec0b4f7f857a64f0c5efa",
+      "private_pdf_reference": "sha256:7833e05e85a8e38777edd01b093f16b711f67bdc6a3ec0b4f7f857a64f0c5efa",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "REUSED_FROZEN_SCIENTIFIC_ITEMS; targeted local PDF passage cross-check",
+      "claim_support_locator": "Exact frozen item locators in data/items.csv",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Targeted citation expansion; no scientific extraction or classification change.",
+      "paper_id": "LC0212",
+      "pdf_sha256": "bcfde4a20c6cf8a8e7bdc767e3088bdb2e697936bb4a70ca239f747923e8cd18",
+      "private_pdf_reference": "sha256:bcfde4a20c6cf8a8e7bdc767e3088bdb2e697936bb4a70ca239f747923e8cd18",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "REUSED_FROZEN_SCIENTIFIC_ITEMS; targeted local PDF passage cross-check",
+      "claim_support_locator": "Exact frozen item locators in data/items.csv",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Targeted citation expansion; no scientific extraction or classification change.",
+      "paper_id": "LC0275",
+      "pdf_sha256": "651636306c1204e3e3e38b1697e35bed3931dfad4a14ac641629df1815734c11",
+      "private_pdf_reference": "sha256:651636306c1204e3e3e38b1697e35bed3931dfad4a14ac641629df1815734c11",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "REUSED_FROZEN_SCIENTIFIC_ITEMS; targeted local PDF passage cross-check",
+      "claim_support_locator": "Exact frozen item locators in data/items.csv",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Targeted citation expansion; no scientific extraction or classification change.",
+      "paper_id": "LC0330",
+      "pdf_sha256": "60b110051e31610d343f8dbf377951fec89e5638add920b0f2d767f61aae56c9",
+      "private_pdf_reference": "sha256:60b110051e31610d343f8dbf377951fec89e5638add920b0f2d767f61aae56c9",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    },
+    {
+      "bibliographic_locator": "PDF pp. 1-2",
+      "bibliographic_overrides": {},
+      "claim_support_basis": "REUSED_FROZEN_SCIENTIFIC_ITEMS; targeted local PDF passage cross-check",
+      "claim_support_locator": "Exact frozen item locators in data/items.csv",
+      "local_metadata_match": {
+        "authors": true,
+        "doi": true,
+        "title": true,
+        "year": true
+      },
+      "notes": "Targeted citation expansion; no scientific extraction or classification change.",
+      "paper_id": "LC0333",
+      "pdf_sha256": "bfcbbc976f715d42332ced8aef34b6dfd218d726b2b3da3117104ded5f789d49",
+      "private_pdf_reference": "sha256:bfcbbc976f715d42332ced8aef34b6dfd218d726b2b3da3117104ded5f789d49",
+      "status": "LOCAL_METADATA_AND_PDF_IDENTITY_VERIFIED",
+      "venue_status": "LOCAL_METADATA_RECORDED_PDF_CONTEXT_CHECKED"
+    }
+  ],
+  "selected_projection_records": 243,
+  "source_policy": "OFFLINE_FIRST_READ_ONLY"
+}

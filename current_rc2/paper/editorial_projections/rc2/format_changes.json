@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F01",
+    "before": "\\settopmatter{printacmref=false}",
+    "after": "\\settopmatter{printacmref=true}",
+    "justification": "Restore official reference block."
+  },
+  {
+    "id": "MONTH",
+    "before": "\\acmYear{2026}",
+    "after": "\\acmYear{2026}\n% Unassigned month: numeric zero selects no month in the class date switch.\n% This suppresses a fabricated epoch-derived January; editorial disposition is documented.\n\\acmMonth{0}",
+    "justification": "No assigned publication month; do not turn the reproducible build epoch into January 2026. Convention remains unverified."
+  },
+  {
+    "id": "COMMENT",
+    "before": "% RC1:",
+    "after": "% RC2:",
+    "justification": "Identify independent projection."
+  },
+  {
+    "id": "REMOVE_INTERNAL_METADATA",
+    "before": "\\input{editorial_projections/rc1/pdf_metadata}\n",
+    "after": "",
+    "justification": "Remove internal hyperxmp parser hook."
+  },
+  {
+    "id": "REMOVE_TITLE_PATCH",
+    "before": "\\input{editorial_projections/rc1/candidate_status}\n",
+    "after": "",
+    "justification": "Restore unpatched official maketitle and default page styles."
+  },
+  {
+    "id": "STATE",
+    "before": "\\state{SP}",
+    "after": "\\state{\\texorpdfstring{SP}{}}",
+    "justification": "Retain printed SP; omit noncontact region from automatic PDF contact extraction using public hyperref command."
+  },
+  {
+    "id": "BREAK_POLICY",
+    "before": "\\begin{document}",
+    "after": "% acmart user guide \u00a72.17 permits lower page-break penalties for page limits.\n% These change break choices only; typography and all content remain untouched.\n\\widowpenalty=1000\n\\clubpenalty=1000\n\\brokenpenalty=1000\n\\begin{document}",
+    "justification": "Documented page-breaking adjustment; no font/margin/spacing or scientific-content changes."
+  },
+  {
+    "id": "REMOVE_FOOTER_STYLES",
+    "before": "\\pagestyle{qccRC1standard}\n\\thispagestyle{qccRC1first}\n",
+    "after": "",
+    "justification": "Use native alternating running headers, footers and folios."
+  },
+  {
+    "id": "ROUTE_8",
+    "before": "\\input{editorial_projections/rc1/sections/01_introduction}\n",
+    "after": "\\input{editorial_projections/rc2/sections/01_introduction}\n",
+    "justification": "Route to byte-identical independently versioned RC2 section copy."
+  },
+  {
+    "id": "ROUTE_9",
+    "before": "\\input{editorial_projections/rc1/sections/02_background}\n",
+    "after": "\\input{editorial_projections/rc2/sections/02_background}\n",
+    "justification": "Route to byte-identical independently versioned RC2 section copy."
+  },
+  {
+    "id": "ROUTE_10",
+    "before": "\\input{editorial_projections/rc1/sections/03_methodology}\n",
+    "after": "\\input{editorial_projections/rc2/sections/03_methodology}\n",
+    "justification": "Route to byte-identical independently versioned RC2 section copy."
+  },
+  {
+    "id": "ROUTE_11",
+    "before": "\\input{editorial_projections/rc1/sections/04_taxonomies}\n",
+    "after": "\\input{editorial_projections/rc2/sections/04_taxonomies}\n",
+    "justification": "Route to byte-identical independently versioned RC2 section copy."
+  },
+  {
+    "id": "ROUTE_12",
+    "before": "\\input{editorial_projections/rc1/sections/05_results}\n",
+    "after": "\\input{editorial_projections/rc2/sections/05_results}\n",
+    "justification": "Route to byte-identical independently versioned RC2 section copy."
+  },
+  {
+    "id": "ROUTE_13",
+    "before": "\\input{editorial_projections/rc1/sections/06_cross_rq_synthesis}\n",
+    "after": "\\input{editorial_projections/rc2/sections/06_cross_rq_synthesis}\n",
+    "justification": "Route to byte-identical independently versioned RC2 section copy."
+  },
+  {
+    "id": "ROUTE_14",
+    "before": "\\input{editorial_projections/rc1/sections/07_discussion}\n",
+    "after": "\\input{editorial_projections/rc2/sections/07_discussion}\n",
+    "justification": "Route to byte-identical independently versioned RC2 section copy."
+  },
+  {
+    "id": "ROUTE_15",
+    "before": "\\input{editorial_projections/rc1/sections/08_threats}\n",
+    "after": "\\input{editorial_projections/rc2/sections/08_threats}\n",
+    "justification": "Route to byte-identical independently versioned RC2 section copy."
+  },
+  {
+    "id": "ROUTE_16",
+    "before": "\\input{editorial_projections/rc1/sections/09_conclusions}\n",
+    "after": "\\input{editorial_projections/rc2/sections/09_conclusions}\n",
+    "justification": "Route to byte-identical independently versioned RC2 section copy."
+  },
+  {
+    "id": "ROUTE_17",
+    "before": "\\input{editorial_projections/rc1/sections/10_data_code_availability}\n",
+    "after": "\\input{editorial_projections/rc2/sections/10_data_code_availability}\n",
+    "justification": "Route to byte-identical independently versioned RC2 section copy."
+  }
+]

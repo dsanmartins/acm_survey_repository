@@ -1,0 +1,79 @@
+\section{Cross-RQ Synthesis}
+\label{sec:cross-rq-synthesis}
+Across the five perspectives, the selected literature reports assessments that rely on structural information, semantic premises, or execution observations. Source-scoped contrasts show how available information and a mechanism's premises support particular verdicts while leaving other obligations open. This interpretation builds on established connections between representations, properties, methods, and assessment limits~\cite{PaltenghiPradel2024Survey,LC0161}. The reporting schema and model-level opportunities remain proposals requiring evaluation.
+
+Figure~\ref{fig:rq-integration} distinguishes source-scoped descriptions from the analytical questions they inform and the model-level opportunities they motivate. Its groupings identify complementary contributions, not matched evidence items or stages of an implemented validation workflow.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/phase3d/rq_integration_a.pdf}
+\caption{Complementary perspectives across RQ1--RQ5: findings from the literature (solid blue), authors' interpretation (dotted green), and prospective evaluation (dashed amber). Connections are analytical, not causal; model-level opportunities require independent evaluation.}
+\Description{Four source-grounded finding perspectives and three shared analytical questions are displayed without arrows. The latter list complementary RQ perspectives with commas, not addition signs. Solid blue panels denote source-grounded findings and dotted green panels denote author interpretation. RQ5 is labeled as literature-informed opportunities, with source-explicit candidates in blue and author-derived candidates in dotted green. A separate dashed amber panel identifies future independent evaluation and states that expressibility does not establish implementation or effectiveness. No causal or individual-item mapping is asserted.}
+\label{fig:rq-integration}
+\end{figure}
+
+% QCC-XRQ-CLAIM: XR-COVERAGE
+The examples were chosen to contrast properties that require structural information, formal arguments, or execution observations. They illustrate distinct assessment obligations rather than a statistical sample of the surveyed literature.
+
+\subsection{Phenomenon, Observation, and Verdict}
+\label{sec:synthesis-verdict}
+RQ1 and RQ2 jointly help clarify how a detection result should be interpreted: RQ1 identifies the problem report and its evidence origin, while RQ2 identifies the assessment subject and criterion. Repository-supported defects~\cite{LC0025,LC0079}, diagnostic indicators~\cite{LC0291,LC0333}, and deliberately constructed violations~\cite{LC0219,LC0226} provide different kinds of evidence. An indicator characterizes an assessed property; it is not automatically an observed execution failure. Detection outcomes for encountered defects and constructed violations therefore support different claims. QASMInfer further illustrates why publication-level attribution is insufficient: its defect reports and different assessment procedures must retain their respective evidence and scope~\cite{LC0110}. These contrasts identify what a detection claim needs to report; they do not establish new individual defect-to-mechanism correspondences.
+
+Test generation selects or constructs a subject for assessment; an oracle or relation supplies a criterion for interpreting an outcome; and a logical argument establishes a conclusion under specified semantics. MorphQ separates generation from source/follow-up relations~\cite{LC0175}. Model-based testing distinguishes controllable and observable transitions~\cite{LC0164}; quantum abstract interpretation reasons under an assertion domain~\cite{LC0020}; and the MorphQ++ replication examines metamorphic relations on a changed software platform~\cite{LC0173}. We interpret these contrasts as a requirement to specify the artifact, property, observations or premises, and verdict criterion before making a detection claim. The synthesis relates reported phenomena to the evidence an assessment would need; it neither assigns a reported defect to an unverified checker nor ranks these mechanisms on a common effectiveness scale.
+
+\subsection{Representation, Obligation, and Observation}
+\label{sec:synthesis-representation}
+\paragraph{Seven fields and the scope of the worked contrasts.}
+The seven-field schema applies Section~\ref{sec:foundations-evidence} to individual assessments, separating available information from required inputs and relating mechanisms to verdicts and limits. It is a reporting proposal, not a normative quality model, assurance calculus, or validated assessment method.
+
+The fields record target artifact and property, available representation, required information and observations, mechanism, assumptions, supported verdict, and limits. Required inputs, source-reported evidence, and inspected material are distinct. These profiles inspect published descriptions, results, and proof statements, without new executions or independent proof audits. A possible protocol outcome is not an observed verdict; a formulable condition supplies no executed verdict. Supplementary Table~S11 illustrates the fields. Their usefulness and consistent application require independent evaluation.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.98\linewidth]{figures/assurance_reporting_schema.pdf}
+\caption{Seven fields for interpreting an assessment claim, illustrated by QASMInfer's simulator assessment. Three questions organize the reporting fields. Possible test verdicts are conditional: failure to reject does not establish general correctness.}
+\Description{Compact diagram with three groups: What is checked? fields 1--3 identify target, representation, and observations; How is it assessed? fields 4--5 identify assessment mechanism and assumptions; What follows? fields 6--7 identify supported verdict and its limits. An example below describes a QASMInfer simulator assessment: an exact reference distribution and 1,024 sampled outcomes, a one-sample chi-square goodness-of-fit test with rejection threshold p less than 0.01, and the possible verdict to reject or fail to reject. Failure to reject cannot prove overall simulator correctness. The diagram does not report a new experimental result.}
+\label{fig:assurance-reporting-schema}
+\end{figure}
+
+Figure~\ref{fig:assurance-reporting-schema} organizes the seven fields into three questions. The worked QASMInfer profile~\cite{LC0110} reconstructs the reported simulator-assessment procedure, not a new experimental execution or observed verdict. The following contrasts show how structural, semantic, and runtime obligations require different information.
+
+\paragraph{QASMInfer: a worked profile and two contrasts.}
+% QCC-XRQ-CLAIM: XR-KF2-A
+QASMInfer assesses simulator outcomes against a reference distribution~\cite{LC0110}. \textbf{(1) Target:} a software-stack simulator, with simulation correctness as the stated objective. \textbf{(2) Available representation:} computational-basis outcome categories and distribution vectors. \textbf{(3) Consumed information:} outcomes from 1,024 runs and the reference distribution. \textbf{(4) Assessment mechanism:} a one-sample chi-square goodness-of-fit test with a rejection threshold of $p<0.01$; this threshold is not an observed p-value.
+% QCC-XRQ-CLAIM: XR-KF2-D
+\textbf{(5) Assumptions:} interpretation depends on the reference, sampling, and test premises; this profile does not independently analyze their full inventory or statistical power. \textbf{(6) Supported verdict:} rejection or failure to reject under that procedure; no particular run's p-value or verdict is supplied here. \textbf{(7) Limits:} failure to reject under this goodness-of-fit procedure does not establish equivalence or general simulator correctness; this profile is not an equivalence test with a specified margin. 
+% QCC-XRQ-CLAIM: XR-KF2-A
+QASMInfer's transformation assessment instead compares exact distributions before and after a transformation~\cite{LC0110}.
+% QCC-XRQ-CLAIM: XR-KF7-D
+The reported Coq proof establishes properties of inference operations, including preservation of valid density matrices under the core semantics~\cite{LC0110}. It supports the oracle's core but does not by itself certify the complete oracle path: the source reports unverified desugaring. Transformation and simulator assessments retain their separate criteria, premises, and limits.
+
+\paragraph{Complementary source-scoped profiles.}
+Twist's valid \texttt{Teleport-Measure} example is conservatively rejected by static analysis and assessed using mixed-state simulation~\cite{LC0315}. Rejection therefore need not establish a purity violation. Its purity result concerns well-typed programs passing the analysis under the stated semantics; the guarantee about program evaluation additionally assumes the required runtime \texttt{splitP} verification. Purity does not establish the full algorithmic specification. Paltenghi and Pradel already describe Twist's static/runtime combination~\cite{PaltenghiPradel2024Survey}. AutoFid's stopping decision requires fidelity samples and window statistics~\cite{LC0065}. Graph-based modeling and CoQuaDe expose operand and composition relationships~\cite{LC0034,LC0040}; a predicate's expressibility, implementation, and encountered-defect detection require separate support. This limitation concerns the particular checking claim, not an absence of implementation or evaluation of CoQuaDe as a whole. Source-specific profiles, including the seed-policy scenario~\cite{LC0075}, remain in the supplement.
+
+\noindent Supplementary Table~S11 applies the seven fields to QASMInfer, Twist, AutoFid, and CoQuaDe. In particular, CoQuaDe supplies an expressible structural obligation, whereas AutoFid's reported verdict consumes runtime observations. These are comparisons of obligation-specific evidence, not overall quality scores for the publications. The table separates source-reported mechanisms from independently established outcomes; an unreported capability remains undetermined.
+
+\paragraph{Ideal-state circuit comparison.}
+Figure~\ref{fig:ideal-state-circuits} illustrates the established distinction between distribution agreement and state equivalence~\cite{PaltenghiPradel2024Survey}. From input $|00\rangle$, A and C yield identical computational-basis distributions but orthogonal states: $P_A=P_C$ while $F(A,C)=0$. Structural validity alone does not guarantee semantic correctness. This illustration is not new corpus evidence. Supplementary Figure~S2 and the accompanying \emph{Ideal-state circuit illustration and calculations} provide states, probabilities, inner products, fidelities, and the reproducible \texttt{Statevector} check. Oldfield et al. discuss phase-sensitive assessment~\cite{LC0116}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/circuit_illustration_main.pdf}
+\caption{Three ideal circuits from input $|00\rangle$, using state order $|q_1q_0\rangle$. B reverses A's CNOT; C adds $Z$ on $q_0$. A and C agree in computational-basis measurement probabilities but have zero state fidelity. The supplementary derivation separates this input-specific illustration from arbitrary-input circuit equivalence.}
+\Description{The diagrams compare three ideal two-qubit operations from input zero on both qubits. Each begins with a Hadamard gate on q0. A then applies a controlled-NOT from q0 to q1; B reverses its control and target; C follows A and adds a Z gate on q0. The phase change in C leaves the computational-basis measurement distribution unchanged from A while making their output states orthogonal. This input-specific comparison illustrates why equal measurement distributions in one basis do not establish state equivalence.}
+\label{fig:ideal-state-circuits}
+\end{figure}
+
+\subsection{Transformations and Attribution of Assessment Evidence}
+\label{sec:synthesis-boundaries}
+% QCC-XRQ-CLAIM: XR-KF5-C
+Source-defined validation conditions can motivate further tests, but a proposed test scenario must still be implemented and evaluated before its effectiveness can be established.
+
+% QCC-XRQ-CLAIM: XR-KF6-A
+The UML-to-code source states class/filename correspondence, whereas QASMInfer assesses output-distribution preservation across transformations~\cite{LC0084,LC0110}.
+% QCC-XRQ-CLAIM: XR-KF6-D
+These contributions identify different correspondence claims. QSSA provides information and checking for an intermediate-representation invariant~\cite{LC0222}; M2QCode reports multi-platform code generation and case-based evaluation~\cite{LC0157}. To extend a local result across a transformation, the relevant property and correspondence between the particular source and target artifacts must be identified and supported. A successful local check and the production of executable code do not alone establish that relation. Similarly, mutant-survival results retain the provenance of their constructed subjects~\cite{LC0226}. The synthesis thus distinguishes the support needed for a local verdict, a transformation claim, and a detection claim, without treating the separately reported approaches as one verified toolchain.
+
+% QCC-XRQ-CLAIM: XR-REPORTING
+Our interpretation distinguishes three obligations: making a condition expressible from represented information, obtaining a justified assessment under a specified mechanism and premises, and supporting preservation of the relevant property across an identified transformation. The source cases illustrate different obligations; they do not jointly implement or validate this sequence. Section~\ref{sec:discussion-information} explains their differences and correspondence requirements. The seven fields organize the evidence and open obligations of each claim.
+

@@ -1,0 +1,72 @@
+{
+  "role": "Source-scoped editorial comparison; no new experiment or approved RQ links",
+  "input_content_sha256": "c5aea6eb8bc354e0e72a2062c58662defbf8b5183723f236464b9a82a53f7617",
+  "generator_sha256": "8b8e19fa48231d6619e2d8d7d4d614d20fb1883aa7b9e102aa2f4ce996dd5e60",
+  "parameters": {
+    "width_in": 5.83,
+    "font_family": "DejaVu Sans",
+    "body_pt": 8.0,
+    "panel_title_pt": 8.2,
+    "header_pt": 8.0,
+    "footer_pt": 8.0,
+    "leading_pt": 9.4,
+    "cell_padding_pt": 2.5,
+    "panel_title_height_pt": 14.0,
+    "header_height_pt": 22.0,
+    "panel_gap_pt": 3.0,
+    "footer_height_pt": 13.0,
+    "column_fractions": [
+      0.15,
+      0.29,
+      0.285,
+      0.275
+    ],
+    "ink": "#203646",
+    "muted": "#536570",
+    "rule": "#C6D0D6",
+    "source_fill": "#F1F6F8",
+    "interpretation_fill": "#F1F6F1",
+    "white": "#FFFFFF",
+    "line_width_pt": 0.5,
+    "dpi": 300
+  },
+  "source_identities_and_locators": [
+    {
+      "id": "LC0110",
+      "source_pdf_sha256": "8b166073b4eae15562ad857cb8f495cbf9a45f04e1e1fb82323a28ef9ccc6044",
+      "locators": "PDF pp.6,8,11: Theorem7; Figure11; §V-E"
+    },
+    {
+      "id": "LC0315",
+      "source_pdf_sha256": "af73f850183c6ca0ad7172d7559a3848b9816b77f3512afdbb80830e43901fe6",
+      "locators": "PDF pp.23–25: §8.2/Theorem8.2; Table1/§9.4"
+    },
+    {
+      "id": "LC0034",
+      "source_pdf_sha256": "f4546e75621115a61363b6aac4d1e2b7476a2e6ae2987c7970b2c41367270797",
+      "locators": "PDF pp.9–10: §4.4/Listing1"
+    },
+    {
+      "id": "LC0040",
+      "source_pdf_sha256": "6fe97c61c7392636d43287a22a8e0a49a1f72b23b897fb723914f36e84eaa9ae",
+      "locators": "PDF pp.11,25–26: restrictions; evaluation limits"
+    }
+  ],
+  "matplotlib_version": "3.10.8",
+  "font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+  "checks": {
+    "width_in": 5.83,
+    "height_in": 3.5277777777777777,
+    "text_boxes_checked": 32,
+    "overflow_or_overlap": [],
+    "minimum_font_pt": 8.0,
+    "output_sha256": {
+      "assessment_evidence_profiles.pdf": "77432c715160e6f2a06ee642a87c4fb22da9822f160d0870291b0fb2709c7536",
+      "assessment_evidence_profiles.svg": "a122a9d52db45bf41b59e15365efd213e0b1073759abe15748fe00465974c2ed",
+      "assessment_evidence_profiles.png": "f47150a53acd0b630c62b3f382cf6b6b0e0dce983fd1368a42bf85c66f8f9d0d"
+    }
+  },
+  "new_experiments": false,
+  "new_RQ_links": false,
+  "pending_pairings_approved": false
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "paper_id": "LC0034",
+    "item_ids": [
+      "LC0034-RQ3-001",
+      "LC0034-RQ4-004"
+    ],
+    "represented_information": "Circuit elements, operands, and control links",
+    "assessment_obligation": "Operand distinction and separation",
+    "required_evidence": "Source-defined model elements and relationships",
+    "verdict_limit": "Structural predicates do not certify behavior",
+    "relationship_status": "SOURCE_SCOPED_ILLUSTRATION_NOT_NEW_APPROVED_MAPPING"
+  },
+  {
+    "paper_id": "LC0040",
+    "item_ids": [
+      "LC0040-RQ3-001",
+      "LC0040-RQ4-003",
+      "LC0040-RQ4-004",
+      "LC0040-RQ4-005"
+    ],
+    "represented_information": "Circuit instances and composite operation definitions",
+    "assessment_obligation": "Layer exclusivity and composition consistency",
+    "required_evidence": "Operand selections, containment, and definition references",
+    "verdict_limit": "Bounded model consistency, not algorithmic correctness",
+    "relationship_status": "SOURCE_SCOPED_ILLUSTRATION_NOT_NEW_APPROVED_MAPPING"
+  },
+  {
+    "paper_id": "LC0315",
+    "item_ids": [
+      "LC0315-RQ3-001",
+      "LC0315-RQ4-002"
+    ],
+    "represented_information": "Purity annotations and semantic judgments",
+    "assessment_obligation": "Runtime state factorization",
+    "required_evidence": "Specified qubit partitions and runtime state evidence",
+    "verdict_limit": "Source semantics and assertion assumptions apply",
+    "relationship_status": "SOURCE_SCOPED_ILLUSTRATION_NOT_NEW_APPROVED_MAPPING"
+  },
+  {
+    "paper_id": "LC0065",
+    "item_ids": [
+      "LC0065-RQ2-001",
+      "LC0065-RQ5-001"
+    ],
+    "represented_information": "Fidelity measurements and controller state",
+    "assessment_obligation": "Adaptive stopping and precision criterion",
+    "required_evidence": "Fidelity samples, dispersion, effective sample information",
+    "verdict_limit": "A static circuit description cannot supply observed values",
+    "relationship_status": "SOURCE_SCOPED_ILLUSTRATION_NOT_NEW_APPROVED_MAPPING"
+  }
+]

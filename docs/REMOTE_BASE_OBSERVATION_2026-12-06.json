@@ -1,0 +1,22 @@
+{
+  "checked_on": "2026-12-06",
+  "operation": "Read-only GitHub API GET; no git fetch/checkout/commit/tag/release/push or Zenodo mutation",
+  "repository": "dsanmartins/acm_survey_repository",
+  "default_branch": "main",
+  "observed_branch": "main",
+  "observed_commit": "6b6c5c26713991d965ff81fc72a07ef29a1b8a88",
+  "commit_url": "https://github.com/dsanmartins/acm_survey_repository/commit/6b6c5c26713991d965ff81fc72a07ef29a1b8a88",
+  "release": {
+    "tag": "v2.0.0",
+    "name": "QCC reproduction package v2.0.0",
+    "published_at": "2026-11-18T18:07:40Z",
+    "url": "https://github.com/dsanmartins/acm_survey_repository/releases/tag/v2.0.0"
+  },
+  "historical_audit_reference": "6b6c5c26713991d965ff81fc72a07ef29a1b8a88",
+  "future_HEAD_guarantee": false,
+  "sources": [
+    "https://api.github.com/repos/dsanmartins/acm_survey_repository",
+    "https://api.github.com/repos/dsanmartins/acm_survey_repository/branches/main",
+    "https://api.github.com/repos/dsanmartins/acm_survey_repository/releases/tags/v2.0.0"
+  ]
+}

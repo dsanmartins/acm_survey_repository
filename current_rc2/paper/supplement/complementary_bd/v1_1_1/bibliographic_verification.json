@@ -1,0 +1,173 @@
+{
+  "authorization": "Researcher answered yes to read-only publisher/DOI/arXiv verification after local sources were insufficient; 2026-12-04",
+  "retrieval_date": "2026-12-04",
+  "scope": "Bibliographic metadata and version identity only; no new scientific classification or complete version diff",
+  "records": [
+    {
+      "key": "BDP01",
+      "type": "article",
+      "authors_count": 5,
+      "doi": "10.1007/s10664-026-10825-3",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s10664-026-10825-3",
+        "https://dblp.uni-trier.de/rec/journals/ese/DiazMunozCRBP26.html"
+      ],
+      "verified_fields": [
+        "author list and order",
+        "title",
+        "journal",
+        "year 2026",
+        "volume 31",
+        "article 82"
+      ],
+      "corroborated_fields": {
+        "number": "4 (DBLP; publisher preview omits issue)"
+      },
+      "uncertainties": [
+        "Physical page count not independently verified; omitted. Article identifier 82 is encoded in pages for plainnat compatibility, not a page count."
+      ]
+    },
+    {
+      "key": "BDP02",
+      "type": "inproceedings",
+      "authors_count": 4,
+      "doi": "10.5220/0013533800004525",
+      "sources": [
+        "https://www.scitepress.org/PublishedPapers/2025/135338/",
+        "https://www.scitepress.org/Papers/2025/135338/135338.pdf"
+      ],
+      "verified_fields": [
+        "author list and order",
+        "title",
+        "year 2025",
+        "IQSOFT proceedings volume 1",
+        "pages 97-104",
+        "publisher",
+        "ISBN",
+        "DOI"
+      ],
+      "uncertainties": [
+        "Publisher web heading repeats Ana Diaz-Munoz, while its citation export and title page list her once. Four authors are retained. Title page and publisher export spell Teresa Baldasarre; that spelling is preserved rather than silently changed to Maria Teresa Baldassarre. Jose A. is retained from title page; initials are not expanded without evidence."
+      ]
+    },
+    {
+      "key": "BDP03",
+      "type": "article",
+      "authors_count": 5,
+      "doi": "10.1016/j.softx.2026.102767",
+      "sources": [
+        "https://doi.org/10.1016/j.softx.2026.102767",
+        "https://www.aqclab.es/index.php/en/latest-news/357-june-2026-sonarqiskit-extending-sonarqube-for-quantum-code-quality-analysis",
+        "https://github.com/aniitadiazm/QiskitPlugin/blob/master/README.md"
+      ],
+      "verified_fields": [
+        "title",
+        "SoftwareX",
+        "year 2026",
+        "volume 35",
+        "article 102767",
+        "DOI"
+      ],
+      "corroborated_fields": {
+        "author list and order": "Five named authors from author-maintained repository BibTeX, author-lab notice and author-deposited SSRN metadata; publisher HTML author rendering not reliably accessible."
+      },
+      "uncertainties": [
+        "No word-for-word comparison of supplied author PDF with final publisher layout. No issue number asserted; article identifier encoded in pages for plainnat compatibility."
+      ]
+    },
+    {
+      "key": "BDP04",
+      "type": "article",
+      "authors_count": 3,
+      "doi": "10.1145/3788677",
+      "sources": [
+        "https://doi.org/10.1145/3788677",
+        "https://arxiv.org/abs/2502.08739v3"
+      ],
+      "verified_fields": [
+        "author list and order",
+        "editorial title with for and Software",
+        "journal",
+        "year 2026",
+        "volume 35",
+        "issue 9",
+        "article 291",
+        "30 pages",
+        "DOI",
+        "arXiv v3 identifier/date and related DOI"
+      ],
+      "uncertainties": [
+        "Editorial landing page lists online publication August 21, 2026; issue is September 2026. Both dates refer to different publication events. arXiv title uses in and omits Software; no complete textual version comparison is claimed."
+      ]
+    },
+    {
+      "key": "BDP06",
+      "type": "misc (arXiv preprint)",
+      "authors_count": 5,
+      "doi": "10.48550/arXiv.2311.17705",
+      "sources": [
+        "https://arxiv.org/abs/2311.17705v1",
+        "https://ksiresearch.org/seke/seke23paper/paper196.pdf"
+      ],
+      "local_source": "data/manuscript/control_inventory_unrecovered.csv#CP005",
+      "verified_fields": [
+        "author list and order",
+        "title",
+        "year 2023",
+        "arXiv v1 identifier and November 29 date",
+        "DOI",
+        "SEKE 2023 antecedent"
+      ],
+      "uncertainties": [
+        "Published initials are retained, not invented expansions. SEKE 2023 itself names its framework Q-Diff; this is distinct from the ASE 2021 QDiff differential-testing publication."
+      ]
+    },
+    {
+      "key": "BDP07",
+      "type": "inproceedings",
+      "authors_count": 3,
+      "doi": "10.5220/0013561000004525",
+      "sources": [
+        "https://www.scitepress.org/PublishedPapers/2025/135610/",
+        "https://www.scitepress.org/Papers/2025/135610/135610.pdf"
+      ],
+      "verified_fields": [
+        "author list and order",
+        "title",
+        "year 2025",
+        "IQSOFT proceedings volume 1",
+        "pages 138-145",
+        "publisher",
+        "ISBN",
+        "DOI"
+      ],
+      "uncertainties": [
+        "Manuel A. Serrano is taken from title page; publisher export shortens to Manuel Serrano. Initial A. is not expanded without evidence."
+      ]
+    },
+    {
+      "key": "BDP08",
+      "type": "article",
+      "authors_count": 3,
+      "doi": "10.3897/jucs.99348",
+      "sources": [
+        "https://www.uclm.es/departamentos/memoriadepartamento?anio=2024&cod_departamento=289&sc_lang=en",
+        "https://aqclab.es/index.php/en/latest-news/293-february-2024-towards-a-set-of-metrics-for-hybrid-quantum-classical-systems-maintainability",
+        "https://github.com/aniitadiazm/QiskitPlugin/blob/master/README.md"
+      ],
+      "verified_fields": [
+        "full institutional author identities for this exact title/DOI",
+        "title",
+        "year 2024",
+        "journal",
+        "volume 30",
+        "issue 1",
+        "pages 25-48",
+        "DOI"
+      ],
+      "uncertainties": [
+        "Publisher page https://lib.jucs.org/article/99348/ inaccessible via browsing tool. Fields corroborated through university register, author-lab notice and author-maintained bibliography. University full author names used; short publication names Ana Diaz-Munoz, Moises Rodriguez and Mario Piattini refer to the same record. No unseen publisher PDF inspection claimed."
+      ]
+    }
+  ]
+}

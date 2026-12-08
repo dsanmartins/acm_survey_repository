@@ -1,0 +1,61 @@
+{
+  "comparators": [
+    {
+      "ft_decision": "EXCLUDE",
+      "ft_i1": "YES",
+      "ft_i2": "NO",
+      "ft_i2_category": "NONE",
+      "ft_i3": "NO",
+      "ft_primary_exclusion_code": "E3",
+      "ft_screening_notes": "Researcher-approved E3 reconciliation under the post-pilot hardware/emulator clarification. Standalone software capability and comparative evaluation are acknowledged, but are supportive of the hardware-oriented contribution. No framework-compatibility filter is used. Both historical UNCERTAIN assessments remain unchanged. Reconciled after independent CODEX-FT-1 and RESEARCHER-FT-1; source rows are preserved.",
+      "paper_id": "LC0030",
+      "uncertainty_reason": ""
+    },
+    {
+      "ft_decision": "EXCLUDE",
+      "ft_i1": "YES",
+      "ft_i2": "NO",
+      "ft_i2_category": "NONE",
+      "ft_i3": "NO",
+      "ft_primary_exclusion_code": "E3",
+      "ft_screening_notes": "Researcher resolution: EXCLUDE/E3 with YES/NO/NO. ISA, realistic program benchmarks and static access-pattern analysis are acknowledged but subordinate to FTQC floorplan optimization. Their presence does not independently establish B or C. FT-I2 detail is blank under section 14.D and the researcher’s explicit schema correction.",
+      "paper_id": "LC0156",
+      "uncertainty_reason": ""
+    },
+    {
+      "ft_decision": "EXCLUDE",
+      "ft_i1": "YES",
+      "ft_i2": "NO",
+      "ft_i2_category": "NONE",
+      "ft_i3": "YES",
+      "ft_primary_exclusion_code": "E4",
+      "ft_screening_notes": "Researcher resolution: EXCLUDE/E4 with YES/NO/YES. Quantum software privacy is acknowledged, but no security/privacy category is added to the frozen protocol. Gate injection and semantics-preserving synthesis are the core method, without independently substantive A/B/C/D. Circuit-structure metrics do not establish C; semantic equivalence alone does not establish D. FT-I2 detail is blank under section 14.D and the researcher’s explicit schema correction.",
+      "paper_id": "LC0186",
+      "uncertainty_reason": ""
+    },
+    {
+      "ft_decision": "EXCLUDE",
+      "ft_i1": "YES",
+      "ft_i2": "NO",
+      "ft_i2_category": "NONE",
+      "ft_i3": "YES",
+      "ft_primary_exclusion_code": "E6",
+      "ft_screening_notes": "E6 is the most directly evidenced record-level reason: the complete item is a keynote announcement and speaker biography without a presented eligible individual scientific contribution. Not excluded for page count, keynote label or lack of empirical evaluation. Topic/perspective YES values do not import unreported talk content. TA UNCERTAIN remains unchanged. Reconciled after independent CODEX-FT-1 and RESEARCHER-FT-1; source rows are preserved.",
+      "paper_id": "LC0282",
+      "uncertainty_reason": ""
+    },
+    {
+      "ft_decision": "EXCLUDE",
+      "ft_i1": "YES",
+      "ft_i2": "NO",
+      "ft_i2_category": "NONE",
+      "ft_i3": "NO",
+      "ft_primary_exclusion_code": "E3",
+      "ft_screening_notes": "E3: physical crosstalk characterization and mitigation are the primary endpoint. Circuit benchmarks, model-driven terminology and Qiskit software do not independently establish A–D. No software defect phenomenon is inferred from physical noise.",
+      "paper_id": "LC0314",
+      "uncertainty_reason": ""
+    }
+  ],
+  "conclusion": "All five non-LC0297 records retain their existing E3/E4/E6 reasons, which take precedence over E8.",
+  "scope": "Existing FT-I2=NO rows only; no new assessment or decision."
+}

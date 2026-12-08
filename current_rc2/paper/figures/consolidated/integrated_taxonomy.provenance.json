@@ -1,0 +1,286 @@
+{
+  "F4": "PENDING_RESEARCHER_APPROVAL",
+  "canvas_inches": [
+    8.0,
+    7.968125
+  ],
+  "code_sha256": {
+    "paper/figures/fig02_taxonomy_tree.py": "1ee1fffa4e8170cd24f0c376e6de52a5c33a53f6df9e20ad171f6d62b8146520",
+    "src/qcc/figure_data.py": "3346de83428962561c112bc6eba13ecfd123d6a88f45c77d732d40cb9bfcff2a",
+    "src/qcc/figure_utils.py": "46c02819b21d17911cd8ffac5f8372acae43df05a195e3b7292ad180647cf8fb",
+    "src/qcc/manuscript_figures.py": "f55ad46fd157dbabaab2de80cd876cb1f57e8a5856eb22839e3de9cd9f9ea024",
+    "src/qcc/methodology.py": "d4d26532262a45551feed5e9603ee840b38fd4fc70d04d937ec11b99a437681d",
+    "src/qcc/pipeline.py": "ee1099a55d1e4a12d1a136e8bc8c1b2e30945fe49f36785eedeed7369ba5444f"
+  },
+  "display_records": [
+    {
+      "axis": "affected_artifact",
+      "canonical_label": "Program/source or circuit instance",
+      "category_id": "SYN-RQ1-C0014",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "The source-scoped program, source fragment or circuit instance whose condition/behavior is at issue; preserve its actual representation level.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Program/source or circuit instance",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "REAL_OBSERVED",
+      "category_id": "SYN-RQ1-C0003",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value REAL_OBSERVED; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "Real observed",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "manifestation",
+      "canonical_label": "Output or specification-relative discrepancy",
+      "category_id": "SYN-RQ1-C0022",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A reported deviation of outputs, distributions, traces or prediction results from a stated reference/specification/criterion within its scope.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Output or specification-relative discrepancy",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "origin",
+      "canonical_label": "Deliberately constructed fault or mutation",
+      "category_id": "SYN-RQ1-C0010",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "An analytical macro-group for explicitly deliberate fault construction, consisting of items whose frozen evidence nature is SYNTHETIC_INJECTED or MUTATION_OPERATOR.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Deliberately constructed fault or mutation",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "phenomenon_family",
+      "canonical_label": "Program, state, or dependency consistency problem",
+      "category_id": "SYN-RQ1-C0026",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A source-supported problem in a program-required state/use/operation/dependency relation, retaining the precise initialization, operand/control, measurement or lifetime condition where actually established.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Program, state, or dependency consistency problem",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "analysis_mode",
+      "canonical_label": "DYNAMIC",
+      "category_id": "SYN-RQ2-C0011",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen analysis_mode value DYNAMIC; no upgraded empirical or implementation claim.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Dynamic",
+      "rq": "RQ2"
+    },
+    {
+      "axis": "technique_family",
+      "canonical_label": "Assertion- and statistical-oracle-based validation",
+      "category_id": "SYN-RQ2-C0003",
+      "category_version": "SA01-staging-definition-2",
+      "definition": "Validation mechanisms that determine correctness, success or failure through at least one explicit assertion, state predicate, output predicate, acceptance predicate, statistical decision criterion, or threshold/pass-fail rule with an actual validation role. Preserve assertion-based and statistical-oracle distinctions; measurement without source-supported decision logic is not sufficient.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Assertion- and statistical-oracle-based validation",
+      "rq": "RQ2"
+    },
+    {
+      "axis": "test_level",
+      "canonical_label": "UNIT_TESTING",
+      "category_id": "SYN-RQ2-C0021",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Testing explicitly scoped by the source to an individual unit/module/function/component or equivalent unit-level artifact.",
+      "display_kind": "descriptor",
+      "presentation_label": "Unit testing",
+      "rq": "RQ2"
+    },
+    {
+      "axis": "representation_family",
+      "canonical_label": "Metamodel and profile modeling abstraction",
+      "category_id": "SYN-RQ3-C0002",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A source-defined metamodel or modeling profile that explicitly structures software/model entities, relationships, properties, constraints, or stereotypes for quantum or hybrid software.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Metamodel and profile modeling abstraction",
+      "rq": "RQ3"
+    },
+    {
+      "axis": "representation_role",
+      "canonical_label": "Transformation/interoperability",
+      "category_id": "SYN-RQ3-C0012",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A representation whose explicit source-supported purpose is to mediate or support transformation, translation, modernization, exchange, conversion, interoperability or bridging between program/model/representation forms or software/system contexts.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Transformation/interoperability",
+      "rq": "RQ3"
+    },
+    {
+      "axis": "checkability_status",
+      "canonical_label": "YES",
+      "category_id": "SYN-RQ4-C0018",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen executable_or_checkable value YES; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "Yes",
+      "rq": "RQ4"
+    },
+    {
+      "axis": "constraint_content_domain",
+      "canonical_label": "Structural constraints",
+      "category_id": "SYN-RQ4-C0011",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Constraints on the explicit organization, topology, connectivity, cardinality, composition, containment, or structural relationships of software/model/test artifacts independently of their full behavioral semantics.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Structural constraints",
+      "rq": "RQ4"
+    },
+    {
+      "axis": "constraint_form_role",
+      "canonical_label": "ASSERTION",
+      "category_id": "SYN-RQ4-C0001",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen normalized_constraint_type value ASSERTION; no upgraded empirical or implementation claim.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Assertion",
+      "rq": "RQ4"
+    },
+    {
+      "axis": "candidate_provenance",
+      "canonical_label": "REVIEWER_DERIVED",
+      "category_id": "SYN-RQ5-C0001",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A model-level constraint, mutation operator, benchmark condition, or validation operationalization synthesized by the reviewers from source-supported software/model evidence, where the specific operationalization is not itself explicitly proposed by the source.",
+      "display_kind": "provenance",
+      "presentation_label": "Author-derived",
+      "rq": "RQ5"
+    },
+    {
+      "axis": "operationalization_pairing_provenance",
+      "canonical_label": "Source-explicit rule with reviewer-derived mutation/benchmark",
+      "category_id": "SYN-RQ5-C0008",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "The validation rule or constraint is explicitly supported by the source, while the corresponding violating mutation operator, faulty-model instance, or benchmark scenario is synthesized by the reviewers.",
+      "display_kind": "provenance",
+      "presentation_label": "Source-explicit rule with author-derived mutation/benchmark",
+      "rq": "RQ5"
+    },
+    {
+      "axis": "operationalization_requirements",
+      "canonical_label": "Required model information and relations",
+      "category_id": "SYN-RQ5-C0006",
+      "category_version": "SA01-staging-definition-2",
+      "definition": "Model entities, attributes, associations, feature selections, or other explicitly represented information that must be available for a candidate constraint or validation rule to be operationalized.",
+      "display_kind": "taxonomy",
+      "presentation_label": "Required model information and relations",
+      "rq": "RQ5"
+    }
+  ],
+  "domain_to_rq": {
+    "Model-Level Operationalization": "RQ5",
+    "Quality Phenomena": "RQ1",
+    "Software Representations": "RQ3",
+    "Validation Conditions": "RQ4",
+    "Verification and Validation": "RQ2"
+  },
+  "generator": "paper/figures/fig02_taxonomy_tree.py",
+  "inputs": {
+    "config/morphq_manifestations.json": "50a2929afc3d4777b0c48dc04e61794810eb8ba094443c11c7fd1b3cf99038d8",
+    "data/scopes.csv": "1dd44977fc20f5b58f38be42b841829c9d9dca132fdbf3fd6adffe39948f891e",
+    "results/provenance.json": "45afb157752fdcb3c0db6aba2ffcea81b91fd5954c1ffbf418dcff6764531c10",
+    "src/qcc/evidence_view.py": "0d1de8582f9209e09ed0cf49f0c9e8c0263de753743c279942b4ffc5c21136d8",
+    "taxonomies/categories.csv": "dc8cbe3c151cf8bdba1d18d8a026b9e92e47bfb81ac18c475e8a969a1235b249"
+  },
+  "layout_validation": {
+    "minimum_category_font_points": 10.5,
+    "text_overflow": 0,
+    "text_overlap": 0
+  },
+  "matplotlib_version": "3.10.8",
+  "origin_note": "Registered taxonomic predicate for deliberately constructed faults only; not a comprehensive causal taxonomy.",
+  "output_sha256": {
+    "integrated_taxonomy.pdf": "22adbf7d03e8363be6105559a1085b3106f9b55d3248c7e3d5bf964496fbcbf1",
+    "integrated_taxonomy.png": "9c628de1cfee3638d5aa4c3d55a663a161c0ff92021e306bb0c6a59e9019267c",
+    "integrated_taxonomy.svg": "212c5c92e194780cbf9e864d20ed75c03c9366a6161af51b02a0ebd1e08f7a09"
+  },
+  "part": null,
+  "qualification": "Visual grouping organizes classification vocabulary, not empirical, semantic, or causal relationships.",
+  "registered_nodes": 16,
+  "scientific_context": {
+    "counting_unit": "consolidated evidence groups; classification objects unchanged",
+    "incomplete": {
+      "RQ1": 419,
+      "RQ3": 114,
+      "RQ5": 3
+    },
+    "observability_proposals": 47,
+    "pairing_proposals": 42,
+    "undecided_pairings": 58
+  },
+  "scientific_decisions_changed": 0,
+  "view": "compact",
+  "visualization_parameters": {
+    "bbox_inches": "tight",
+    "colors": {
+      "container": "#f4f5f6",
+      "descriptor": "#946419",
+      "descriptor_fill": "#fbf6eb",
+      "ink": "#233442",
+      "muted": "#53616d",
+      "provenance": "#71508e",
+      "provenance_fill": "#f7f3fa",
+      "rule": "#cbd1d6",
+      "taxonomy": "#176582",
+      "taxonomy_fill": "#f1f7fa",
+      "white": "#ffffff"
+    },
+    "dpi": 300,
+    "font_family": "DejaVu Sans",
+    "font_sizes": {
+      "axis": 10.0,
+      "base": 10.5,
+      "category": 10.5,
+      "domain": 11.0,
+      "legend": 9.0,
+      "metadata": 8.2,
+      "note": 9.0,
+      "subtitle": 9.5,
+      "title": 14.0
+    },
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ],
+    "height": null,
+    "labels": {
+      "compact_subtitle": "Five scientific dimensions \u00b7 representative categories",
+      "complete_subtitle": "Scientific categories and their dimensions",
+      "title": "Quantum Software Quality"
+    },
+    "layout": {
+      "axis_gap": 0.025,
+      "band_gap": 0.07,
+      "border_width": 0.55,
+      "complete_body_height": 5.28,
+      "complete_columns": 3,
+      "domain_width": 1.9,
+      "facet_gap": 0.055,
+      "footer_height": 0.52,
+      "gutter": 0.1,
+      "header_height": 0.6,
+      "legend_x": [
+        0.14,
+        1.95,
+        5.1
+      ],
+      "line_height": 1.15,
+      "margin": 0.1,
+      "metadata_gap": 0.035,
+      "outer_padding": 0.035,
+      "panel_padding": 0.065,
+      "separator_width": 1.1
+    },
+    "minimum_category_font": 10.0,
+    "padding": 0.04,
+    "width": 8.0
+  }
+}

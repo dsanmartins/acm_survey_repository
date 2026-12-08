@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="725.76pt" height="385.83pt" viewBox="0 0 725.76 385.83" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>QCC Python scientific figures</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 385.83 
+L 725.76 385.83 
+L 725.76 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.96 69.12 
+L 712.8 69.12 
+L 712.8 115.92 
+L 12.96 115.92 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f4f5f6; stroke: #cbd1d6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 131.76 69.12 
+L 320.64 69.12 
+L 320.64 115.92 
+L 131.76 115.92 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 327.84 69.12 
+L 516.72 69.12 
+L 516.72 115.92 
+L 327.84 115.92 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 523.92 69.12 
+L 712.8 69.12 
+L 712.8 115.92 
+L 523.92 115.92 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 12.96 120.96 
+L 712.8 120.96 
+L 712.8 167.76 
+L 12.96 167.76 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f4f5f6; stroke: #cbd1d6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 131.76 120.96 
+L 320.64 120.96 
+L 320.64 167.76 
+L 131.76 167.76 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 327.84 120.96 
+L 516.72 120.96 
+L 516.72 167.76 
+L 327.84 167.76 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 523.92 120.96 
+L 712.8 120.96 
+L 712.8 167.76 
+L 523.92 167.76 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 12.96 172.8 
+L 712.8 172.8 
+L 712.8 224.55 
+L 12.96 224.55 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f4f5f6; stroke: #cbd1d6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 131.76 172.8 
+L 320.64 172.8 
+L 320.64 224.55 
+L 131.76 224.55 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 327.84 172.8 
+L 516.72 172.8 
+L 516.72 224.55 
+L 327.84 224.55 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 523.92 172.8 
+L 712.8 172.8 
+L 712.8 224.55 
+L 523.92 224.55 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 12.96 229.59 
+L 712.8 229.59 
+L 712.8 276.39 
+L 12.96 276.39 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f4f5f6; stroke: #cbd1d6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 131.76 229.59 
+L 320.64 229.59 
+L 320.64 276.39 
+L 131.76 276.39 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 327.84 229.59 
+L 516.72 229.59 
+L 516.72 276.39 
+L 327.84 276.39 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 523.92 229.59 
+L 712.8 229.59 
+L 712.8 276.39 
+L 523.92 276.39 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 12.96 281.43 
+L 712.8 281.43 
+L 712.8 328.23 
+L 12.96 328.23 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f4f5f6; stroke: #cbd1d6; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 131.76 281.43 
+L 320.64 281.43 
+L 320.64 328.23 
+L 131.76 328.23 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 327.84 281.43 
+L 516.72 281.43 
+L 516.72 328.23 
+L 327.84 328.23 
+z
+" clip-path="url(#p4c845a69fc)" style="fill: #f1f7fa; stroke: #176582; stroke-width: 0.55; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233442" x="12.96" y="23.597812" transform="rotate(-0 12.96 23.597812)">Quality Phenomena</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53616d" x="12.96" y="40.338516" transform="rotate(-0 12.96 40.338516)">Scientific categories and their dimensions · part 1 of 2</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 82.478437)">P Affected</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 93.828219)">artifact</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 82.858359)">Automatically generated or</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 94.77563)">transformed software artifact</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(333.6 82.858359)">Program/source or circuit</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(333.6 94.77563)">instance</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(529.68 82.858359)">Implementation or tool</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(529.68 94.77563)">component</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 134.318438)">P Affected</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 145.668219)">artifact</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 157.018)">(continued)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233442" x="137.52" y="134.698359" transform="rotate(-0 137.52 134.698359)">Test or validation infrastructure</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(333.6 134.698359)">Reported output, verdict or</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(333.6 146.61563)">diagnostic object</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233442" x="529.68" y="134.698359" transform="rotate(-0 529.68 134.698359)">Model or design representation</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #176582" x="18.72" y="186.158438" transform="rotate(-0 18.72 186.158438)">P Manifestation</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 186.538359)">Syntactic or compilation</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 198.45563)">invalidity of</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 210.3729)">generated/transformed artifacts</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233442" x="333.6" y="186.538359" transform="rotate(-0 333.6 186.538359)">Source-reported syntax rejection</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(529.68 186.538359)">Compilation or</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(529.68 198.45563)">transpilation-stage failure</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 242.948438)">P Manifestation</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 254.298219)">(continued)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 243.328359)">Operational failure or</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(137.52 255.24563)">noncompletion</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(333.6 243.328359)">Output or specification-relative</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(333.6 255.24563)">discrepancy</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233442" x="529.68" y="243.328359" transform="rotate(-0 529.68 243.328359)">Numerical deviation</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 294.788438)">P Manifestation</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #176582" transform="translate(18.72 306.138219)">(continued)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #233442" x="137.52" y="295.168359" transform="rotate(-0 137.52 295.168359)">Intermittent or flaky behavior</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(333.6 295.168359)">Diagnostic or quality-indicator</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #233442" transform="translate(333.6 307.08563)">outcome</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #176582" x="12.96" y="345.148594" transform="rotate(-0 12.96 345.148594)">P  Taxonomic predicate</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #946419" x="143.28" y="345.148594" transform="rotate(-0 143.28 345.148594)">D  Evidence / assessment descriptor</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71508e" x="370.08" y="345.148594" transform="rotate(-0 370.08 345.148594)">Q  Provenance qualifier</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53616d" x="12.96" y="360.988594" transform="rotate(-0 12.96 360.988594)">Visual grouping organizes classification vocabulary, not empirical, semantic, or causal relationships.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4c845a69fc">
+   <rect x="2.88" y="2.88" width="720" height="380.07"/>
+  </clipPath>
+ </defs>
+</svg>

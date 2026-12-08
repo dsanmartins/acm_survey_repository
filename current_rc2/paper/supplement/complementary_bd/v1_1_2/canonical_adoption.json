@@ -1,0 +1,48 @@
+{
+  "scientific_BD_version": "v1.1.2",
+  "status": "MATERIALIZED_APPROVED_PROSPECTIVE_CANONICAL_ADOPTION",
+  "materialized_at_utc": "2026-12-05T00:33:45.737227+00:00",
+  "approval_communication_date": "2026-12-04",
+  "authority_record_id": "QCC-P04-CANONICAL-ADOPTION-COMMUNICATED-2026-12-04-v1",
+  "authority_receipt_file": "approval_receipt.json",
+  "authority_receipt_sha256": "a95078a19a147310fcb9ddb36425c9eb0a5db2d0a046e73c12bed2e705e3b8a0",
+  "authority_type": "Researcher-communicated coauthor approval; no individual signatures, votes or independent identity authentication asserted.",
+  "catalog_sha256": "dc8cbe3c151cf8bdba1d18d8a026b9e92e47bfb81ac18c475e8a969a1235b249",
+  "canonical_categories": [
+    {
+      "rq": "RQ1",
+      "axis": "phenomenon_family",
+      "category_id": "SYN-RQ1-C0026",
+      "category_name": "Program, state, or dependency consistency problem",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A source-supported problem in a program-required state/use/operation/dependency relation, retaining the precise initialization, operand/control, measurement or lifetime condition where actually established."
+    },
+    {
+      "rq": "RQ1",
+      "axis": "phenomenon_family",
+      "category_id": "SYN-RQ1-C0029",
+      "category_name": "Structural, design, representation, or integration adequacy problem",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "A source-supported underlying structural, design, representation or integration adequacy problem in a software structure, design organization, representation correspondence/abstraction or interface relationship."
+    }
+  ],
+  "membership_file": "rq1_family_memberships.csv",
+  "membership_count": 4,
+  "existing_case_registry": "p04_case_status.csv",
+  "new_case_items_created": 0,
+  "case06_family_approved": false,
+  "context_only": [
+    "CASE-02",
+    "CASE-03"
+  ],
+  "historical_v1_equivalence": "NOT_ASSERTED",
+  "legacy_v1_records_rewritten": false,
+  "scope": "Four phenomenon_family memberships in complementary B+D only; no other axes, historical records or aggregate denominators changed.",
+  "historical_publications": 243,
+  "complementary_publications": 7,
+  "combined_bibliographic_publications": 250,
+  "positive_RQ2_RQ4_codings": 9,
+  "C02_positive": false,
+  "new_implemented_RQ5_checkers": 0,
+  "historical_delta": 0
+}

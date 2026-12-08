@@ -1,0 +1,9 @@
+# Public editorial projection e2 — scientific B+D v1.1.2 unchanged
+
+This extends preserved editorial projection e1 without creating a new scientific version. Publication/coding workflow IDs and internal disposition prose are replaced by source names, existing scientific category names and exact source locators. No memberships, approvals, categories, references, counts or reservations change. The P04 table is byte-identical to e1: four classified examples, with TensorFlow Quantum issue 235 unresolved.
+
+The complete original Table S23 remains byte-identical at ../../complementary_bd/v1_1_2/evidence_register.tex and in technical_register_S23.tex here. It is excluded from the public PDF by removing its input, not deleted or rewritten. Its exact codes, versions, all ten rows and contextual/positive distinction remain reproducible. Source locators are displayed in the public observations table and contextual paragraph. The public technical-register note gives the repository path. No public reference points to a missing Table S23 label.
+
+Run `python3 -B render.py --check` to validate original scientific data, e1, preserved S23 and e2's deterministic outputs. `--write` regenerates only the two e2 LaTeX files; default output is the projected section. projection_rules.json records only display substitutions, source locators and replacement prose. It is not a scientific classification authority. Existing figure generators and all scientific inputs remain unchanged.
+
+The original scientific record and earlier supplement PDFs preserve the superseded workflow/disposition prose. Public prose retains source versions, dependence, unresolved conditions, methodological reservations and quantitative boundaries. Global validation remains BLOCKED by inherited gates; this is only an editorial review candidate, not release authorization.

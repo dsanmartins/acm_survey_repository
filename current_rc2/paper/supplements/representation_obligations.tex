@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\small
+\caption{Illustrative representation, assessment obligation, and evidence boundaries}
+\label{tab:supp-representation-obligations}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.06}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.14\linewidth}>{\raggedright\arraybackslash}p{.23\linewidth}>{\raggedright\arraybackslash}p{.21\linewidth}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Source} & \textbf{Representation / observations} & \textbf{Obligation} & \textbf{Required evidence} & \textbf{Verdict limit} \\
+\midrule
+Graph model~\cite{LC0034} & Circuit elements; operand/control links & Operand separation & Model entities and links & Structural predicates only \\[3pt]
+Composition model~\cite{LC0040} & Circuit instances; composition & Layer exclusivity; composition consistency & Operands; containment; definitions & Model consistency, not algorithm correctness \\[3pt]
+Twist~\cite{LC0315} & Purity annotations; semantic judgments & Runtime state factorization & Qubit partitions; runtime state & Source semantics and assertion premises \\[3pt]
+AutoFid~\cite{LC0065} & Fidelity samples; controller state & Adaptive stopping; precision & Samples; dispersion; effective sample information & Static structure lacks observed values \\
+\bottomrule
+\end{tabularx}
+\par\smallskip{\footnotesize\raggedright The examples illustrate separate assessment obligations rather than a general representation-to-condition mapping. AutoFid requires runtime observations, and the Twist row concerns its runtime assertion rather than its distinct static soundness result. Source locators are recorded in the traceability register.\par}
+\end{table}

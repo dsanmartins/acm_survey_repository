@@ -1,0 +1,8 @@
+publication_id,doi,source_version_as_supplied,source_pdf_sha256,evidence_origin,verification_in_this_integration
+P01,10.1007/s10664-026-10825-3,ESE 2026 editorial,911815700b3e9e40de3bdb5f759cde694833a2e253ff95abd9468e32ee937ce7,Supplied workbook sheet 04_Fuentes_SHA256; historical claims retained,PDF bytes absent; supplied fingerprint only
+P02,10.5220/0013533800004525,IQSOFT 2025 editorial,454a595392ab046b105989192705739fe1caadfb4b0241235e811325374dedc0,Supplied workbook sheet 04_Fuentes_SHA256; historical claims retained,PDF bytes absent; supplied fingerprint only
+P03,10.1016/j.softx.2026.102767,Versión completa de autores; DOI editorial,335b2b8f763f74e7f7851e7cb990eb8c93bb985bc6417600678639c7fabfdb0f,Supplied workbook sheet 04_Fuentes_SHA256; historical claims retained,PDF bytes absent; supplied fingerprint only
+P04,10.1145/3788677,ACM TOSEM editorial septiembre 2026; G4 fijó arXiv v3,2a6ac0ae227a44b8ce4396836953e7b728f99baa6e48ce9e717add9ae70c1200,Supplied workbook sheet 04_Fuentes_SHA256; historical claims retained,PDF bytes absent; supplied fingerprint only
+P06,10.48550/arXiv.2311.17705,arXiv v1 29 noviembre 2023,b0fd72069db1528f8fab84ee0c66a1a8cdf329a3dd713361f9a2588a7e1e94c5,Supplied workbook sheet 04_Fuentes_SHA256; historical claims retained,PDF bytes absent; supplied fingerprint only
+P07,10.5220/0013561000004525,IQSOFT 2025 editorial,f9f150b3abbff256c06dbbf7efcd6aff2d32c42364bdbcff0e4e8b1d647cc7d6,Supplied workbook sheet 04_Fuentes_SHA256; historical claims retained,PDF bytes absent; supplied fingerprint only
+P08,10.3897/jucs.99348,JUCS 2024 editorial,2883eb2dc7e6d34976184e844e4df7a7c258702de11f311319ee48183c8aa6fe,Supplied workbook sheet 04_Fuentes_SHA256; historical claims retained,PDF bytes absent; supplied fingerprint only

@@ -1,0 +1,14 @@
+{
+  "generator": "src/qcc/presentation.py",
+  "generator_sha256": "646856048eb92a46309cbf61e83876df0dd16a49595a9179a4b1ac5bbe7403ac",
+  "outputs": {
+    "paper/context_references.bib": "af12b1f3547efc305b443b88dbe174b9b204a965cebf7ed0d678e636a5bd2300",
+    "paper/presentation_tables/related_surveys.tex": "0fa07c08ef55b3dbfb692814e4574a8e2f7b8ada49c8cee2fb6cea753e0ee9fd",
+    "paper/presentation_tables/representation_obligations.tex": "92313f75050f3f77fb247c36c2f2bc920b3d651f707c25ce70cebd9cf0a09587",
+    "paper/supplements/control_inventory.tex": "27998bc49a2aa7d7dbda9c97dedb4b0b7972e4a303815f82e94611b1e63b3af4",
+    "paper/supplements/research_agenda.tex": "43898be4fb5bbffe68c1b1c1e2d2176549784079c8d3f36ee6508a209ec9dead",
+    "paper/supplements/survey_comparison_provenance.md": "649a91e7e8b61d40f634f6d784b46c6ff9f88fa84b4eddacc543ee8917d0b250"
+  },
+  "scientific_decisions_changed": 0,
+  "source_policy": "LOCAL_PDFS_ONLY; contextual CP019 is outside the selected corpus"
+}

@@ -1,0 +1,331 @@
+[
+  {
+    "section": "01_introduction.tex",
+    "line": 3,
+    "before": "Quantum-software engineering must establish what can be trusted about software that specifies, constructs, transforms, and executes quantum computations. Functional behavior, reliability, maintainability, and compatibility concern an identified product in its context~\\cite{Piattini2020Talavera,Serrano2022Components}. That context includes programs, circuit representations, compiler transformations, and simulators, as well as the interaction of classical control with quantum operations in hybrid systems~\\cite{Dwivedi2024,LC0061}. The range of targets makes quality assessment a question about a particular artifact and property rather than overall trust in a computation.",
+    "after": "Quantum-software engineering (QSE) must establish what can be trusted about software that specifies, constructs, transforms, and executes quantum computations. Functional behavior, reliability, maintainability, and compatibility concern an identified product in its context~\\cite{Piattini2020Talavera,Serrano2022Components}. That context includes programs, circuit representations, compiler transformations, and simulators, as well as the interaction of classical control with quantum operations in hybrid systems~\\cite{Dwivedi2024,LC0061}. The range of targets makes quality assessment a question about a particular artifact and property rather than overall trust in a computation.",
+    "reasons": [
+      "Expand QSE before its use in the unchanged related-surveys table."
+    ]
+  },
+  {
+    "section": "01_introduction.tex",
+    "line": 5,
+    "before": "The difficulty is both obtaining evidence and determining what it supports. Structural predicates inspect represented relationships, static analyses reason from program information, formal methods establish conclusions under semantics, and testing judges observations against an oracle or relation~\\cite{LC0034,LC0315,LC0020,LC0058}. Quantum measurement, state dependencies, noise, and transformations affect the information and premises available to these methods. Interpreting their contributions therefore requires connecting the assessment mechanism to the property and scope of its evidence.",
+    "after": "The difficulty is both obtaining evidence and determining what it supports. Structural predicates inspect represented relationships, static analyses reason from program information, formal methods establish conclusions under semantics, and testing judges observations against an oracle (expected result or decision rule) or relation~\\cite{LC0034,LC0315,LC0020,LC0058}. Quantum measurement, state dependencies, noise, and transformations affect the information and premises available to these methods. Interpreting their contributions therefore requires connecting the assessment mechanism to the property and scope of its evidence.",
+    "reasons": [
+      "Give the first oracle occurrence a compact gloss; retain the full definition and source-specific criteria in \u00a72.2."
+    ]
+  },
+  {
+    "section": "01_introduction.tex",
+    "line": 11,
+    "before": "Existing reviews establish complementary levels of context for this problem. De Stefano et al. map topics, contributions, technologies, and communities in quantum-software engineering~\\cite{LC0299}. Lifecycle- and NISQ-oriented reviews place assessment within development practices, tooling, quality assurance, and hardware constraints~\\cite{Dwivedi2024,LC0061}. These perspectives situate individual assessments within the software-engineering activity they serve.",
+    "after": "Existing reviews establish complementary levels of context for this problem. De Stefano et al. map topics, contributions, technologies, and communities in quantum-software engineering~\\cite{LC0299}. Reviews of the lifecycle and noisy intermediate-scale quantum (NISQ) computing place assessment within development practices, tooling, quality assurance, and hardware constraints~\\cite{Dwivedi2024,LC0061}. These perspectives situate individual assessments within the software-engineering activity they serve.",
+    "reasons": [
+      "Expand NISQ at first occurrence without changing the reviewed scope."
+    ]
+  },
+  {
+    "section": "01_introduction.tex",
+    "line": 13,
+    "before": "Within assessment, testing surveys organize coverage, assertions, mutation, relational testing, and formal validation~\\cite{LC0058,LC0252}. Andrews et al. connect specification to execution~\\cite{LC0058}, while fuzzing reviews focus on generator validity and oracles~\\cite{LC0060}. Dolcetti et al. distinguish semantic analysis from pattern-based linters and propose connections between them~\\cite{Dolcetti2026Static}. Their complementary scopes explain mechanisms together with the assumptions needed to interpret them.",
+    "after": "Within assessment, testing surveys organize test coverage, assertions, mutation, relational testing, and formal validation~\\cite{LC0058,LC0252}. Andrews et al. connect specification to execution~\\cite{LC0058}, while fuzzing reviews focus on generator validity and oracles~\\cite{LC0060}. Dolcetti et al. distinguish semantic analysis from pattern-based linters and propose connections between them~\\cite{Dolcetti2026Static}. Their complementary scopes explain mechanisms together with the assumptions needed to interpret them.",
+    "reasons": [
+      "Distinguish test coverage from corpus and classification coverage."
+    ]
+  },
+  {
+    "section": "01_introduction.tex",
+    "line": 19,
+    "before": "Quality and measurement research clarifies what those assessments seek to establish. Serrano et al. frame component/platform requirements and a preliminary appraisal using ISO/IEC 25010:2011~\\cite{Serrano2022Components}; Maci\\`a and Oriol map 19 requirements from 16 publications to ISO/IEC 25010:2023~\\cite{MaciaOriol2026Quality}. Measurement then raises a further question about operationalization: Hacaloglu et al. examine size across abstraction levels and purposes, with validation and industrial-use limitations~\\cite{Hacaloglu2026Size}, while circuit-metric research investigates understandability through bounded correlation and exploratory analysis~\\cite{CruzLemus2024QualityMetrics}. Attribute vocabularies, measure definitions, and empirical quality interpretations thus contribute distinct forms of support.",
+    "after": "Quality and measurement research clarifies what those assessments seek to establish. Serrano et al. frame component/platform requirements and a preliminary appraisal using ISO/IEC 25010:2011~\\cite{Serrano2022Components}; Maci\\`a and Oriol map 19 requirements from 16 publications to ISO/IEC 25010:2023~\\cite{MaciaOriol2026Quality}. Measurement then raises a further question about turning quality concerns into measures: Hacaloglu et al. examine size across abstraction levels and purposes, with validation and industrial-use limitations~\\cite{Hacaloglu2026Size}, while circuit-metric research investigates understandability through bounded correlation and exploratory analysis~\\cite{CruzLemus2024QualityMetrics}. Attribute vocabularies, measure definitions, and empirical quality interpretations thus contribute distinct forms of support.",
+    "reasons": [
+      "Remove an early use of operationalization in the measurement sense; reserve its taxonomic explanation for condition-to-check work."
+    ]
+  },
+  {
+    "section": "01_introduction.tex",
+    "line": 25,
+    "before": "These accounts motivate a source-traceable comparison of the evidence behind particular assessment conclusions~\\cite{PaltenghiPradel2024Survey,LC0161}. Our taxonomy organizes the findings for that comparison. Cross-RQ contrasts then distinguish QASMInfer's transformation, simulation, and inference-operation guarantees, Twist's conservative rejection and conditional guarantees, and structural-condition expressibility from implemented or evaluated checks~\\cite{LC0034,LC0315,LC0110}. The resulting contribution is an explicit account of the support and open obligations of those claims, building on the connections already established in the literature.",
+    "after": "These accounts motivate a source-traceable comparison of the evidence behind particular assessment conclusions~\\cite{PaltenghiPradel2024Survey,LC0161}. Our taxonomy organizes the findings for that comparison. Contrasts across the research questions (RQs) then distinguish QASMInfer's transformation, simulation, and inference-operation guarantees, Twist's conservative rejection and conditional guarantees, and structural-condition expressibility from implemented or evaluated checks~\\cite{LC0034,LC0315,LC0110}. The resulting contribution is an explicit account of the support and open obligations of those claims, building on the connections already established in the literature.",
+    "reasons": [
+      "Expand RQ before the cross-RQ shorthand, without changing any of the five questions."
+    ]
+  },
+  {
+    "section": "01_introduction.tex",
+    "line": 37,
+    "before": "\\item \\textbf{Quality problems and their supporting evidence.} We organize affected artifacts, manifestations, and evidence provenance, distinguishing encountered problems, diagnostic indicators, and constructed faults.",
+    "after": "\\item \\textbf{Quality problems and their supporting evidence.} We organize affected artifacts, manifestations, and evidence provenance---how reported support was obtained---distinguishing encountered problems, diagnostic indicators, and constructed faults.",
+    "reasons": [
+      "Gloss provenance when first introduced; this describes support, not defect causation."
+    ]
+  },
+  {
+    "section": "02_background.tex",
+    "line": 9,
+    "before": "The target artifact alone does not determine what an assessment can establish, because analysis proceeds through a representation that makes selected information available. We therefore distinguish the \\emph{artifact concerned} from the \\emph{representation used to describe or analyze it}. A model selects entities and relationships at an abstraction level; an intermediate representation (IR) supports analysis or transformation between descriptions. Their relevance to quality depends on what they expose: graph-based models make gates, operands, and control relationships explicit~\\cite{LC0034,LC0040}, QSSA exposes operation and resource dependencies through an SSA-based IR~\\cite{LC0222}, and Twist supplies annotations and semantic judgments about purity~\\cite{LC0315}. A represented circuit may consequently support a well-formedness check while its computational behavior requires different information. The assessment question, rather than the representation name, determines which information is needed.",
+    "after": "The target artifact alone does not determine what an assessment can establish, because analysis proceeds through a representation that makes selected information available. We therefore distinguish the \\emph{artifact concerned} from the \\emph{representation used to describe or analyze it}. A model selects entities and relationships at an abstraction level; an intermediate representation (IR) supports analysis or transformation between descriptions. Their relevance to quality depends on what they expose: graph-based models make gates, operands, and control relationships explicit~\\cite{LC0034,LC0040}, QSSA exposes operation and resource dependencies through a static single-assignment (SSA) IR~\\cite{LC0222}, and Twist supplies annotations and semantic judgments about purity~\\cite{LC0315}. A represented circuit may consequently support a well-formedness check while its computational behavior requires different information. The assessment question, rather than the representation name, determines which information is needed.",
+    "reasons": [
+      "Expand SSA at first occurrence; the later use is not its first occurrence as the audit correctly notes."
+    ]
+  },
+  {
+    "section": "02_background.tex",
+    "line": 21,
+    "before": "Measurement offers another route from a quality concern to assessable information. A \\emph{metric} specifies a measurement or derived indicator whose meaning depends on the entity, counting rules, units or scale, and context. Size, gate count, depth, and coverage thus measure particular aspects rather than quality as a whole. The further interpretation needs support: Sicilia et al. question transfer of classical complexity--defect associations~\\cite{Sicilia2022Measurement}, and Hacaloglu et al. distinguish size measures across abstraction levels and purposes~\\cite{Hacaloglu2026Size}. A task-based understandability study addresses a quality interpretation differently from structural counting alone~\\cite{CruzLemus2024QualityMetrics}. The distinction is between defining a measure and substantiating what its value means for the intended property.",
+    "after": "Measurement offers another route from a quality concern to assessable information. A \\emph{metric} specifies a measurement or derived indicator whose meaning depends on the entity, counting rules, units or scale, and context. Size, gate count, depth, and test coverage thus measure particular aspects rather than quality as a whole. The further interpretation needs support: Sicilia et al. question transfer of classical complexity--defect associations~\\cite{Sicilia2022Measurement}, and Hacaloglu et al. distinguish size measures across abstraction levels and purposes~\\cite{Hacaloglu2026Size}. A task-based understandability study addresses a quality interpretation differently from structural counting alone~\\cite{CruzLemus2024QualityMetrics}. The distinction is between defining a measure and substantiating what its value means for the intended property.",
+    "reasons": [
+      "Qualify the measurement sense of coverage."
+    ]
+  },
+  {
+    "section": "02_background.tex",
+    "line": 23,
+    "before": "Criteria and metrics still need a way to produce a judgment. The \\emph{technique} provides that mechanism, while the \\emph{evidence} comprises the observations or argument supporting its conclusion. In testing, generation supplies subjects or inputs and an oracle supplies an expected result, relation, or acceptance rule~\\cite{LC0060,LC0058}. A proof instead justifies a statement under specified semantics and premises, without requiring a numerical metric or sampled execution. Assessing the implementation, trusted components, or practical usefulness can introduce further obligations beyond that modeled statement.",
+    "after": "We use \\emph{assessment} broadly for testing, analysis, and formal reasoning about quality properties, retaining sources' verification, validation, and checking terminology. A \\emph{technique} supplies the mechanism; \\emph{evidence} comprises observations or arguments supporting an assessment conclusion. For this synthesis, available evidence consists of published accounts recorded with source locators; comparing reports implies neither independent replication nor proof checking. In testing, generation supplies subjects or inputs and an oracle supplies an expected result, relation, or acceptance rule~\\cite{LC0060,LC0058}. A proof instead justifies a statement under specified semantics and premises, without requiring a numerical metric or sampled execution. Assessing the implementation, trusted components, or practical usefulness can introduce further obligations beyond that modeled statement.",
+    "reasons": [
+      "Distinguish evidence supporting an assessment from the documented material inspected by the survey; declare the umbrella sense of assessment without adding normative categories."
+    ]
+  },
+  {
+    "section": "02_background.tex",
+    "line": 33,
+    "before": "These constraints make oracle selection a question of specification as well as access. An output distribution, state relation, structural condition, and algorithm-level requirement ask different questions. Differential and metamorphic approaches obtain comparisons from implementations or related executions~\\cite{LC0214,LC0175}, whose references and relations supply their premises. Compilation adds a source-to-target dependency: interpreting a downstream result requires identifying the artifact and property preserved under the relevant execution semantics~\\cite{LC0058,LC0110}. This connects the observation problem back to representation and correspondence.",
+    "after": "These constraints make oracle selection a question of specification as well as access. An output distribution, state relation, structural condition, and algorithm-level requirement ask different questions. Differential approaches compare implementations; metamorphic testing judges a transformed follow-up test through an expected relation to the original test~\\cite{LC0214,LC0175}. Each retains its reference or relation and premises. Compilation adds a source-to-target dependency: interpreting a downstream result requires identifying the artifact and property preserved under the relevant execution semantics~\\cite{LC0058,LC0110}. This connects the observation problem back to representation and correspondence.",
+    "reasons": [
+      "Explain source/follow-up tests in the first metamorphic-testing explanation, retaining source-specific premises."
+    ]
+  },
+  {
+    "section": "02_background.tex",
+    "line": 37,
+    "before": "Together, these distinctions delimit an \\emph{assessment claim}: what is supported about an artifact and property under specified conditions. Its \\emph{verdict} is the supporting outcome. \\emph{Expressibility} asks whether represented entities, relationships, or semantics permit a condition; \\emph{assessability} asks whether a mechanism can evaluate it with the required information and premises. A particular verdict needs observations, an executed procedure, or a justified argument; \\emph{preservation} adds support across an identified transformation. These are separate obligations, not a fixed sequence: expressibility can precede a checker, and local judgment can leave preservation open.",
+    "after": "Together, these distinctions delimit an \\emph{assessment claim}: what is supported about an artifact and property under specified conditions. A \\emph{verdict} is the assessment decision under a criterion; the claim states its artifact, property, and conditions. \\emph{Expressibility} asks whether represented entities, relationships, or semantics permit a condition; \\emph{assessability} asks whether a mechanism can evaluate it with the required information and premises. A particular verdict needs observations, an executed procedure, or a justified argument; \\emph{preservation} adds support across an identified transformation. These are separate obligations, not a fixed sequence: expressibility can precede a checker, and local judgment can leave preservation open.",
+    "reasons": [
+      "Separate the decision from the proposition it supports instead of defining verdict merely as supporting outcome."
+    ]
+  },
+  {
+    "section": "02_background.tex",
+    "line": 39,
+    "before": "Evidence strength is meaningful relative to that claim. Defect reports, indicators, constructed violations, benchmarks, and proofs address different questions: rule conformance concerns a condition, whereas encountered-fault detection requires relevant fault evidence. Statistical nonrejection retains the test's scope, and formal conclusions retain their semantic and implementation boundaries. This also explains why reported absence, insufficient reporting, and an unresolved judgment must remain distinct in the methodology and taxonomy: each supports a different interpretation.",
+    "after": "Evidence strength is meaningful relative to that claim. Defect reports, indicators, constructed violations, benchmarks, and proofs address different questions: rule conformance concerns a condition, whereas encountered-fault detection requires relevant fault evidence. For example, statistical nonrejection is a test verdict, not a claim of global correctness; formal conclusions retain their semantic and implementation boundaries. This also explains why reported absence, insufficient reporting, and an unresolved judgment must remain distinct in the methodology and taxonomy: each supports a different interpretation.",
+    "reasons": [
+      "Supply the requested minimal decision/claim example without inventing an observed p-value, verdict, or new experiment."
+    ]
+  },
+  {
+    "section": "03_methodology.tex",
+    "line": 17,
+    "before": "Figure~\\ref{fig:selection} summarizes the identification and selection process. We conducted three complementary thematic search strategies, designated S1--S3, in Scopus and Web of Science on September 30, 2026. Each addressed a different aspect of quantum software engineering through database-specific queries. S1 combined quantum-software and programming terms with faults, testing, static analysis, and validation; S2 addressed modeling, model-driven engineering, metamodels, domain-specific languages, and UML; and S3 targeted constraints, invariants, and structural or model-level validation within a software-engineering or modeling context. The queries used Scopus's \\texttt{TITLE-ABS-KEY} and Web of Science's \\texttt{TS} search fields. The eight complete database-specific queries for S1--S4, together with their recorded execution dates, are provided in the supplement under \\emph{Verbatim query strings} and preserved in the companion repository.",
+    "after": "Figure~\\ref{fig:selection} summarizes the identification and selection process. We conducted three complementary thematic search strategies, designated S1--S3, in Scopus and Web of Science on September 30, 2026. Each addressed a different aspect of quantum software engineering through database-specific queries. S1 combined quantum-software and programming terms with faults, testing, static analysis, and validation; S2 addressed modeling, model-driven engineering, metamodels, domain-specific languages, and the Unified Modeling Language (UML); and S3 targeted constraints, invariants, and structural or model-level validation within a software-engineering or modeling context. The queries used Scopus's \\texttt{TITLE-ABS-KEY} and Web of Science's \\texttt{TS} search fields. The eight complete database-specific queries for S1--S4, together with their recorded execution dates, are provided in the supplement under \\emph{Verbatim query strings} and preserved in the companion repository.",
+    "reasons": [
+      "Expand the technical abbreviation in the query-description prose, leaving all verbatim queries untouched."
+    ]
+  },
+  {
+    "section": "03_methodology.tex",
+    "line": 19,
+    "before": "The primary searches returned 508 database entries, representing 320 unique candidates after removal of 188 duplicates. A coverage check against 33 known references found that the primary searches recovered 14, providing the context for a fourth, supplementary strategy (S4) on October 1, 2026. S4 expanded vocabulary to bug-fix patterns, smells, feature and variability models, modeling strategies, and model-level, structural, or configuration constraints. Its 41 entries represented 26 unique publications after 15 duplicates were removed; three overlapped the primary set, leaving 23 new candidates. Four more known references were recovered. The resulting 18/33 recovery characterizes that comparison set rather than search completeness; S4 expanded database queries rather than performing citation snowballing.",
+    "after": "The primary searches returned 508 database entries, representing 320 unique candidates after removal of 188 duplicates. A search-coverage check against 33 known references found that the primary searches recovered 14, providing the context for a fourth, supplementary strategy (S4) on October 1, 2026. S4 expanded vocabulary to bug-fix patterns, smells, feature and variability models, modeling strategies, and model-level, structural, or configuration constraints. Its 41 entries represented 26 unique publications after 15 duplicates were removed; three overlapped the primary set, leaving 23 new candidates. Four more known references were recovered. The resulting 18/33 recovery characterizes that comparison set rather than search completeness; S4 expanded database queries rather than performing citation snowballing.",
+    "reasons": [
+      "Qualify bibliographic control recovery, rather than test or classification coverage."
+    ]
+  },
+  {
+    "section": "03_methodology.tex",
+    "line": 21,
+    "before": "The 508 primary and 41 supplementary search results therefore yielded 549 database entries and 343 unique candidate publications. Deduplication used normalized DOI or database accession identity, or an exact normalized title with compatible year and first-author information. Ambiguous identities were not merged automatically. The PRISMA 2020 correspondence concerns retrospective reporting~\\cite{Page2021PRISMA}. The protocol specified no publication-year restriction; the supplement documents the limits of the retained interface settings and execution-time information.",
+    "after": "The 508 primary and 41 supplementary search results therefore yielded 549 database entries and 343 unique candidate publications. Deduplication used normalized digital object identifier (DOI) or database accession identity, or an exact normalized title with compatible year and first-author information. Ambiguous identities were not merged automatically. The PRISMA 2020 (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) correspondence concerns retrospective reporting~\\cite{Page2021PRISMA}. The protocol specified no publication-year restriction; the supplement documents the limits of the retained interface settings and execution-time information.",
+    "reasons": [
+      "Expand DOI without changing the deduplication rule.",
+      "Expand the reporting-guideline acronym while keeping the explicit retrospective scope; no unexecuted systematic-review procedure is implied."
+    ]
+  },
+  {
+    "section": "03_methodology.tex",
+    "line": 31,
+    "before": "A subsequent targeted coverage assessment identified seven additional eligible primary publications, documented separately in the supplement under \\emph{Complementary source evidence and coverage sensitivity}. It was not an exhaustive rerun of S1--S4. The historical 243-publication selection and summaries remain unchanged.",
+    "after": "A subsequent targeted corpus-coverage assessment identified seven additional eligible primary publications, documented separately in the supplement under \\emph{Complementary source evidence and coverage sensitivity}. It was not an exhaustive rerun of S1--S4. The historical 243-publication selection and summaries remain unchanged.",
+    "reasons": [
+      "Qualify the targeted complementary assessment without changing the supplement heading or its nonexhaustive scope."
+    ]
+  },
+  {
+    "section": "03_methodology.tex",
+    "line": 69,
+    "before": "The final full-text screening round is dated October 9, 2026. One record remained uncertain because none of the original exclusion reasons covered its documented lack of a substantive contribution to the survey topics. On November 5, an additional exclusion reason was documented and applied to that record using the existing evidence, without another full-text assessment. This resolved the pending case without changing the 243 selected publications. Effective accounting comprises ten scientific exclusions and 243 selected publications among the 253 assessed, alongside the same three retrieval or identity exceptions. Figure~\\ref{fig:selection} summarizes these selection outcomes. Coverage of the extracted evidence is reported in Supplementary Table~S8.",
+    "after": "The final full-text screening round is dated October 9, 2026. One record remained uncertain because none of the original exclusion reasons covered its documented lack of a substantive contribution to the survey topics. On November 5, an additional exclusion reason was documented and applied to that record using the existing evidence, without another full-text assessment. This resolved the pending case without changing the 243 selected publications. Effective accounting comprises ten scientific exclusions and 243 selected publications among the 253 assessed, alongside the same three retrieval or identity exceptions. Figure~\\ref{fig:selection} summarizes these selection outcomes. Classification coverage of the extracted evidence is reported in Supplementary Table~S8.",
+    "reasons": [
+      "Distinguish classification completion from search retrieval."
+    ]
+  },
+  {
+    "section": "03_methodology.tex",
+    "line": 72,
+    "before": "A reconciled 20-publication pilot informed extraction and coding. To retain the basis for each classification, we recorded supporting passages and locators (pages, sections, tables, and figures) for problems, methods, representations, conditions, and potential model-level checks. Distinguishing not reported, not applicable, and unclear information preserved different evidence states. Automated drafts and candidate classifications received the researcher oversight described in Section~3.5.",
+    "after": "A reconciled 20-publication pilot informed extraction and coding. To retain the basis for each classification, we recorded what publications report, with supporting passages and locators (pages, sections, tables, and figures) for problems, methods, representations, conditions, and potential model-level checks. Distinguishing not reported, not applicable, and unclear information preserved different evidence states. Automated drafts and candidate classifications assisted by artificial intelligence (AI) received the researcher oversight described in Section~3.5.",
+    "reasons": [
+      "State explicitly that extraction records reported evidence, rather than independent verification.",
+      "Expand AI before its immutable \u00a73.5 heading; retain all protected wording and actual oversight procedures."
+    ]
+  },
+  {
+    "section": "03_methodology.tex",
+    "line": 74,
+    "before": "Findings were organized under Section~\\ref{sec:taxonomic-framework}'s categories. Publications could inform multiple questions and categories; frequencies describe overlapping themes, not disjoint study groups. The historical selection contains 243 publications. Two conference publications repeat the same MorphQ++ evidence; both remain selected, but that evidence is counted once, represented by the ASEW publication~\\cite{LC0173}. This consolidation applies only to that pair and assumes no broader statistical independence. The supplement details classification and quantitative summaries: Table~S8 covers counting units and classification coverage; Table~S10 describes publication composition.",
+    "after": "Findings were organized under Section~\\ref{sec:taxonomic-framework}'s categories. An extracted item is a source-located finding or mechanism. An item--axis scope is a classification opportunity; a membership is an approved positive assignment to an exact category and version. Category frequencies count distinct evidence groups and overlap across questions. The historical selection contains 243 publications. Two conference publications repeat the same MorphQ++ evidence; both remain selected, but that evidence forms one group, represented by the Automated Software Engineering Workshops (ASEW) publication~\\cite{LC0173}. This consolidation applies only to that pair and assumes no broader statistical independence. The supplement details classification and quantitative summaries: Table~S8 covers counting units and classification coverage; Table~S10 describes publication composition.",
+    "reasons": [
+      "Use the canonical item/scope/positive-membership definitions from S8 notes and the curated data dictionary, not a new taxonomic definition.",
+      "Connect the frequency unit to the existing restricted MorphQ++ consolidation, without adding independence or transferring memberships.",
+      "Expand the venue abbreviation from the existing LC0173 metadata without bibliographic changes."
+    ]
+  },
+  {
+    "section": "03_methodology.tex",
+    "line": 89,
+    "before": "The reproducibility scope follows the synthesis units: source findings support documented observations, conceptual comparisons relate their obligations, and proposals identify subsequent evaluation questions. Counts describe the curated evidence rather than defect prevalence or comparative effectiveness. Section~\\ref{sec:threats} develops the resulting coverage, classification, and interpretation limits.",
+    "after": "The reproducibility scope follows the synthesis units: source findings support documented observations, conceptual comparisons relate their obligations, and proposals identify subsequent evaluation questions. Counts describe the curated evidence rather than defect prevalence or comparative effectiveness. Section~\\ref{sec:threats} develops the resulting corpus-coverage, classification, and interpretation limits.",
+    "reasons": [
+      "Qualify the remaining methodological coverage reference."
+    ]
+  },
+  {
+    "section": "04_taxonomies.tex",
+    "line": 18,
+    "before": "Within RQ1, five axes capture different aspects of a reported problem. \\emph{Phenomenon family} identifies the quality condition described in a source, while \\emph{affected artifact} locates the software object involved and \\emph{manifestation} records the reported outcome. \\emph{Evidence nature} distinguishes observed, repository-reported, constructed, and other forms of support. The more restricted \\emph{origin} axis records affirmative evidence of deliberately constructed faults or mutations. These distinctions prevent a reported manifestation from being treated as an explanation of root cause; equally, the absence of a positive origin assignment does not establish that a defect arose accidentally.",
+    "after": "Within RQ1, five axes capture different aspects of a reported problem. \\emph{Phenomenon family} identifies the quality condition described in a source, while \\emph{affected artifact} locates the software object involved and \\emph{manifestation} records the reported outcome. \\emph{Evidence nature} distinguishes observed, repository-reported, constructed, and other forms of support, without automatically ranking reliability. The more restricted \\emph{origin} axis records affirmative evidence of deliberately constructed faults or mutations. These distinctions prevent a reported manifestation from being treated as an explanation of root cause; equally, the absence of a positive origin assignment does not establish that a defect arose accidentally.",
+    "reasons": [
+      "Clarify that evidence nature/provenance is not an ordinal validity ranking; retain the separate origin axis and causal reservations."
+    ]
+  },
+  {
+    "section": "04_taxonomies.tex",
+    "line": 22,
+    "before": "RQ3 separates \\emph{representation family}, which describes an abstraction such as a metamodel, language, semantic abstraction, or architecture representation, from \\emph{representation role}, which describes its use in reasoning, transformation, testing, configuration, execution, or internal implementation. A graph used as analysis machinery, for example, is not necessarily a new modeling language. RQ4 makes a related distinction among \\emph{condition content}, \\emph{formal role}, and \\emph{reported checkability}. Structural organization, semantic preservation, and statistical acceptance express different condition contents; identifying a condition as an assertion does not itself show that a checking mechanism was reported. Reported checkability describes the checking information provided by the reviewed source; it does not establish whether a condition is checkable in principle.",
+    "after": "RQ3 separates \\emph{representation family}, which describes an abstraction such as a metamodel, language, semantic abstraction, or architecture representation, from \\emph{representation role}, which describes its use in reasoning, transformation, testing, configuration, execution, or internal implementation. A graph used as analysis machinery, for example, is not necessarily a new modeling language. RQ4 makes a related distinction among \\emph{condition content}, \\emph{formal role}, and \\emph{reported checkability}. Structural organization, semantic preservation, and statistical acceptance express different condition contents; identifying a condition as an assertion does not itself show that a checking mechanism was reported. Reported checkability records the source's checking information, not independent checker execution or correctness assessment, nor checkability in principle.",
+    "reasons": [
+      "Relate the source-reported checkability classification to assessability without claiming the survey verified an implementation."
+    ]
+  },
+  {
+    "section": "04_taxonomies.tex",
+    "line": 24,
+    "before": "RQ1--RQ4 primarily organize reported findings, while RQ5 also develops candidate checks for future evaluation. The taxonomy calls this dimension \\emph{model-level operationalization}: identifying the information and assessment needed to turn a condition into a check. Its axes distinguish \\emph{required information}, \\emph{candidate provenance}, and \\emph{pairing provenance}. Candidate provenance identifies whether a condition or scenario comes from a source or the survey authors; pairing provenance records the distinction between a source-explicit rule and an author-proposed mutation or benchmark scenario within a candidate. These provenance classifications are distinct from the proposed associations, which remain unresolved. Proposed links between representations and checks describe research opportunities, not implemented and independently evaluated tools.",
+    "after": "RQ1--RQ4 primarily organize reported findings, while RQ5 also develops candidate checks for future evaluation. The taxonomy calls this dimension \\emph{model-level operationalization}: identifying the information and assessment needed to turn a stated condition into an evaluable check. Its axes distinguish \\emph{required information}, \\emph{candidate provenance}, and \\emph{pairing provenance}. Candidate provenance identifies whether a condition or scenario comes from a source or the survey authors; pairing provenance records the distinction between a source-explicit rule and an author-proposed mutation or benchmark scenario within a candidate. These provenance classifications are distinct from the proposed associations, which remain unresolved. Proposed links between representations and checks describe research opportunities, not implemented and independently evaluated tools.",
+    "reasons": [
+      "Clarify operationalization while preserving the existing definition, candidate status, and lack of new implementation."
+    ]
+  },
+  {
+    "section": "04_taxonomies.tex",
+    "line": 34,
+    "before": "\\subsection{Classification and evidence coverage}",
+    "after": "\\subsection{Classification coverage and counting units}",
+    "reasons": [
+      "Make the heading name both the completion construct and the units actually explained; label and section structure remain unchanged."
+    ]
+  },
+  {
+    "section": "04_taxonomies.tex",
+    "line": 37,
+    "before": "Coverage must be read with the same care as category support. Nonreporting leaves information unavailable, a decision not to assign a category records a resolved classification, and a pending decision remains unresolved. Treating them as negative findings would conflate these states. Source conditions also remain distinct from survey-proposed checks or scenarios requiring evaluation. Supplementary Table~S8 records the coverage and technical distinctions needed to interpret the frequencies.",
+    "after": "Classification coverage must be read with the same care as category support. Nonreporting leaves information unavailable, a decision not to assign a category records a resolved classification, and a pending decision remains unresolved. Treating them as negative findings would conflate these states. Source conditions also remain distinct from survey-proposed checks or scenarios requiring evaluation. Supplementary Table~S8 records the coverage and technical distinctions needed to interpret the frequencies.",
+    "reasons": [
+      "Qualify classification completeness at its interpretation point."
+    ]
+  },
+  {
+    "section": "05_results.tex",
+    "line": 3,
+    "before": "The five research questions follow an assessment from the reported problem to the mechanisms, representations, and conditions used to examine it, then to opportunities for model-level checking. Table~\\ref{tab:rq-synthesis} summarizes the findings; the supplement provides category frequencies and coverage. Within each question, source-specific contrasts explain how the evidence supports the reported conclusions.",
+    "after": "The five research questions follow an assessment from the reported problem to the mechanisms, representations, and conditions used to examine it, then to opportunities for model-level checking. Table~\\ref{tab:rq-synthesis} summarizes the findings; the supplement provides category frequencies and classification coverage. Within each question, source-specific contrasts explain how the evidence supports the reported conclusions.",
+    "reasons": [
+      "Qualify the supplement coverage pointer."
+    ]
+  },
+  {
+    "section": "05_results.tex",
+    "line": 14,
+    "before": "The evidential basis determines which engineering question a report can answer. Indicators characterize selected properties, while repository reports and observed failures document source-scoped problems. Constructed variants instead supply controlled subjects: mutation operators define alterations and injected faults instantiate them. Detection on those subjects supports that evaluation, while sensitivity to encountered defects needs separately justified cases~\\cite{LC0077,LC0219,LC0226}. Distinct reference judgments are consequently needed for diagnostics, output discrepancies, and operational failures, whose manifestations alone do not explain causation.",
+    "after": "The evidential basis determines which engineering question a report can answer. Indicators characterize selected properties, while repository reports and observed failures document source-scoped problems. Constructed variants instead supply controlled subjects: mutation operators define alterations and injected faults instantiate them. Detection on those subjects supports that evaluation, while sensitivity to encountered defects needs separately justified cases~\\cite{LC0077,LC0219,LC0226}. Distinct reference judgments---expected decisions justified independently of the evaluated mechanism---are consequently needed for diagnostics, output discrepancies, and operational failures, whose manifestations alone do not explain causation.",
+    "reasons": [
+      "Gloss the first reference-judgment occurrence; do not imply that every study supplies such independent references."
+    ]
+  },
+  {
+    "section": "05_results.tex",
+    "line": 27,
+    "before": "Repository and indicator studies illustrate why that separation matters. Luo et al. document repository/forum-supported fixes involving API misuse and outdated clients~\\cite{LC0025}, while Paltenghi and Pradel investigate platform-repository bugs~\\cite{LC0079}. QASMInfer's stack defects, including incorrect commutation analysis and lost classical conditionals, further locate problems in transformation and execution support~\\cite{LC0110}. These accounts substantiate particular defects or repair contexts under their study designs, rather than corpus-wide causal origins. Openja et al. assess code-quality indicators~\\cite{LC0291}; their contribution characterizes selected properties and should be interpreted differently from an independently observed execution failure.",
+    "after": "Repository and indicator studies illustrate why that separation matters. Luo et al. document repository/forum-supported fixes involving application programming interface (API) misuse and outdated clients~\\cite{LC0025}, while Paltenghi and Pradel investigate platform-repository bugs~\\cite{LC0079}. QASMInfer's stack defects, including incorrect commutation analysis and lost classical conditionals, further locate problems in transformation and execution support~\\cite{LC0110}. These accounts substantiate particular defects or repair contexts under their study designs, rather than corpus-wide causal origins. Openja et al. assess code-quality indicators~\\cite{LC0291}; their contribution characterizes selected properties and should be interpreted differently from an independently observed execution failure.",
+    "reasons": [
+      "Expand API at first use while preserving the reported fix context."
+    ]
+  },
+  {
+    "section": "05_results.tex",
+    "line": 30,
+    "before": "The difference persists within framework-related quality evidence. A QML framework study documents a corrected PennyLane wire-count condition~\\cite{LC0046}, providing a particular repair context. \\emph{The Smelly Eight} instead measures quantum-specific smells and separates observed smells from categories defined but absent in its evaluated programs~\\cite{LC0333}. The contrast distinguishes repairing a defect, defining an indicator, and observing that indicator in a sample. Only the corresponding source evidence supports each judgment.",
+    "after": "The difference persists within framework-related quality evidence. A quantum machine learning (QML) framework study documents a corrected PennyLane wire-count condition~\\cite{LC0046}, providing a particular repair context. \\emph{The Smelly Eight} instead measures quantum-specific smells and separates observed smells from categories defined but absent in its evaluated programs~\\cite{LC0333}. The contrast distinguishes repairing a defect, defining an indicator, and observing that indicator in a sample. Only the corresponding source evidence supports each judgment.",
+    "reasons": [
+      "Expand QML at first use."
+    ]
+  },
+  {
+    "section": "05_results.tex",
+    "line": 43,
+    "before": "A testing workflow needs both a subject and a basis for judging it. Generation constructs or selects subjects; an oracle or relation interprets their outcomes. Static analysis and formal reasoning obtain support from program information and premises, with hybrid workflows combining functions. This functional distinction also locates coverage: it records what was exercised, while a correctness judgment additionally needs a specification or acceptance criterion.",
+    "after": "A testing workflow needs both a subject and a basis for judging it. Generation constructs or selects subjects; an oracle or relation interprets their outcomes. Static analysis and formal reasoning obtain support from program information and premises, with hybrid workflows combining functions. This functional distinction also locates test coverage: it records what was exercised, while a correctness judgment additionally needs a specification or acceptance criterion.",
+    "reasons": [
+      "Name the testing construct explicitly."
+    ]
+  },
+  {
+    "section": "05_results.tex",
+    "line": 55,
+    "before": "The source of a verdict further separates mechanisms. Lochau and Schaefer derive model-based test obligations from probabilistic transition systems, distinguishing controllable and observable behavior~\\cite{LC0164}. Feng and Li establish a logical relation between quantum abstract interpretation and Hoare and incorrectness logics under assertion-domain assumptions~\\cite{LC0020}. Where the former specifies testing obligations and the latter a deductive result, empirical evaluations can investigate the conditions of testing itself: MorphQ++ revisits metamorphic relations on a newer platform~\\cite{LC0173}, and Mendiluze Usandizaga et al. relate circuit and mutation characteristics to mutant survival~\\cite{LC0226}. Their outcomes answer trace-based, logical, version-dependent, and constructed-fault questions, respectively. Other records distinguish generation and property-based assessment~\\cite{LC0294,LC0208}, coverage and hardware-sensitive analysis~\\cite{LC0125,LC0272}, and hybrid reasoning or cross-platform comparison~\\cite{LC0136,LC0090}. These distinctions explain why reported outcomes need their target properties and observations before any effectiveness comparison.",
+    "after": "The source of a verdict further separates mechanisms. Lochau and Schaefer derive model-based test obligations from probabilistic transition systems, distinguishing controllable and observable behavior~\\cite{LC0164}. Feng and Li establish a logical relation between quantum abstract interpretation and Hoare and incorrectness logics under assertion-domain assumptions~\\cite{LC0020}. Where the former specifies testing obligations and the latter a deductive result, empirical evaluations can investigate the conditions of testing itself: MorphQ++ revisits metamorphic relations on a newer platform~\\cite{LC0173}, and Mendiluze Usandizaga et al. relate circuit and mutation characteristics to mutant survival, meaning that the applied tests did not detect a mutant~\\cite{LC0226}. Their outcomes answer trace-based, logical, version-dependent, and constructed-fault questions, respectively. Other records distinguish generation and property-based assessment~\\cite{LC0294,LC0208}, test coverage and hardware-sensitive analysis~\\cite{LC0125,LC0272}, and hybrid reasoning or cross-platform comparison~\\cite{LC0136,LC0090}. These distinctions explain why reported outcomes need their target properties and observations before any effectiveness comparison.",
+    "reasons": [
+      "Explain survival at first mention without inferring encountered-defect sensitivity or changing the cited finding.",
+      "Qualify the measurement construct while retaining both cited examples."
+    ]
+  },
+  {
+    "section": "05_results.tex",
+    "line": 68,
+    "before": "Purpose is another distinction within the technique categories. QChecker inspects ASTs with pattern detectors and identifies output-error cases outside its scope~\\cite{LC0212}. Proq uses measurement to evaluate projection predicates, with continuation or abort defined by assertion semantics~\\cite{LC0207}. D-Wave trace-based reverse engineering uses execution information for comprehension and maintainability~\\cite{LC0103}. The contrast shows why execution-based analysis need not test functional correctness: these methods support implementation analysis, runtime assertion decisions, and maintenance, respectively~\\cite{LC0212,LC0207,LC0103}.",
+    "after": "Purpose is another distinction within the technique categories. QChecker inspects abstract syntax trees (ASTs) with pattern detectors and identifies output-error cases outside its scope~\\cite{LC0212}. Proq uses measurement to evaluate projection predicates, with continuation or abort defined by assertion semantics~\\cite{LC0207}. D-Wave trace-based reverse engineering uses execution information for comprehension and maintainability~\\cite{LC0103}. The contrast shows why execution-based analysis need not test functional correctness: these methods support implementation analysis, runtime assertion decisions, and maintenance, respectively~\\cite{LC0212,LC0207,LC0103}.",
+    "reasons": [
+      "Expand ASTs at first use; keep the original scope restriction."
+    ]
+  },
+  {
+    "section": "05_results.tex",
+    "line": 92,
+    "before": "Compiler and design approaches further separate expression from preservation. QSSA uses SSA form and def--use analysis for no-cloning checks~\\cite{LC0222}. QuanUML introduces quantum-oriented design constructs~\\cite{LC0257}, while M2QCode generates multiple target languages~\\cite{LC0157}. A checked IR invariant, a design vocabulary, and generated code establish different things; behavioral preservation needs a justified transformation relation. Feng and Li address another obligation through abstract assertion domains relating quantum abstract interpretation to Hoare and incorrectness logics~\\cite{LC0020}. Gate models, UML representations, eDSL abstractions, and effect-typing accounts likewise contribute different information and proof obligations~\\cite{LC0037,LC0096,LC0094,LC0083}. They expand the available representations rather than form an interchangeable validation layer.",
+    "after": "Compiler and design approaches further separate expression from preservation. QSSA uses SSA form and def--use analysis for no-cloning checks~\\cite{LC0222}. QuanUML introduces quantum-oriented design constructs~\\cite{LC0257}, while M2QCode generates multiple target languages~\\cite{LC0157}. A checked IR invariant, a design vocabulary, and generated code establish different things; behavioral preservation needs a justified transformation relation. Feng and Li address another obligation through abstract assertion domains relating quantum abstract interpretation to Hoare and incorrectness logics~\\cite{LC0020}. Gate models, UML representations, embedded domain-specific language (eDSL) abstractions, and effect-typing accounts likewise contribute different information and proof obligations~\\cite{LC0037,LC0096,LC0094,LC0083}. They expand the available representations rather than form an interchangeable validation layer.",
+    "reasons": [
+      "Expand eDSL at first use."
+    ]
+  },
+  {
+    "section": "07_discussion.tex",
+    "line": 26,
+    "before": "\\subsection{Evidence Quality and Comparability}",
+    "after": "\\subsection{Comparability and Support for Assessment Claims}",
+    "reasons": [
+      "Remove a heading that could suggest formal primary-study quality scoring, which the unchanged \u00a78 explicitly excludes."
+    ]
+  },
+  {
+    "section": "06_cross_rq_synthesis.tex",
+    "line": 57,
+    "before": "The same reasoning applies to the observation itself. Figure~\\ref{fig:ideal-state-circuits} illustrates the established distinction between distribution agreement and state equivalence~\\cite{PaltenghiPradel2024Survey}. From input $|00\\rangle$, A and C have identical computational-basis distributions but orthogonal states: $P_A=P_C$ while $F(A,C)=0$. A structural pass or agreement in that basis thus leaves other semantic questions open. This is an explanatory illustration, not new corpus evidence; Supplementary Figure~S2 and the accompanying \\emph{Ideal-state circuit illustration and calculations} provide states, probabilities, inner products, fidelities, and a reproducible \\texttt{Statevector} check. Phase-sensitive assessment is also discussed by Oldfield et al.~\\cite{LC0116}.",
+    "after": "The same reasoning applies to the observation itself. Figure~\\ref{fig:ideal-state-circuits}, which includes controlled-NOT (CNOT) gates, illustrates the established distinction between distribution agreement and state equivalence~\\cite{PaltenghiPradel2024Survey}. From input $|00\\rangle$, A and C have identical computational-basis distributions but orthogonal states: $P_A=P_C$ while $F(A,C)=0$. A structural pass or agreement in that basis thus leaves other semantic questions open. This is an explanatory illustration, not new corpus evidence; Supplementary Figure~S2 and the accompanying \\emph{Ideal-state circuit illustration and calculations} provide states, probabilities, inner products, fidelities, and a reproducible \\texttt{Statevector} check. Phase-sensitive assessment is also discussed by Oldfield et al.~\\cite{LC0116}.",
+    "reasons": [
+      "Expand CNOT in the introducing prose, leaving the figure, caption, math, and input-specific result intact."
+    ]
+  }
+]

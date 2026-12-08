@@ -1,0 +1,16 @@
+{
+  "axis_coverage.csv": "e91d0a4818247e187637d3506694c5cf88ff9dee5d0599200907993429966eae",
+  "bibliographic_records.csv": "b204a01e636e219df5258cf6a84cc71deaba7f6ae956d16aa5d3fcfecb6274ee",
+  "bibliographic_to_evidence.csv": "abbf542c25e7180e9548b51744ee9078918b4408275db3f98aadeccd9ee43410",
+  "categories.csv": "dc8cbe3c151cf8bdba1d18d8a026b9e92e47bfb81ac18c475e8a969a1235b249",
+  "category_support.csv": "6edce7f5d8a9f06e9feda2ec47eab4237da1ab1b47c9001dc1fcca8092732261",
+  "coverage.csv": "fb964134ae09bf5a6fc03138e88c63e687c75e632086a9b585dcc43e5431c7b1",
+  "evidence_groups.csv": "dad92c8130492fc1be84dacc17fc9a2021011ddc36dcd4a638a20c3d2b6c981b",
+  "figure4.csv": "dfb643e19a310ef818df4e98f8fcd4590aba99ab2cf5485a639b5fd4a1aa1e1c",
+  "item_correspondence.csv": "3ccc68d311787e721ccce08cf7931b723317d3d90d514d24e68bdaeb79088a4b",
+  "items.csv": "11ab8206f301e71fd841b8fac84b509c4719fdb32a228306e0fc50d40d32bf55",
+  "memberships.csv": "7fc9bee6111f3a7e0caa19c2066e0ab67467d874cbd013d25956f9c2b5cf54d1",
+  "scope_correspondence.csv": "97090e1472af8ef007b824303703f1b5b3d03d2ceb0f0bbbe27695a6f8bdcacf",
+  "scopes.csv": "89cca88e94201309a6b420034ad3acfaf78935856483208fa9c94e7a35f2c3bb",
+  "summary.json": "49b53169fa2e67e1d5af0e7f819ac0dd83a97b9edf619863172849cea15f8f61"
+}

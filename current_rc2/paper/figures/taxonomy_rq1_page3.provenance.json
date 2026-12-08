@@ -1,0 +1,165 @@
+{
+  "F4": "PENDING_RESEARCHER_APPROVAL",
+  "canvas_inches": [
+    10.0,
+    3.1000000000000005
+  ],
+  "code_sha256": {
+    "paper/figures/fig02_taxonomy_tree.py": "e817924a364e7b71311a248533cbe1feca2fd5c61de28b3a682bcc26542acd15",
+    "src/qcc/figure_data.py": "3346de83428962561c112bc6eba13ecfd123d6a88f45c77d732d40cb9bfcff2a",
+    "src/qcc/figure_utils.py": "46c02819b21d17911cd8ffac5f8372acae43df05a195e3b7292ad180647cf8fb",
+    "src/qcc/manuscript_figures.py": "f55ad46fd157dbabaab2de80cd876cb1f57e8a5856eb22839e3de9cd9f9ea024",
+    "src/qcc/methodology.py": "d4d26532262a45551feed5e9603ee840b38fd4fc70d04d937ec11b99a437681d",
+    "src/qcc/pipeline.py": "40d4c4020e3ea250a18e8ec63e7d15a057465f2875c2db794a999842300d0ece"
+  },
+  "display_records": [
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "REPOSITORY_REPORTED",
+      "category_id": "SYN-RQ1-C0004",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value REPOSITORY_REPORTED; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "REPOSITORY_REPORTED",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "SYNTHETIC_INJECTED",
+      "category_id": "SYN-RQ1-C0005",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value SYNTHETIC_INJECTED; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "SYNTHETIC_INJECTED",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "TAXONOMY_ONLY",
+      "category_id": "SYN-RQ1-C0006",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value TAXONOMY_ONLY; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "TAXONOMY_ONLY",
+      "rq": "RQ1"
+    },
+    {
+      "axis": "evidence_nature",
+      "canonical_label": "UNCLEAR",
+      "category_id": "SYN-RQ1-C0007",
+      "category_version": "SA01-staging-definition-1",
+      "definition": "Calibration candidate retaining the exact frozen fault_evidence_nature value UNCLEAR; no upgraded empirical or implementation claim.",
+      "display_kind": "descriptor",
+      "presentation_label": "UNCLEAR",
+      "rq": "RQ1"
+    }
+  ],
+  "domain_to_rq": {
+    "Model-Level Operationalization": "RQ5",
+    "Quality Phenomena": "RQ1",
+    "Software Representations": "RQ3",
+    "Validation Conditions": "RQ4",
+    "Verification and Validation": "RQ2"
+  },
+  "generator": "paper/figures/fig02_taxonomy_tree.py",
+  "inputs": {
+    "data/scopes.csv": "1dd44977fc20f5b58f38be42b841829c9d9dca132fdbf3fd6adffe39948f891e",
+    "results/provenance.json": "45afb157752fdcb3c0db6aba2ffcea81b91fd5954c1ffbf418dcff6764531c10",
+    "taxonomies/categories.csv": "dc8cbe3c151cf8bdba1d18d8a026b9e92e47bfb81ac18c475e8a969a1235b249"
+  },
+  "layout_validation": {
+    "minimum_category_font_points": 10.5,
+    "text_overflow": 0,
+    "text_overlap": 0
+  },
+  "matplotlib_version": "3.10.8",
+  "origin_note": "Registered taxonomic predicate for deliberately constructed faults only; not a comprehensive causal taxonomy.",
+  "output_sha256": {
+    "taxonomy_rq1_page3.pdf": "c90cff1124e310bc9535bcf729d023e55d95b1f2ac4ec5a91ceaa628ee98e59e",
+    "taxonomy_rq1_page3.png": "0f6193a70782d8e30ab1c9a96c57a90f965029c500ba47e1c7316627fdce4b64",
+    "taxonomy_rq1_page3.svg": "7794cbc3783fa58c5820375e2a0f5da3e1fe65c656d4bfec0237e46558148fd5"
+  },
+  "part": [
+    3,
+    3
+  ],
+  "qualification": "Visual grouping organizes classification vocabulary, not empirical, semantic, or causal relationships.",
+  "registered_nodes": 4,
+  "scientific_context": {
+    "incomplete": {
+      "RQ1": 422,
+      "RQ3": 114,
+      "RQ5": 3
+    },
+    "observability_proposals": 47,
+    "pairing_proposals": 42,
+    "undecided_pairings": 58
+  },
+  "scientific_decisions_changed": 0,
+  "view": "RQ1",
+  "visualization_parameters": {
+    "bbox_inches": "tight",
+    "colors": {
+      "container": "#f4f5f6",
+      "descriptor": "#946419",
+      "descriptor_fill": "#fbf6eb",
+      "ink": "#233442",
+      "muted": "#53616d",
+      "provenance": "#71508e",
+      "provenance_fill": "#f7f3fa",
+      "rule": "#cbd1d6",
+      "taxonomy": "#176582",
+      "taxonomy_fill": "#f1f7fa",
+      "white": "#ffffff"
+    },
+    "dpi": 300,
+    "font_family": "DejaVu Sans",
+    "font_sizes": {
+      "axis": 10.0,
+      "base": 10.5,
+      "category": 10.5,
+      "domain": 11.0,
+      "legend": 9.0,
+      "metadata": 8.2,
+      "note": 9.0,
+      "subtitle": 9.5,
+      "title": 14.0
+    },
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ],
+    "height": null,
+    "labels": {
+      "compact_subtitle": "Five conceptual dimensions \u00b7 representative registered examples",
+      "complete_subtitle": "Complete registered public projection \u00b7 canonical category labels and IDs",
+      "title": "Quantum Software Quality"
+    },
+    "layout": {
+      "axis_gap": 0.08,
+      "band_gap": 0.12,
+      "border_width": 0.55,
+      "complete_body_height": 5.28,
+      "complete_columns": 3,
+      "domain_width": 1.35,
+      "facet_gap": 0.1,
+      "footer_height": 0.62,
+      "gutter": 0.1,
+      "header_height": 0.78,
+      "legend_x": [
+        0.14,
+        1.95,
+        5.1
+      ],
+      "line_height": 1.26,
+      "margin": 0.14,
+      "metadata_gap": 0.035,
+      "panel_padding": 0.1,
+      "separator_width": 1.1
+    },
+    "minimum_category_font": 10.0,
+    "padding": 0.04,
+    "width": 10.0
+  }
+}

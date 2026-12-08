@@ -1,0 +1,122 @@
+[
+  {
+    "name": "QASMInfer: transformation",
+    "paper_id": "LC0110",
+    "item_ids": [
+      "LC0110-RQ2-001"
+    ],
+    "target": "Stack transformer",
+    "criterion_and_boundary": "Compare exact output distributions before and after transformation; bounded by the supported circuit semantics.",
+    "existing_trace_claim_ids": [
+      "EX-LC0110-RQ2-001"
+    ],
+    "source_snapshot": "scientific_synthesis_all_rqs_v1/ITEM_EVIDENCE_CONTEXT.csv",
+    "epistemic_status": "SOURCE_REPORTED_MECHANISM_NOT_NEW_REPLICATION"
+  },
+  {
+    "name": "QASMInfer: simulation",
+    "paper_id": "LC0110",
+    "item_ids": [
+      "LC0110-RQ2-002"
+    ],
+    "target": "Stack simulator",
+    "criterion_and_boundary": "Goodness-of-fit against the exact oracle; the source statistical threshold is not a semantic proof of the tested simulator.",
+    "existing_trace_claim_ids": [
+      "EX-LC0110-RQ2-002"
+    ],
+    "source_snapshot": "scientific_synthesis_all_rqs_v1/ITEM_EVIDENCE_CONTEXT.csv",
+    "epistemic_status": "SOURCE_REPORTED_MECHANISM_NOT_NEW_REPLICATION"
+  },
+  {
+    "name": "MorphQ",
+    "paper_id": "LC0175",
+    "item_ids": [
+      "LC0175-RQ2-002"
+    ],
+    "target": "Quantum program",
+    "criterion_and_boundary": "Source/follow-up distribution relations under the selected program transformations.",
+    "existing_trace_claim_ids": [
+      "EX-LC0175-RQ2-002"
+    ],
+    "source_snapshot": "scientific_synthesis_all_rqs_v1/ITEM_EVIDENCE_CONTEXT.csv",
+    "epistemic_status": "SOURCE_REPORTED_MECHANISM_NOT_NEW_REPLICATION"
+  },
+  {
+    "name": "QDiff",
+    "paper_id": "LC0214",
+    "item_ids": [
+      "LC0214-RQ2-001",
+      "LC0214-RQ2-002"
+    ],
+    "target": "Quantum software stacks",
+    "criterion_and_boundary": "Equivalent variants, source-specific noise filtering, and adaptive distribution comparison.",
+    "existing_trace_claim_ids": [
+      "EX-LC0214-RQ2-001",
+      "EX-LC0214-RQ2-002"
+    ],
+    "source_snapshot": "scientific_synthesis_all_rqs_v1/ITEM_EVIDENCE_CONTEXT.csv",
+    "epistemic_status": "SOURCE_REPORTED_MECHANISM_NOT_NEW_REPLICATION"
+  },
+  {
+    "name": "QuCAT",
+    "paper_id": "LC0258",
+    "item_ids": [
+      "LC0258-RQ2-001",
+      "LC0258-RQ2-002"
+    ],
+    "target": "Quantum program",
+    "criterion_and_boundary": "Covering arrays generate tests; a separate expected-distribution oracle assesses outcomes.",
+    "existing_trace_claim_ids": [
+      "EX-LC0258-RQ2-001",
+      "EX-LC0258-RQ2-002"
+    ],
+    "source_snapshot": "scientific_synthesis_all_rqs_v1/ITEM_EVIDENCE_CONTEXT.csv",
+    "epistemic_status": "SOURCE_REPORTED_MECHANISM_NOT_NEW_REPLICATION"
+  },
+  {
+    "name": "QMutPy",
+    "paper_id": "LC0219",
+    "item_ids": [
+      "LC0219-RQ2-001"
+    ],
+    "target": "Quantum program/tests",
+    "criterion_and_boundary": "Supplied test outcomes determine mutant survival and mutation scores; no natural-fault sensitivity is inferred.",
+    "existing_trace_claim_ids": [
+      "EX-LC0219-RQ2-001"
+    ],
+    "source_snapshot": "scientific_synthesis_all_rqs_v1/ITEM_EVIDENCE_CONTEXT.csv",
+    "epistemic_status": "SOURCE_REPORTED_MECHANISM_NOT_NEW_REPLICATION"
+  },
+  {
+    "name": "Twist",
+    "paper_id": "LC0315",
+    "item_ids": [
+      "LC0315-RQ2-001",
+      "LC0315-RQ2-002",
+      "LC0315-RQ2-003"
+    ],
+    "target": "Purity-annotated program",
+    "criterion_and_boundary": "Typing/history analysis, runtime purity assertions, and a source soundness result have distinct scopes.",
+    "existing_trace_claim_ids": [
+      "EX-LC0315-RQ2-001",
+      "EX-LC0315-RQ2-002",
+      "EX-LC0315-RQ2-003"
+    ],
+    "source_snapshot": "scientific_synthesis_all_rqs_v1/ITEM_EVIDENCE_CONTEXT.csv",
+    "epistemic_status": "SOURCE_REPORTED_MECHANISM_NOT_NEW_REPLICATION"
+  },
+  {
+    "name": "AutoFid",
+    "paper_id": "LC0065",
+    "item_ids": [
+      "LC0065-RQ2-001"
+    ],
+    "target": "Fidelity measurements",
+    "criterion_and_boundary": "Window stability, precision, and an effective-sample guard consume runtime observations under source assumptions.",
+    "existing_trace_claim_ids": [
+      "EX-LC0065-RQ2-001"
+    ],
+    "source_snapshot": "scientific_synthesis_all_rqs_v1/ITEM_EVIDENCE_CONTEXT.csv",
+    "epistemic_status": "SOURCE_REPORTED_MECHANISM_NOT_NEW_REPLICATION"
+  }
+]

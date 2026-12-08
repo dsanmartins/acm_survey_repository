@@ -1,0 +1,103 @@
+{
+  "scope": "Selection-only derivative; analytical coverage removed, selection decisions unchanged",
+  "source": {
+    "path": "figures/study_selection.pdf",
+    "sha256": "427522a90bc336445ec6bdc6f2241dab4ff6b1b487d86d25b14a251d4a4170f0"
+  },
+  "generator": {
+    "path": "figure_sources/study_selection_clean.py",
+    "sha256": "efd72ea141624c69315da24692e399d3b57f605b869971239cfc7da3c169b74f",
+    "pymupdf": "2.1"
+  },
+  "parameters": {
+    "replacements": [
+      [
+        "Primary searches S1\u2013S3",
+        "Primary database searches"
+      ],
+      [
+        "Selected publication records: 243",
+        "243 selected publications"
+      ],
+      [
+        "Supplementary search S4",
+        "Supplementary search"
+      ],
+      [
+        "15 within-S4 duplicates",
+        "15 duplicate entries"
+      ],
+      [
+        "508 retrieved occurrences",
+        "508 database entries"
+      ],
+      [
+        "188 duplicate occurrences",
+        "188 duplicate entries"
+      ],
+      [
+        "41 retrieved occurrences",
+        "41 database entries"
+      ],
+      [
+        "549 occurrences; 206 duplicates/overlaps removed",
+        "549 database entries; 206 duplicates/overlaps removed"
+      ],
+      [
+        "After reconciliation: 255 included;",
+        "256 proceeded to full-text review;"
+      ],
+      [
+        "1 uncertain advances",
+        "87 excluded at title/abstract screening"
+      ],
+      [
+        "12 pilot + 241 main-assessment records",
+        "253 records with assessable full texts"
+      ],
+      [
+        "Includes LC0297: E8",
+        "Full-text criteria applied"
+      ],
+      [
+        "LC0193: source-provenance hold; outside analytical inventory.",
+        "One selected publication lacks an analytical record."
+      ],
+      [
+        "LC0234 and LC0299: inventoried without normalized RQ items.",
+        "Two analytical publications lack normalized RQ items."
+      ],
+      [
+        "Not additional eligibility exclusions.",
+        "These are not additional eligibility exclusions."
+      ]
+    ],
+    "selected_node_rect": [
+      154.0800018310547,
+      413.280029296875,
+      434.8800048828125,
+      457.9200134277344
+    ],
+    "removed_region": [
+      0.0,
+      477.9200134277344,
+      617.760009765625,
+      570.9600219726562
+    ],
+    "bottom_margin_pt": 6.48,
+    "stroke_clearance_pt": 20.0,
+    "removed_content": "Subsequent analytical coverage and its connector only",
+    "png_dpi": 300,
+    "svg_text_as_path": false,
+    "preserve_graphics": true,
+    "fonts": {
+      "DejaVuSans.ttf": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+      "DejaVuSans-Bold.ttf": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167"
+    }
+  },
+  "outputs": {
+    "study_selection_clean.pdf": "7a31d6e6e5de923bfcbbe7ae05fc90f73397453c626876a0704c42ba4351f6cb",
+    "study_selection_clean.svg": "ced9191cf47724f651b9765aa0cd374a39197ee9bc9a7dd63efb180fbeaa1703",
+    "study_selection_clean.png": "d868729ece3f6082d1c29befff8484c3d8951d5b3c32b92b4d8c23345f510904"
+  }
+}

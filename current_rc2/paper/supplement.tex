@@ -1,0 +1,105 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,landscape,margin=.5in]{geometry}
+\usepackage{graphicx,array,booktabs,hyperref,longtable,tabularx,fvextra}
+\usepackage[authoryear,round]{natbib}
+\hypersetup{hidelinks}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\begin{document}
+\begin{center}
+{\Large Quantum Software Quality: Supplementary Evidence and Classification Views\par}
+\vspace{0.15em}
+{\normalsize Daniel San Mart\'in \quad Paul Leger \quad Valter Vieira de Camargo\par}
+{\small Universidad Cat\'olica del Norte, Coquimbo, Chile; Universidade Federal de S\~ao Carlos, S\~ao Carlos, SP, Brazil\par}
+{\footnotesize Corresponding author: \texttt{daniel.sanmartin@ucn.cl}\par}
+\end{center}
+\noindent The following panels present all 86 scientific categories. Dimensions correspond in order to RQ1--RQ5. P/blue identifies taxonomic predicates; D/ochre evidence and assessment descriptors; Q/purple provenance qualifiers. Grouping organizes vocabulary rather than empirical, semantic, or causal relationships. The origin category concerns deliberately constructed faults, not a comprehensive causal taxonomy.
+
+\input{supplements/taxonomy_views}
+
+\input{supplements/search_record_details}
+
+\input{supplements/methodology_evidence_details}
+
+\section*{Reported category distributions}
+The five tables describe consolidated evidence groups and extracted items, counting the repeated MorphQ++ evidence once while retaining both publications in the bibliography. Multilabel and publication overlap are retained; frequencies for partially classified questions cover reviewed decisions only. They accompany the interpretive comparisons in the main article; technical coverage and decision-state totals are reported separately in Supplementary Table~S8.
+\input{tables/rq1_phenomena}
+\input{tables/rq2_distribution}
+\clearpage
+\begin{figure}[!htbp]
+\centering
+\includegraphics{figures/consolidated/rq2_test_levels.pdf}
+\caption{Marginal RQ2 test-level counts. Bars show source-supported positive items and labels give distinct evidence groups at each level, using denominators of 449 items and 181 groups. Unit, Integration, and System retain 16, 8, and 6 items, respectively, with 21 supporting groups in their union. A further 419 assessed items have no positive test-level assignment; these are not evidence that testing was absent. This display makes no family--level association.}
+\label{fig:rq2-test-levels}
+\end{figure}
+
+\clearpage
+\input{tables/rq3_representations}
+\input{tables/rq4_conditions}
+\input{tables/rq5_candidates}
+\input{supplements/consolidated_scope_notes}
+\clearpage
+\section*{Research agenda}
+\input{supplements/research_agenda}
+\clearpage
+\section*{Control-inventory reconciliation}
+\input{supplements/control_inventory}
+\clearpage
+\section*{Classification coverage and counting units}
+The table distinguishes evidence groups, extracted items, classification assessments, and category memberships in the consolidated synthesis. These quantities do not estimate numbers of independent studies, defect rates, or comparative effectiveness.
+\input{supplements/classification_coverage}
+\input{supplements/rq_counting_details}
+\section*{Representation and evidence illustrations}
+Supplementary Table~S9 compares the represented information, assessment obligations, required evidence, and verdict boundaries in four source-specific examples. Structural, semantic, and runtime assessments require different inputs and justify different conclusions.
+\input{supplements/representation_obligations}
+\section*{Bibliographic composition of the selected records}
+Supplementary Table~S10 describes the retained source-document types and page-span metadata for the 243 selected publication records. These descriptors characterize bibliographic records, not research designs, study quality, or independent investigations. Review papers may be indexed as journal articles, and both bibliographic manifestations of MorphQ++ remain in this table even though their scientific evidence contributes once to the synthesis. No global independence of the remaining publications is asserted. The companion repository provides the source fields and a deterministic summary script.
+\input{supplements/corpus_composition}
+
+\section*{Ideal-state circuit illustration and calculations}
+\input{supplements/ideal_state_circuit_comparison}
+\section*{Details for independent evaluation of the reporting schema}
+\input{supplements/schema_evaluation_design}
+\section*{Source-scoped assurance profiles}
+The following detailed profiles retain the source-specific premises and qualifications summarized in Section~6.2 of the manuscript.
+\input{supplements/assurance_case_profiles}
+\section*{Seven-field assurance comparison}
+Supplementary Table~S11 applies the reporting framework to four distinct source obligations, preserving the interpretation limits described in Section~6.2 of the manuscript.
+\input{supplements/seven_field_comparison}
+\input{supplements/editorial_traceability}
+\clearpage
+\input{supplements/operational_category_definitions}
+\clearpage
+\input{supplements/phase4c_identifier_correspondence}
+\clearpage
+\section*{Complete selected-publication index}
+Version 2.0.0 of the accompanying repository, archived at \url{https://doi.org/10.5281/zenodo.24349998}, provides a machine-readable catalogue of all 243
+selected publication records, including stable identifiers, authors, titles, years,
+venues, available DOIs, research-question membership, and cohort flags. The root
+README explains where to find this catalogue and how to follow each record to its
+analytical items. The catalogue is a finding aid, not 243 additional cited sources,
+a list of independent studies, or proof of independent verification of every source.
+All 243 records are selected; 242 belong to the analytical inventory and 240 have
+normalized research items. The publication with unresolved source provenance~\cite{LC0193} remains outside the analytical inventory; two other publications~\cite{LC0234,LC0299} have no normalized research items. The corresponding consolidated counts are 242 selected evidence groups, 241 analytical groups, and 239 groups with normalized items.
+Seven records have no DOI in the retained bibliographic data, and no DOI has been
+inferred for them. Licensed full texts and raw database exports are not redistributed.
+The repository README is the maintained entry point for the index, metadata fields,
+and reproduction instructions.
+
+\clearpage
+\input{supplement/complementary_bd_editorial/v1_1_2_e2/section}
+\clearpage
+\section*{Historical selected-publication and complementary bibliography}
+The list below contains all 243 historical selected publication records, including those not
+cited individually in the main article. It complements the machine-readable index
+and does not assert that every record is an independent empirical study, an
+independently reverified source, or a positive finding for each research question.
+The seven complementary sources in Table~\ref{tab:bd-sources} are additional to these 243 historical records: 243 + 7 = 250 bibliographic records, reported as separate layers. The contextual reference below is outside both layers. The separate contextual review by Serrano et al. is outside these 243 selected records. Both bibliographic manifestations of MorphQ++~\cite{LC0173,LC0174} remain listed; their repeated scientific evidence contributes once.
+The reference entries reproduce retained bibliographic metadata, including
+explicitly unresolved metadata fields; no new source verification is claimed.
+\begingroup\small
+\nocite{LC0019,LC0020,LC0021,LC0022,LC0024,LC0025,LC0026,LC0027,LC0028,LC0029,LC0031,LC0032,LC0034,LC0037,LC0038,LC0039,LC0040,LC0041,LC0042,LC0043,LC0045,LC0046,LC0047,LC0048,LC0049,LC0051,LC0052,LC0053,LC0055,LC0056,LC0057,LC0058,LC0060,LC0061,LC0062,LC0063,LC0064,LC0065,LC0066,LC0067,LC0068,LC0069,LC0070,LC0071,LC0072,LC0073,LC0074,LC0075,LC0076,LC0077,LC0078,LC0079,LC0081,LC0082,LC0083,LC0084,LC0085,LC0087,LC0089,LC0090,LC0092,LC0093,LC0094,LC0096,LC0098,LC0099,LC0101,LC0103,LC0104,LC0105,LC0106,LC0107,LC0108,LC0110,LC0111,LC0112,LC0113,LC0114,LC0115,LC0116,LC0117,LC0118,LC0120,LC0121,LC0125,LC0126,LC0127,LC0128,LC0129,LC0130,LC0131,LC0132,LC0133,LC0136,LC0137,LC0139,LC0140,LC0141,LC0142,LC0143,LC0145,LC0147,LC0148,LC0149,LC0150,LC0152,LC0154,LC0155,LC0157,LC0158,LC0159,LC0160,LC0161,LC0162,LC0163,LC0164,LC0165,LC0166,LC0167,LC0169,LC0170,LC0171,LC0172,LC0173,LC0174,LC0175,LC0176,LC0177,LC0178,LC0179,LC0181,LC0182,LC0183,LC0184,LC0185,LC0187,LC0189,LC0191,LC0192,LC0193,LC0194,LC0207,LC0208,LC0210,LC0211,LC0212,LC0214,LC0215,LC0216,LC0217,LC0218,LC0219,LC0220,LC0221,LC0222,LC0223,LC0224,LC0225,LC0226,LC0228,LC0229,LC0230,LC0231,LC0232,LC0233,LC0234,LC0236,LC0238,LC0240,LC0241,LC0242,LC0243,LC0244,LC0245,LC0246,LC0247,LC0248,LC0249,LC0250,LC0251,LC0252,LC0253,LC0255,LC0256,LC0257,LC0258,LC0259,LC0260,LC0261,LC0262,LC0263,LC0264,LC0265,LC0266,LC0267,LC0268,LC0269,LC0270,LC0271,LC0272,LC0275,LC0277,LC0278,LC0279,LC0280,LC0281,LC0283,LC0284,LC0285,LC0286,LC0287,LC0288,LC0289,LC0291,LC0292,LC0293,LC0294,LC0295,LC0298,LC0299,LC0300,LC0302,LC0304,LC0305,LC0306,LC0307,LC0308,LC0309,LC0310,LC0311,LC0312,LC0313,LC0315,LC0316,LC0318,LC0320,LC0322,LC0327,LC0330,LC0331,LC0333,LC0334,LC0335}
+\bibliographystyle{plainnat}
+\bibliography{references,additional_corpus_references,full_corpus_supplement,context_references,supplement/complementary_bd/v1_1_2/references}
+\endgroup
+\end{document}

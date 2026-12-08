@@ -1,0 +1,69 @@
+\documentclass[manuscript]{acmart}
+\usepackage{array,placeins,needspace,tabularx}
+\newsavebox{\qccbox}
+\settopmatter{printacmref=false}
+% Journal indexing metadata for CSUR review; no fabricated DOI/volume/issue.
+\acmJournal{CSUR}
+\acmYear{2026}
+% Submission preview only: ACM rights form has not been completed.
+\setcopyright{none}
+\ccsdesc[500]{General and reference~Surveys and overviews}
+\ccsdesc[300]{Software and its engineering~Software verification and validation}
+\title{From Evidence to Supported Claims: A Survey of Quantum Software Quality Assessment}
+% Authorship confirmed by the researchers on 2026-11-08.
+% San Mart\'in is the complete family name of the corresponding author.
+\author[San Mart\'in]{Daniel San Mart\'in}
+\orcid{0000-0001-5274-0148}
+% acmart 2.21 (2026): use its dedicated marker for the sole
+% corresponding author.  The fallback is only for local legacy preview.
+\makeatletter
+\@ifundefined{correspondingauthor}{%
+  \authornote{Corresponding author.}%
+}{%
+  \correspondingauthor%
+}
+\makeatother
+\affiliation{%
+  \institution{Universidad Cat\'olica del Norte}
+  \city{Coquimbo}
+  \country{Chile}
+}
+\email{daniel.sanmartin@ucn.cl}
+
+\author[Leger]{Paul Leger}
+\orcid{0000-0003-0969-5139}
+\affiliation{%
+  \institution{Universidad Cat\'olica del Norte}
+  \city{Coquimbo}
+  \country{Chile}
+}
+\email{pleger@ucn.cl}
+
+\author[Vieira de Camargo]{Valter Vieira de Camargo}
+\orcid{0000-0002-6439-4649}
+\affiliation{%
+  \institution{Universidade Federal de S\~ao Carlos}
+  \city{S\~ao Carlos}
+  \state{SP}
+  \country{Brazil}
+}
+\email{valtervcamargo@ufscar.br}
+\begin{document}
+\begin{abstract}
+Quantum-software quality assessments target diverse artifacts, yet their results support different conclusions. We synthesize evidence from 243 selected publications on quality problems, assessment techniques, representations, validation conditions, and model-level checking opportunities. The synthesis distinguishes structural conditions, formal guarantees, and observational verdicts, identifying the evidence and assumptions needed to interpret each and the obligations left unresolved across artifacts and transformations. Our main contribution is a source-traceable, claim-level perspective for comparing what assessments establish and what they do not. We propose a seven-field reporting schema that organizes assessment claims, their supporting evidence, and the limits of their conclusions.
+\end{abstract}
+\keywords{quantum software engineering, software quality, research survey, verification and validation, software representations, model-driven engineering, evidence synthesis}
+\maketitle
+\input{editorial_projections/e5/sections/01_introduction}
+\input{editorial_projections/e5/sections/02_background}
+\input{editorial_projections/e5/sections/03_methodology}
+\input{editorial_projections/e5/sections/04_taxonomies}
+\input{editorial_projections/e5/sections/05_results}
+\input{editorial_projections/e5/sections/06_cross_rq_synthesis}
+\input{editorial_projections/e5/sections/07_discussion}
+\input{editorial_projections/e5/sections/08_threats}
+\input{editorial_projections/e5/sections/09_conclusions}
+\input{editorial_projections/e5/sections/10_data_code_availability}
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references,additional_corpus_references,comparative_synthesis_references,main_context_selected_surveys,context_references,artifact_references,assurance_references,phase7a_secondary_references,phase7b_secondary_references,phase8b_contextual_references}
+\end{document}

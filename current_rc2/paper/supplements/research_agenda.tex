@@ -1,0 +1,31 @@
+% Prospective research-agenda table; underlying research generation metadata is not distributed in this reviewer package.
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\setlength{\LTpre}{3pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{.21\linewidth}>{\raggedright\arraybackslash}p{.25\linewidth}>{\raggedright\arraybackslash}p{.29\linewidth}>{\raggedright\arraybackslash}p{.20\linewidth}}
+\caption{Interpretive research agenda: limitations, opportunities, and prospective evaluations}\label{tab:research-agenda}\\
+\toprule
+Observed limitation & Research opportunity / question & Proposed validation strategy & Evidence reference \\
+\midrule
+\endfirsthead
+\toprule
+Observed limitation & Research opportunity / question & Proposed validation strategy & Evidence reference \\
+\midrule
+\endhead
+% QCC-AGENDA: RA1
+RA1: Encountered defects and constructed faults do not jointly establish operator representativeness or real-fault sensitivity. & Representative fault benchmarks: which operators reproduce independently identified defect conditions across software artifacts? & Justify operator-to-defect comparisons; evaluate held-out encountered defects separately from constructed violations; retain unmatched cases and applicability limits. & \citet{LC0025,LC0079} \\[3pt]
+% QCC-AGENDA: RA2
+RA2: Missing environment, noise, checking-stage, and checkability descriptors limit reconstruction of assessment conditions. & Comparable evaluation contracts: can independent teams reproduce verdicts and identify incompatible comparisons? & Specify subjects, versions, target properties, oracle assumptions, environment, sampling, and outcomes; compare independently reproduced judgments and discrepancies. & \citet{LC0065,LC0110,LC0315} \\[3pt]
+% QCC-AGENDA: RA3
+RA3: A generator naming condition and a distribution-preservation assessment address distinct transformation obligations. & Model-to-execution correspondence: under which transformation assumptions is a checked source property preserved? & Define source/target properties and translation assumptions; seek counterexamples or bounded proofs; separate naming and structural correspondence from behavior. & \citet{LC0084,LC0110} \\[3pt]
+% QCC-AGENDA: RA4
+RA4: The cited fidelity and seed-policy assessments require observations beyond structural metadata alone. & Runtime evidence contracts: which observations and assumptions suffice for a particular validation verdict? & Declare sampling/policy requirements; vary execution conditions or withhold observations; distinguish inability to assess from a detected violation. & \citet{LC0065,LC0075} \\[3pt]
+% QCC-AGENDA: RA5
+RA5: Structural scenarios proposed by the survey authors do not establish independent checker correctness or detection of encountered defects. & Independent operationalization evaluation: can a checker implement the intended condition and detect defects beyond rule-matched examples? & Resolve intended predicates explicitly; use independently justified reference judgments; assess controlled and encountered defects separately; report false positives, misses, and limits. & \citet{LC0034,LC0040} \\[3pt]
+% QCC-AGENDA: RA6
+RA6: Incomplete classifications, dependent publication evidence, and undecided relationships prevent complete operationalization claims. & Coverage-aware reporting: can analysts reconstruct bounded claims without treating missing or pending evidence as negative or approved? & Version positive, bounded non-fit, missing, and pending evidence separately; compare independent claim reconstructions; document study families before independent-study comparisons. & Review coverage records \\[3pt]
+\bottomrule
+\end{longtable}
+\noindent Priorities are interpretations by the survey authors, ordered by evaluation dependency rather than measured importance. All strategies are prospective; no proposed solution was experimentally demonstrated by the survey. The technical correspondence appendix preserves the original gap and claim-register keys for every agenda row. Bibliographic references identify the source publications; their evidence is distinct from the evaluations proposed here. Source-defined premises remain distinct from the proposed evaluations, and no undecided pairing is approved.
+\endgroup

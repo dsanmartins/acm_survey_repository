@@ -1,0 +1,1139 @@
+{
+  "authority": "Researcher phase 2; QCC_Manuscript.zip editorial identity; no scientific changes",
+  "views": {
+    "paper/tables/rq2_distribution.tex": {
+      "generated_sha256": "d993884e2ec1aabc944286227fbe22f6cd3bb42646e8a3690ab37ee4ff9b5f45",
+      "edits": [
+        {
+          "start": 2208,
+          "end": 2208,
+          "before": "",
+          "after": "~4"
+        },
+        {
+          "start": 2209,
+          "end": 2210,
+          "before": "3",
+          "after": "in the main article"
+        }
+      ],
+      "editorial_sha256": "631ea53d63ce306954dcc462cbdd7f16365fba72ffd117284485c1fc420aebd9"
+    },
+    "paper/tables/rq3_representations.tex": {
+      "generated_sha256": "f28bb6fe66ae635b78cf816106c01f4c6893916966ae5e4720ba1426a92e08df",
+      "edits": [
+        {
+          "start": 1884,
+          "end": 1885,
+          "before": "S",
+          "after": "Reported frequen"
+        },
+        {
+          "start": 1888,
+          "end": 1894,
+          "before": "ntific",
+          "after": "s"
+        },
+        {
+          "start": 1898,
+          "end": 1898,
+          "before": "",
+          "after": "ly to "
+        },
+        {
+          "start": 1899,
+          "end": 1900,
+          "before": "o",
+          "after": "e"
+        },
+        {
+          "start": 1901,
+          "end": 1904,
+          "before": "als",
+          "after": "iewed"
+        },
+        {
+          "start": 1906,
+          "end": 1912,
+          "before": "o not ",
+          "after": "e"
+        },
+        {
+          "start": 1913,
+          "end": 1913,
+          "before": "",
+          "after": "isi"
+        },
+        {
+          "start": 1916,
+          "end": 1953,
+          "before": "titute official FULL publication, and",
+          "after": ";"
+        }
+      ],
+      "editorial_sha256": "1bb49af7bfdcf9197915c70513541cad3d7bcf178c3e0cdd9682207613a93ddf"
+    },
+    "paper/tables/rq5_candidates.tex": {
+      "generated_sha256": "0914ee04684454b615b768d8c6d299bf6f058d9a91d396522b0a6fab84525d05",
+      "edits": [
+        {
+          "start": 1452,
+          "end": 1457,
+          "before": "C0008",
+          "after": "source-rule/reviewer-scenario"
+        },
+        {
+          "start": 1473,
+          "end": 1473,
+          "before": "",
+          "after": "est"
+        },
+        {
+          "start": 1474,
+          "end": 1478,
+          "before": "ppro",
+          "after": "blish "
+        },
+        {
+          "start": 1479,
+          "end": 1479,
+          "before": "",
+          "after": "alidat"
+        },
+        {
+          "start": 1480,
+          "end": 1480,
+          "before": "",
+          "after": "d"
+        },
+        {
+          "start": 1508,
+          "end": 1511,
+          "before": "all",
+          "after": "the"
+        },
+        {
+          "start": 1514,
+          "end": 1514,
+          "before": "",
+          "after": " proposed"
+        },
+        {
+          "start": 1522,
+          "end": 1531,
+          "before": " proposal",
+          "after": ""
+        },
+        {
+          "start": 1558,
+          "end": 1558,
+          "before": "",
+          "after": "item "
+        },
+        {
+          "start": 1569,
+          "end": 1570,
+          "before": "a",
+          "after": "suppo"
+        },
+        {
+          "start": 1571,
+          "end": 1572,
+          "before": "e",
+          "after": "t"
+        },
+        {
+          "start": 1587,
+          "end": 1587,
+          "before": "",
+          "after": "ath"
+        },
+        {
+          "start": 1588,
+          "end": 1590,
+          "before": "co",
+          "after": ""
+        },
+        {
+          "start": 1591,
+          "end": 1594,
+          "before": "ds,",
+          "after": ""
+        },
+        {
+          "start": 1595,
+          "end": 1595,
+          "before": "",
+          "after": "tha"
+        },
+        {
+          "start": 1596,
+          "end": 1653,
+          "before": "ot approved item-level links. Scientific approvals do not",
+          "after": ""
+        },
+        {
+          "start": 1657,
+          "end": 1667,
+          "before": "stitute of",
+          "after": ""
+        },
+        {
+          "start": 1669,
+          "end": 1672,
+          "before": "cia",
+          "after": "rmed re"
+        },
+        {
+          "start": 1673,
+          "end": 1685,
+          "before": " FULL public",
+          "after": ""
+        },
+        {
+          "start": 1690,
+          "end": 1690,
+          "before": "",
+          "after": "ships. These frequencies apply only to reviewed assignments"
+        }
+      ],
+      "editorial_sha256": "17287a3bdd14767e2ecbc85f291f130c2d444d6bec435078cde3167364d4d662"
+    },
+    "paper/tables/verdict_mechanisms.tex": {
+      "generated_sha256": "c324f8b9df281df80caa81f63c5a78527079db23c906290a0d545aca5f348d60",
+      "edits": [
+        {
+          "start": 600,
+          "end": 607,
+          "before": "pproved",
+          "after": "nalysis"
+        },
+        {
+          "start": 1993,
+          "end": 1995,
+          "before": "Th",
+          "after": "Sepa"
+        },
+        {
+          "start": 1996,
+          "end": 1997,
+          "before": "e",
+          "after": "at"
+        },
+        {
+          "start": 1999,
+          "end": 2001,
+          "before": "di",
+          "after": ""
+        },
+        {
+          "start": 2003,
+          "end": 2003,
+          "before": "",
+          "after": "at"
+        },
+        {
+          "start": 2004,
+          "end": 2004,
+          "before": "",
+          "after": "c, ru"
+        },
+        {
+          "start": 2005,
+          "end": 2006,
+          "before": "c",
+          "after": ""
+        },
+        {
+          "start": 2007,
+          "end": 2008,
+          "before": " ",
+          "after": ""
+        },
+        {
+          "start": 2009,
+          "end": 2010,
+          "before": "t",
+          "after": "m"
+        },
+        {
+          "start": 2011,
+          "end": 2013,
+          "before": "ms",
+          "after": ","
+        },
+        {
+          "start": 2018,
+          "end": 2019,
+          "before": "s",
+          "after": "formal "
+        },
+        {
+          "start": 2021,
+          "end": 2021,
+          "before": "",
+          "after": "m"
+        },
+        {
+          "start": 2022,
+          "end": 2022,
+          "before": "",
+          "after": "on"
+        },
+        {
+          "start": 2023,
+          "end": 2023,
+          "before": "",
+          "after": "nt"
+        },
+        {
+          "start": 2026,
+          "end": 2026,
+          "before": "",
+          "after": "co"
+        },
+        {
+          "start": 2027,
+          "end": 2027,
+          "before": "",
+          "after": "clusi"
+        },
+        {
+          "start": 2028,
+          "end": 2028,
+          "before": "",
+          "after": "ns"
+        },
+        {
+          "start": 2029,
+          "end": 2030,
+          "before": "i",
+          "after": "depe"
+        },
+        {
+          "start": 2031,
+          "end": 2036,
+          "before": "ferre",
+          "after": ""
+        },
+        {
+          "start": 2038,
+          "end": 2045,
+          "before": "Hybrid.",
+          "after": "on"
+        },
+        {
+          "start": 2046,
+          "end": 2047,
+          "before": "S",
+          "after": "the s"
+        },
+        {
+          "start": 2062,
+          "end": 2068,
+          "before": " apply",
+          "after": ""
+        },
+        {
+          "start": 2352,
+          "end": 2473,
+          "before": "Eight mechanism rows, not eight independent publications or an effectiveness ranking. QASMInfer retains two assessments. ",
+          "after": ""
+        },
+        {
+          "start": 2479,
+          "end": 2485,
+          "before": "(a), (",
+          "after": "com"
+        },
+        {
+          "start": 2486,
+          "end": 2495,
+          "before": "), (c) ar",
+          "after": "in"
+        },
+        {
+          "start": 2496,
+          "end": 2496,
+          "before": "",
+          "after": "s"
+        },
+        {
+          "start": 2498,
+          "end": 2523,
+          "before": "eparate approved items: S",
+          "after": ""
+        },
+        {
+          "start": 2528,
+          "end": 2528,
+          "before": "",
+          "after": " typing"
+        },
+        {
+          "start": 2530,
+          "end": 2532,
+          "before": "Dy",
+          "after": "ru"
+        },
+        {
+          "start": 2533,
+          "end": 2533,
+          "before": "",
+          "after": "time "
+        },
+        {
+          "start": 2534,
+          "end": 2535,
+          "before": "m",
+          "after": "ssert"
+        },
+        {
+          "start": 2536,
+          "end": 2537,
+          "before": "c",
+          "after": "ons"
+        },
+        {
+          "start": 2539,
+          "end": 2540,
+          "before": "F",
+          "after": "and a f"
+        },
+        {
+          "start": 2545,
+          "end": 2584,
+          "before": "; no Hybrid is inferred. Criteria reuse",
+          "after": ""
+        },
+        {
+          "start": 2588,
+          "end": 2592,
+          "before": "rce ",
+          "after": "n"
+        },
+        {
+          "start": 2593,
+          "end": 2593,
+          "before": "",
+          "after": "n"
+        },
+        {
+          "start": 2595,
+          "end": 2669,
+          "before": "criptions; limits include reviewer interpretation. Full item-to-mode trace",
+          "after": ""
+        },
+        {
+          "start": 2673,
+          "end": 2673,
+          "before": "",
+          "after": "gum"
+        },
+        {
+          "start": 2674,
+          "end": 2674,
+          "before": "",
+          "after": "nt;"
+        },
+        {
+          "start": 2675,
+          "end": 2679,
+          "before": "in t",
+          "after": "eac"
+        },
+        {
+          "start": 2680,
+          "end": 2681,
+          "before": "e",
+          "after": ""
+        },
+        {
+          "start": 2686,
+          "end": 2687,
+          "before": "l",
+          "after": "orts a diff"
+        },
+        {
+          "start": 2688,
+          "end": 2689,
+          "before": "m",
+          "after": "r"
+        },
+        {
+          "start": 2692,
+          "end": 2695,
+          "before": "ary",
+          "after": ""
+        },
+        {
+          "start": 2696,
+          "end": 2696,
+          "before": "",
+          "after": "kind of conclu"
+        },
+        {
+          "start": 2697,
+          "end": 2697,
+          "before": "",
+          "after": "i"
+        },
+        {
+          "start": 2698,
+          "end": 2724,
+          "before": "urce-traceability register",
+          "after": "n"
+        }
+      ],
+      "editorial_sha256": "e1b1dfc83cd39614207708460b63f557f201faa85a773206cb0668a0226c7ff3"
+    },
+    "paper/presentation_tables/related_surveys.tex": {
+      "generated_sha256": "572faebab9b2f569c0f21eb5ae3a6e60520229efdf1175811986f4e903485dbc",
+      "edits": [
+        {
+          "start": 2274,
+          "end": 2280,
+          "before": "$^{*}$",
+          "after": ""
+        },
+        {
+          "start": 2469,
+          "end": 2894,
+          "before": "\\par\\smallskip{\\small\\raggedright Eight illustrative sources; descriptions are positive source accounts, not binary coverage or novelty claims. $^{*}$Contextual control paper, outside the 243 selected records. Full identifiers and passage locators are in the supplementary source-traceability register. Inclusion wording in \\citeauthor{LC0061} (\\citeyear{LC0061}) remains unresolved; artifact availability is unverified.\\par}",
+          "after": ""
+        }
+      ],
+      "editorial_sha256": "af82725f96f8589f535fb4dbe8f41a9f010baca4b0b8aa950eb6dbc824dad26c"
+    },
+    "paper/supplements/research_agenda.tex": {
+      "generated_sha256": "43898be4fb5bbffe68c1b1c1e2d2176549784079c8d3f36ee6508a209ec9dead",
+      "edits": [
+        {
+          "start": 2,
+          "end": 3,
+          "before": "G",
+          "after": "Prosp"
+        },
+        {
+          "start": 4,
+          "end": 16,
+          "before": "nerated by q",
+          "after": ""
+        },
+        {
+          "start": 17,
+          "end": 27,
+          "before": "c.presenta",
+          "after": ""
+        },
+        {
+          "start": 29,
+          "end": 31,
+          "before": "on",
+          "after": "ve"
+        },
+        {
+          "start": 32,
+          "end": 53,
+          "before": "from data/manuscript/",
+          "after": ""
+        },
+        {
+          "start": 61,
+          "end": 62,
+          "before": "_",
+          "after": "-"
+        },
+        {
+          "start": 68,
+          "end": 70,
+          "before": ".j",
+          "after": " table; underlying re"
+        },
+        {
+          "start": 71,
+          "end": 71,
+          "before": "",
+          "after": "earch generati"
+        },
+        {
+          "start": 73,
+          "end": 73,
+          "before": "",
+          "after": " metadata is not distributed in this reviewer package"
+        },
+        {
+          "start": 4064,
+          "end": 4066,
+          "before": "XR",
+          "after": "The supplementary traceability tables list source-item"
+        },
+        {
+          "start": 4077,
+          "end": 4107,
+          "before": "s resolve to exact source item",
+          "after": ""
+        },
+        {
+          "start": 4122,
+          "end": 4122,
+          "before": "",
+          "after": "for selected claims; the extended cross-RQ claim register is preserved "
+        },
+        {
+          "start": 4125,
+          "end": 4160,
+          "before": "CROSS\\_RQ\\_CLAIM\\_EVIDENCE\\_MATRIX.",
+          "after": "the private resear"
+        },
+        {
+          "start": 4161,
+          "end": 4161,
+          "before": "",
+          "after": "h record"
+        },
+        {
+          "start": 4162,
+          "end": 4162,
+          "before": "",
+          "after": ", not in this compact re"
+        },
+        {
+          "start": 4163,
+          "end": 4163,
+          "before": "",
+          "after": "iewer package"
+        }
+      ],
+      "editorial_sha256": "08e80be35cea62e68df6c5f45380b5285ca5e632f7b48cc286c02ba8fa85fb89"
+    },
+    "paper/supplements/control_inventory.tex": {
+      "generated_sha256": "27998bc49a2aa7d7dbda9c97dedb4b0b7972e4a303815f82e94611b1e63b3af4",
+      "edits": [
+        {
+          "start": 3195,
+          "end": 3196,
+          "before": "c",
+          "after": "additi"
+        },
+        {
+          "start": 3197,
+          "end": 3199,
+          "before": "mp",
+          "after": "na"
+        },
+        {
+          "start": 3200,
+          "end": 3203,
+          "before": "ete",
+          "after": ""
+        },
+        {
+          "start": 3215,
+          "end": 3224,
+          "before": "xisting e",
+          "after": ""
+        },
+        {
+          "start": 3231,
+          "end": 3235,
+          "before": " and",
+          "after": ""
+        },
+        {
+          "start": 3285,
+          "end": 3285,
+          "before": "",
+          "after": "the underlying private "
+        },
+        {
+          "start": 3292,
+          "end": 3294,
+          "before": "\\_",
+          "after": " "
+        },
+        {
+          "start": 3303,
+          "end": 3305,
+          "before": "\\_",
+          "after": "; the s"
+        },
+        {
+          "start": 3306,
+          "end": 3306,
+          "before": "",
+          "after": "ppleme"
+        },
+        {
+          "start": 3307,
+          "end": 3307,
+          "before": "",
+          "after": "tal table "
+        },
+        {
+          "start": 3311,
+          "end": 3312,
+          "before": "v",
+          "after": "rds the bounded reconciliation needed for int"
+        },
+        {
+          "start": 3314,
+          "end": 3314,
+          "before": "",
+          "after": "pr"
+        },
+        {
+          "start": 3315,
+          "end": 3319,
+          "before": "d.cs",
+          "after": "ting the re"
+        },
+        {
+          "start": 3320,
+          "end": 3320,
+          "before": "",
+          "after": "iew"
+        }
+      ],
+      "editorial_sha256": "0d65d54b81c51bae99dddea12fce6d1acd14497f230f92e8eb18953056fa4b7e"
+    },
+    "paper/context_references.bib": {
+      "generated_sha256": "af12b1f3547efc305b443b88dbe174b9b204a965cebf7ed0d678e636a5bd2300",
+      "edits": [
+        {
+          "start": 451,
+          "end": 451,
+          "before": "",
+          "after": "\n@article{Page2021PRISMA,\n  author = {Page, Matthew J. and McKenzie, Joanne E. and Bossuyt, Patrick M. and Boutron, Isabelle and Hoffmann, Tammy C. and Mulrow, Cynthia D. and Shamseer, Larissa and Tetzlaff, Jennifer M. and others},\n  title = {{The PRISMA 2020 statement: An updated guideline for reporting systematic reviews}},\n  journal = {BMJ},\n  year = {2021},\n  volume = {372},\n  pages = {n71},\n  doi = {10.1136/bmj.n71},\n  url = {https://doi.org/10.1136/bmj.n71},\n}\n\n\n% Additional introductory/background citations; not part of selected survey corpus.\n@book{NielsenChuang2010,\n  author = {Nielsen, Michael A. and Chuang, Isaac L.},\n  title = {Quantum Computation and Quantum Information: 10th Anniversary Edition},\n  publisher = {Cambridge University Press},\n  year = {2010},\n  doi = {10.1017/CBO9780511976667}\n}\n@article{Preskill2018,\n  author = {Preskill, John},\n  title = {Quantum Computing in the {NISQ} era and beyond},\n  journal = {Quantum},\n  volume = {2},\n  pages = {79},\n  year = {2018},\n  doi = {10.22331/q-2018-08-06-79}\n}\n@article{Cross2022OpenQASM3,\n  author = {Cross, Andrew W. and Javadi-Abhari, Ali and Alexander, Thomas and de Beaudrap, Niel and others},\n  title = {{OpenQASM} 3: A Broader and Deeper Quantum Assembly Language},\n  journal = {ACM Transactions on Quantum Computing},\n  volume = {3},\n  number = {3},\n  articleno = {12},\n  year = {2022},\n  doi = {10.1145/3505636}\n}\n@article{Dwivedi2024,\n  author = {Dwivedi, Kanishk and Haghparast, Majid and Mikkonen, Tommi},\n  title = {Quantum software engineering and quantum software development lifecycle: a survey},\n  journal = {Cluster Computing},\n  volume = {27},\n  pages = {7127--7145},\n  year = {2024},\n  doi = {10.1007/s10586-024-04362-1}\n}\n@inproceedings{Piattini2020Talavera,\n  author = {Piattini, Mario and Peterssen, Guido and P{\\'e}rez-Castillo, Ricardo and Hevia, Jos{\\'e} Luis and others},\n  title = {The Talavera Manifesto for Quantum Software Engineering and Programming},\n  booktitle = {Proceedings of the 1st International Workshop on Quantum Software Engineering and Technology},\n  year = {2020},\n  url = {https://ceur-ws.org/Vol-2561/paper0.pdf}\n}\n@article{Brooks1987,\n  author = {Brooks, Frederick P.},\n  title = {No Silver Bullet: Essence and Accidents of Software Engineering},\n  journal = {Computer},\n  volume = {20},\n  number = {4},\n  pages = {10--19},\n  year = {1987},\n  doi = {10.1109/MC.1987.1663532}\n}\n"
+        }
+      ],
+      "editorial_sha256": "88278e1d248ecad7cbed11b345c9f5e43fa5e33f9e2e598f234f928a2c2ac6a1"
+    },
+    "paper/presentation_tables/practical_implications.tex": {
+      "generated_sha256": "9a5d65dea2bd5ae26966238c4470ca8218f04f48c346865ce6c39b3a5bd1c156",
+      "edits": [
+        {
+          "start": 2415,
+          "end": 2535,
+          "before": "Five RQ summaries, not five primary studies. Source-reported premises and reviewer interpretation remain distinct from t",
+          "after": "T"
+        },
+        {
+          "start": 2542,
+          "end": 2551,
+          "before": "proposed-",
+          "after": ""
+        },
+        {
+          "start": 2565,
+          "end": 2566,
+          "before": ".",
+          "after": ""
+        },
+        {
+          "start": 2567,
+          "end": 2568,
+          "before": "R",
+          "after": "outline possible research and practice directions; these r"
+        },
+        {
+          "start": 2597,
+          "end": 2597,
+          "before": "",
+          "after": "ind"
+        },
+        {
+          "start": 2598,
+          "end": 2599,
+          "before": "m",
+          "after": ""
+        },
+        {
+          "start": 2600,
+          "end": 2606,
+          "before": "irical",
+          "after": "endent"
+        },
+        {
+          "start": 2609,
+          "end": 2609,
+          "before": "",
+          "after": "e"
+        },
+        {
+          "start": 2612,
+          "end": 2614,
+          "before": "id",
+          "after": "u"
+        },
+        {
+          "start": 2618,
+          "end": 2780,
+          "before": ". Incomplete coverage and all 58 undecided pairing proposals are retained. The supplementary source-traceability register gives the D claim keys and source traces",
+          "after": ""
+        }
+      ],
+      "editorial_sha256": "4b01e52da91cd426dd7c93942bcecb5474b96384c2e71d117c6982bdc079c003"
+    },
+    "paper/supplements/editorial_traceability.tex": {
+      "generated_sha256": "e9230452f086a85704618fe3fea8f9be8e5f038fdb3cb01e771f03f380645881",
+      "edits": [
+        {
+          "start": 34,
+          "end": 34,
+          "before": "",
+          "after": "selected "
+        },
+        {
+          "start": 39,
+          "end": 40,
+          "before": "T",
+          "after": "comparison t"
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "before": " 1--5",
+          "after": ""
+        },
+        {
+          "start": 2738,
+          "end": 2750,
+          "before": "\\citeauthor{",
+          "after": ""
+        },
+        {
+          "start": 2757,
+          "end": 2757,
+          "before": "",
+          "after": " et al. ("
+        },
+        {
+          "start": 2761,
+          "end": 2765,
+          "before": "Comp",
+          "after": ") [c"
+        },
+        {
+          "start": 2767,
+          "end": 2777,
+          "before": "ents} (\\ci",
+          "after": ""
+        },
+        {
+          "start": 2779,
+          "end": 2781,
+          "before": "ye",
+          "after": "xtu"
+        },
+        {
+          "start": 2782,
+          "end": 2807,
+          "before": "r{Serrano2022Components})",
+          "after": "l]"
+        },
+        {
+          "start": 3119,
+          "end": 3119,
+          "before": "",
+          "after": "\\textbf{"
+        },
+        {
+          "start": 3120,
+          "end": 3129,
+          "before": "P019 is c",
+          "after": ""
+        },
+        {
+          "start": 3139,
+          "end": 3156,
+          "before": "only. LC0061 has ",
+          "after": ""
+        },
+        {
+          "start": 3158,
+          "end": 3160,
+          "before": "nf",
+          "after": "mparator (outside the 243 se"
+        },
+        {
+          "start": 3161,
+          "end": 3162,
+          "before": "i",
+          "after": "e"
+        },
+        {
+          "start": 3164,
+          "end": 3181,
+          "before": "ing inclusion wor",
+          "after": "e"
+        },
+        {
+          "start": 3182,
+          "end": 3192,
+          "before": "ing in its",
+          "after": ""
+        },
+        {
+          "start": 3199,
+          "end": 3199,
+          "before": "",
+          "after": "s):}\nManu"
+        },
+        {
+          "start": 3200,
+          "end": 3200,
+          "before": "",
+          "after": "l A. Serrano, Jos\\'e A. Cruz-Lemus, Ricardo P\\'erez-Castillo, an"
+        },
+        {
+          "start": 3202,
+          "end": 3202,
+          "before": "",
+          "after": "Mario Piattini (2022),\n``Quantum Software Component"
+        },
+        {
+          "start": 3203,
+          "end": 3203,
+          "before": "",
+          "after": " and Platf"
+        },
+        {
+          "start": 3204,
+          "end": 3204,
+          "before": "",
+          "after": "rms: Overview and Quality Assessment,''\n\\emph{ACM Computing S"
+        },
+        {
+          "start": 3206,
+          "end": 3206,
+          "before": "",
+          "after": "veys} 55(8), Arti"
+        },
+        {
+          "start": 3207,
+          "end": 3207,
+          "before": "",
+          "after": "l"
+        },
+        {
+          "start": 3208,
+          "end": 3209,
+          "before": ";",
+          "after": " 164,\n\\href{https://doi.org/10.1145/3548679}{doi:10.1145/3548679}.\nCP019 is not part of"
+        },
+        {
+          "start": 3212,
+          "end": 3213,
+          "before": "i",
+          "after": "e "
+        },
+        {
+          "start": 3214,
+          "end": 3216,
+          "before": " r",
+          "after": ""
+        },
+        {
+          "start": 3217,
+          "end": 3226,
+          "before": "mains unr",
+          "after": "l"
+        },
+        {
+          "start": 3227,
+          "end": 3231,
+          "before": "solv",
+          "after": "ct"
+        },
+        {
+          "start": 3233,
+          "end": 3233,
+          "before": "",
+          "after": "-publication bibliography"
+        },
+        {
+          "start": 3255,
+          "end": 3256,
+          "before": " ",
+          "after": "\n"
+        },
+        {
+          "start": 3288,
+          "end": 3289,
+          "before": "F",
+          "after": "The f"
+        },
+        {
+          "start": 3292,
+          "end": 3292,
+          "before": "",
+          "after": "er"
+        },
+        {
+          "start": 3293,
+          "end": 3293,
+          "before": "",
+          "after": "sou"
+        },
+        {
+          "start": 3294,
+          "end": 3294,
+          "before": "",
+          "after": "c"
+        },
+        {
+          "start": 3295,
+          "end": 3306,
+          "before": "corded PDF ",
+          "after": "-"
+        },
+        {
+          "start": 3310,
+          "end": 3312,
+          "before": "es",
+          "after": ""
+        },
+        {
+          "start": 3330,
+          "end": 3330,
+          "before": "",
+          "after": " record"
+        },
+        {
+          "start": 3331,
+          "end": 3332,
+          "before": " ",
+          "after": "\n"
+        },
+        {
+          "start": 3342,
+          "end": 3343,
+          "before": "\\",
+          "after": "the underlying priva"
+        },
+        {
+          "start": 3345,
+          "end": 3350,
+          "before": "xttt{",
+          "after": " "
+        },
+        {
+          "start": 3351,
+          "end": 3360,
+          "before": "cm\\_v2\\_e",
+          "after": "u"
+        },
+        {
+          "start": 3363,
+          "end": 3363,
+          "before": "",
+          "after": " d"
+        },
+        {
+          "start": 3364,
+          "end": 3364,
+          "before": "",
+          "after": "cumentation and a"
+        },
+        {
+          "start": 3365,
+          "end": 3365,
+          "before": "",
+          "after": "e not part of th"
+        },
+        {
+          "start": 3366,
+          "end": 3371,
+          "before": "al\\_t",
+          "after": "s\n"
+        },
+        {
+          "start": 3372,
+          "end": 3372,
+          "before": "",
+          "after": "eviewer-f"
+        },
+        {
+          "start": 3374,
+          "end": 3374,
+          "before": "",
+          "after": "ing packag"
+        },
+        {
+          "start": 3375,
+          "end": 3388,
+          "before": "ability.json}",
+          "after": ""
+        },
+        {
+          "start": 3817,
+          "end": 3819,
+          "before": "T2",
+          "after": "S9"
+        },
+        {
+          "start": 3895,
+          "end": 3897,
+          "before": "T2",
+          "after": "S9"
+        },
+        {
+          "start": 3990,
+          "end": 3992,
+          "before": "T2",
+          "after": "S9"
+        },
+        {
+          "start": 4079,
+          "end": 4081,
+          "before": "T2",
+          "after": "S9"
+        },
+        {
+          "start": 4164,
+          "end": 4166,
+          "before": "T2",
+          "after": "S9"
+        },
+        {
+          "start": 4250,
+          "end": 4252,
+          "before": "T2",
+          "after": "S9"
+        },
+        {
+          "start": 4335,
+          "end": 4337,
+          "before": "T2",
+          "after": "S9"
+        },
+        {
+          "start": 4417,
+          "end": 4419,
+          "before": "T2",
+          "after": "S9"
+        },
+        {
+          "start": 4501,
+          "end": 4503,
+          "before": "T2",
+          "after": "S9"
+        },
+        {
+          "start": 4608,
+          "end": 4610,
+          "before": "T2",
+          "after": "S9"
+        },
+        {
+          "start": 5935,
+          "end": 5937,
+          "before": "T2",
+          "after": "S9"
+        }
+      ],
+      "editorial_sha256": "ea246aa49bb33e0f0941c235cbf736f46d06150ac88770380977f29ab8629a76"
+    }
+  }
+}

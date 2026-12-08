@@ -1,0 +1,283 @@
+{
+  "domain_to_rq": {
+    "Model-Level Operationalization": "RQ5",
+    "Quality Phenomena": "RQ1",
+    "Software Representations": "RQ3",
+    "Validation Conditions": "RQ4",
+    "Verification and Validation": "RQ2"
+  },
+  "generator": "paper/figures/fig02_taxonomy_tree.py",
+  "scientific_context": {
+    "counting_unit": "consolidated evidence groups; classification objects unchanged",
+    "incomplete": {
+      "RQ1": 419,
+      "RQ3": 114,
+      "RQ5": 3
+    },
+    "observability_proposals": 47,
+    "pairing_proposals": 42,
+    "undecided_pairings": 58
+  },
+  "views": [
+    {
+      "canvas_inches": [
+        8.0,
+        8.135833333333332
+      ],
+      "category_ids": [
+        "SYN-RQ1-C0014",
+        "SYN-RQ1-C0003",
+        "SYN-RQ1-C0022",
+        "SYN-RQ1-C0010",
+        "SYN-RQ1-C0026",
+        "SYN-RQ2-C0011",
+        "SYN-RQ2-C0003",
+        "SYN-RQ2-C0021",
+        "SYN-RQ3-C0002",
+        "SYN-RQ3-C0012",
+        "SYN-RQ4-C0018",
+        "SYN-RQ4-C0011",
+        "SYN-RQ4-C0001",
+        "SYN-RQ5-C0001",
+        "SYN-RQ5-C0008",
+        "SYN-RQ5-C0006"
+      ],
+      "stem": "integrated_taxonomy"
+    },
+    {
+      "canvas_inches": [
+        10.0,
+        28.662500000000005
+      ],
+      "category_ids": [
+        "SYN-RQ1-C0012",
+        "SYN-RQ1-C0014",
+        "SYN-RQ1-C0015",
+        "SYN-RQ1-C0016",
+        "SYN-RQ1-C0017",
+        "SYN-RQ1-C0018",
+        "SYN-RQ1-C0001",
+        "SYN-RQ1-C0002",
+        "SYN-RQ1-C0003",
+        "SYN-RQ1-C0004",
+        "SYN-RQ1-C0005",
+        "SYN-RQ1-C0006",
+        "SYN-RQ1-C0007",
+        "SYN-RQ1-C0011",
+        "SYN-RQ1-C0019",
+        "SYN-RQ1-C0020",
+        "SYN-RQ1-C0021",
+        "SYN-RQ1-C0022",
+        "SYN-RQ1-C0023",
+        "SYN-RQ1-C0024",
+        "SYN-RQ1-C0025",
+        "SYN-RQ1-C0010",
+        "SYN-RQ1-C0008",
+        "SYN-RQ1-C0009",
+        "SYN-RQ1-C0026",
+        "SYN-RQ1-C0027",
+        "SYN-RQ1-C0028",
+        "SYN-RQ1-C0029",
+        "SYN-RQ1-C0030",
+        "SYN-RQ2-C0011",
+        "SYN-RQ2-C0012",
+        "SYN-RQ2-C0013",
+        "SYN-RQ2-C0014",
+        "SYN-RQ2-C0001",
+        "SYN-RQ2-C0002",
+        "SYN-RQ2-C0003",
+        "SYN-RQ2-C0004",
+        "SYN-RQ2-C0005",
+        "SYN-RQ2-C0006",
+        "SYN-RQ2-C0007",
+        "SYN-RQ2-C0008",
+        "SYN-RQ2-C0009",
+        "SYN-RQ2-C0015",
+        "SYN-RQ2-C0016",
+        "SYN-RQ2-C0017",
+        "SYN-RQ2-C0018",
+        "SYN-RQ2-C0019",
+        "SYN-RQ2-C0020",
+        "SYN-RQ2-C0021",
+        "SYN-RQ2-C0022",
+        "SYN-RQ2-C0023",
+        "SYN-RQ3-C0002",
+        "SYN-RQ3-C0003",
+        "SYN-RQ3-C0005",
+        "SYN-RQ3-C0008",
+        "SYN-RQ3-C0009",
+        "SYN-RQ3-C0010",
+        "SYN-RQ3-C0001",
+        "SYN-RQ3-C0006",
+        "SYN-RQ3-C0007",
+        "SYN-RQ3-C0011",
+        "SYN-RQ3-C0012",
+        "SYN-RQ3-C0013",
+        "SYN-RQ4-C0015",
+        "SYN-RQ4-C0016",
+        "SYN-RQ4-C0017",
+        "SYN-RQ4-C0018",
+        "SYN-RQ4-C0002",
+        "SYN-RQ4-C0003",
+        "SYN-RQ4-C0004",
+        "SYN-RQ4-C0008",
+        "SYN-RQ4-C0009",
+        "SYN-RQ4-C0010",
+        "SYN-RQ4-C0011",
+        "SYN-RQ4-C0012",
+        "SYN-RQ4-C0013",
+        "SYN-RQ4-C0014",
+        "SYN-RQ4-C0001",
+        "SYN-RQ4-C0005",
+        "SYN-RQ4-C0006",
+        "SYN-RQ4-C0007",
+        "SYN-RQ5-C0001",
+        "SYN-RQ5-C0002",
+        "SYN-RQ5-C0008",
+        "SYN-RQ5-C0006",
+        "SYN-RQ5-C0007"
+      ],
+      "stem": "taxonomy_complete"
+    },
+    {
+      "canvas_inches": [
+        10.0,
+        5.2787500000000005
+      ],
+      "category_ids": [
+        "SYN-RQ1-C0012",
+        "SYN-RQ1-C0014",
+        "SYN-RQ1-C0015",
+        "SYN-RQ1-C0016",
+        "SYN-RQ1-C0017",
+        "SYN-RQ1-C0018",
+        "SYN-RQ1-C0011",
+        "SYN-RQ1-C0019",
+        "SYN-RQ1-C0020",
+        "SYN-RQ1-C0021",
+        "SYN-RQ1-C0022",
+        "SYN-RQ1-C0023",
+        "SYN-RQ1-C0024",
+        "SYN-RQ1-C0025"
+      ],
+      "stem": "taxonomy_rq1"
+    },
+    {
+      "canvas_inches": [
+        10.0,
+        6.71875
+      ],
+      "category_ids": [
+        "SYN-RQ1-C0008",
+        "SYN-RQ1-C0009",
+        "SYN-RQ1-C0026",
+        "SYN-RQ1-C0027",
+        "SYN-RQ1-C0028",
+        "SYN-RQ1-C0029",
+        "SYN-RQ1-C0030",
+        "SYN-RQ1-C0010",
+        "SYN-RQ1-C0001",
+        "SYN-RQ1-C0002",
+        "SYN-RQ1-C0003",
+        "SYN-RQ1-C0004",
+        "SYN-RQ1-C0005",
+        "SYN-RQ1-C0006",
+        "SYN-RQ1-C0007"
+      ],
+      "stem": "taxonomy_rq1_page2"
+    },
+    {
+      "canvas_inches": [
+        10.0,
+        6.71875
+      ],
+      "category_ids": [
+        "SYN-RQ2-C0011",
+        "SYN-RQ2-C0012",
+        "SYN-RQ2-C0013",
+        "SYN-RQ2-C0014",
+        "SYN-RQ2-C0001",
+        "SYN-RQ2-C0002",
+        "SYN-RQ2-C0003",
+        "SYN-RQ2-C0004",
+        "SYN-RQ2-C0005",
+        "SYN-RQ2-C0006",
+        "SYN-RQ2-C0007",
+        "SYN-RQ2-C0008",
+        "SYN-RQ2-C0009",
+        "SYN-RQ2-C0015",
+        "SYN-RQ2-C0016",
+        "SYN-RQ2-C0017",
+        "SYN-RQ2-C0018",
+        "SYN-RQ2-C0019",
+        "SYN-RQ2-C0020",
+        "SYN-RQ2-C0021",
+        "SYN-RQ2-C0022",
+        "SYN-RQ2-C0023"
+      ],
+      "stem": "taxonomy_rq2"
+    },
+    {
+      "canvas_inches": [
+        10.0,
+        4.6275
+      ],
+      "category_ids": [
+        "SYN-RQ3-C0002",
+        "SYN-RQ3-C0003",
+        "SYN-RQ3-C0005",
+        "SYN-RQ3-C0008",
+        "SYN-RQ3-C0009",
+        "SYN-RQ3-C0010",
+        "SYN-RQ3-C0001",
+        "SYN-RQ3-C0006",
+        "SYN-RQ3-C0007",
+        "SYN-RQ3-C0011",
+        "SYN-RQ3-C0012",
+        "SYN-RQ3-C0013"
+      ],
+      "stem": "taxonomy_rq3"
+    },
+    {
+      "canvas_inches": [
+        10.0,
+        5.93
+      ],
+      "category_ids": [
+        "SYN-RQ4-C0002",
+        "SYN-RQ4-C0003",
+        "SYN-RQ4-C0004",
+        "SYN-RQ4-C0008",
+        "SYN-RQ4-C0009",
+        "SYN-RQ4-C0010",
+        "SYN-RQ4-C0011",
+        "SYN-RQ4-C0012",
+        "SYN-RQ4-C0013",
+        "SYN-RQ4-C0014",
+        "SYN-RQ4-C0001",
+        "SYN-RQ4-C0005",
+        "SYN-RQ4-C0006",
+        "SYN-RQ4-C0007",
+        "SYN-RQ4-C0015",
+        "SYN-RQ4-C0016",
+        "SYN-RQ4-C0017",
+        "SYN-RQ4-C0018"
+      ],
+      "stem": "taxonomy_rq4"
+    },
+    {
+      "canvas_inches": [
+        10.0,
+        3.83875
+      ],
+      "category_ids": [
+        "SYN-RQ5-C0006",
+        "SYN-RQ5-C0007",
+        "SYN-RQ5-C0001",
+        "SYN-RQ5-C0002",
+        "SYN-RQ5-C0008"
+      ],
+      "stem": "taxonomy_rq5"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+\section*{Historical search queries and identification record}
+The published version 2.0.0 archives eight query files in its \texttt{search\_strings/} directory at \url{https://doi.org/10.5281/zenodo.24349998}; the same release is available at \url{https://github.com/dsanmartins/acm_survey_repository/releases/tag/v2.0.0}. The concept DOI \url{https://doi.org/10.5281/zenodo.24168010} identifies the version history. Query text and recorded database-result counts are preserved, rather than presented as a new execution of licensed-database searches.
+
+\begin{center}
+\begin{tabular}{lllrl}
+\toprule
+Database & Query / stage & Recorded date & Database entries & Archived query file\\
+\midrule
+Scopus & S1 / primary & September 30, 2026 & 206 & \texttt{scopus\_s1.txt}\\
+Scopus & S2 / primary & September 30, 2026 & 91 & \texttt{scopus\_s2.txt}\\
+Scopus & S3 / primary & September 30, 2026 & 50 & \texttt{scopus\_s3.txt}\\
+Web of Science & S1 / primary & September 30, 2026 & 83 & \texttt{wos\_s1.txt}\\
+Web of Science & S2 / primary & September 30, 2026 & 57 & \texttt{wos\_s2.txt}\\
+Web of Science & S3 / primary & September 30, 2026 & 21 & \texttt{wos\_s3.txt}\\
+Scopus & S4 / supplementary & October 1, 2026 & 25 & \texttt{scopus\_s4.txt}\\
+Web of Science & S4 / supplementary & October 1, 2026 & 16 & \texttt{wos\_s4.txt}\\
+\midrule
+\multicolumn{3}{l}{Primary S1--S3 / supplementary S4 / total entries} & \multicolumn{2}{l}{508 / 41 / 549}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Scopus uses \texttt{TITLE-ABS-KEY}; Web of Science uses \texttt{TS}. S1 combines quantum-software/programming terms with fault, testing, static-analysis, and validation terms. S2 also includes quantum circuits and searches for model-driven engineering, metamodels, domain-specific models/languages, software models, and UML. S3 requires both a constraint/invariant or model/structural-validation expression and a software-engineering/modeling context. S4 expands terminology to bug-fix patterns, code/software smells, feature/variability models, modeling strategies, and model-level, structural, or configuration constraints. The exact parentheses, phrases, wildcards, and field syntax are those of the archived files; these descriptions are not replacement queries.
+
+The dates are recorded in the research chronology. The Scopus S4 export header additionally corroborates October 1; the Web of Science export has no explicit date header. Exact database execution timestamps were not independently established. The original protocol records no publication-year restriction. Language filters, document-type filters, subscribed index coverage, and other interface settings are not established by the retained query files; their absence must not be inferred. Database contents and access conditions can also change, so preserving query text does not guarantee recovery of the historical result set.
+
+The 549 database entries are not 549 distinct publications. Recorded deduplication and overlap removal yield 343 candidates and 243 selected bibliographic records. S4 is a supplementary database search, not documented backward or forward citation snowballing. The control-list comparison is a finite sensitivity check, not a recall estimate; the retained records do not document a completed citation-tracing procedure, its iterations, or additional records selected through one.
+
+
+\input{supplements/search_queries_verbatim}

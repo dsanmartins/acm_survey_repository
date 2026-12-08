@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="388.8pt" viewBox="0 0 468 388.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>QCC Phase 3D Python renderer</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 388.8 
+L 468 388.8 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 8.136 94.464 
+L 230.904 94.464 
+Q 232.704 94.464 232.704 92.664 
+L 232.704 45.576 
+Q 232.704 43.776 230.904 43.776 
+L 8.136 43.776 
+Q 6.336 43.776 6.336 45.576 
+L 6.336 92.664 
+Q 6.336 94.464 8.136 94.464 
+z
+" clip-path="url(#pc21bd65601)" style="fill: #f3f7fa; stroke: #7893a4; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 8.136 150.624 
+L 230.904 150.624 
+Q 232.704 150.624 232.704 148.824 
+L 232.704 101.736 
+Q 232.704 99.936 230.904 99.936 
+L 8.136 99.936 
+Q 6.336 99.936 6.336 101.736 
+L 6.336 148.824 
+Q 6.336 150.624 8.136 150.624 
+z
+" clip-path="url(#pc21bd65601)" style="fill: #f3f7fa; stroke: #7893a4; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 8.136 206.784 
+L 230.904 206.784 
+Q 232.704 206.784 232.704 204.984 
+L 232.704 157.896 
+Q 232.704 156.096 230.904 156.096 
+L 8.136 156.096 
+Q 6.336 156.096 6.336 157.896 
+L 6.336 204.984 
+Q 6.336 206.784 8.136 206.784 
+z
+" clip-path="url(#pc21bd65601)" style="fill: #f3f7fa; stroke: #7893a4; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 8.136 262.944 
+L 230.904 262.944 
+Q 232.704 262.944 232.704 261.144 
+L 232.704 214.056 
+Q 232.704 212.256 230.904 212.256 
+L 8.136 212.256 
+Q 6.336 212.256 6.336 214.056 
+L 6.336 261.144 
+Q 6.336 262.944 8.136 262.944 
+z
+" clip-path="url(#pc21bd65601)" style="fill: #f3f7fa; stroke: #7893a4; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 245.736 113.184 
+L 459.864 113.184 
+Q 461.664 113.184 461.664 111.384 
+L 461.664 45.576 
+Q 461.664 43.776 459.864 43.776 
+L 245.736 43.776 
+Q 243.936 43.776 243.936 45.576 
+L 243.936 111.384 
+Q 243.936 113.184 245.736 113.184 
+z
+" clip-path="url(#pc21bd65601)" style="fill: #f4f7f1; stroke-dasharray: 0.78,1.04; stroke-dashoffset: 0; stroke: #82947b; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 245.736 188.064 
+L 459.864 188.064 
+Q 461.664 188.064 461.664 186.264 
+L 461.664 120.456 
+Q 461.664 118.656 459.864 118.656 
+L 245.736 118.656 
+Q 243.936 118.656 243.936 120.456 
+L 243.936 186.264 
+Q 243.936 188.064 245.736 188.064 
+z
+" clip-path="url(#pc21bd65601)" style="fill: #f4f7f1; stroke-dasharray: 0.78,1.04; stroke-dashoffset: 0; stroke: #82947b; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 245.736 262.944 
+L 459.864 262.944 
+Q 461.664 262.944 461.664 261.144 
+L 461.664 195.336 
+Q 461.664 193.536 459.864 193.536 
+L 245.736 193.536 
+Q 243.936 193.536 243.936 195.336 
+L 243.936 261.144 
+Q 243.936 262.944 245.736 262.944 
+z
+" clip-path="url(#pc21bd65601)" style="fill: #f4f7f1; stroke-dasharray: 0.78,1.04; stroke-dashoffset: 0; stroke: #82947b; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 8.136 337.104 
+L 230.904 337.104 
+Q 232.704 337.104 232.704 335.304 
+L 232.704 312.696 
+Q 232.704 310.896 230.904 310.896 
+L 8.136 310.896 
+Q 6.336 310.896 6.336 312.696 
+L 6.336 335.304 
+Q 6.336 337.104 8.136 337.104 
+z
+" clip-path="url(#pc21bd65601)" style="fill: #f3f7fa; stroke: #7893a4; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 245.736 337.104 
+L 459.864 337.104 
+Q 461.664 337.104 461.664 335.304 
+L 461.664 312.696 
+Q 461.664 310.896 459.864 310.896 
+L 245.736 310.896 
+Q 243.936 310.896 243.936 312.696 
+L 243.936 335.304 
+Q 243.936 337.104 245.736 337.104 
+z
+" clip-path="url(#pc21bd65601)" style="fill: #f4f7f1; stroke-dasharray: 0.78,1.04; stroke-dashoffset: 0; stroke: #82947b; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 8.136 382.464 
+L 459.864 382.464 
+Q 461.664 382.464 461.664 380.664 
+L 461.664 345.096 
+Q 461.664 343.296 459.864 343.296 
+L 8.136 343.296 
+Q 6.336 343.296 6.336 345.096 
+L 6.336 380.664 
+Q 6.336 382.464 8.136 382.464 
+z
+" clip-path="url(#pc21bd65601)" style="fill: #fbf7ef; stroke-dasharray: 2.6,1.3; stroke-dashoffset: 0; stroke: #b6a082; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="7.2" y="17.378203" transform="rotate(-0 7.2 17.378203)">Complementary evidence, shared assessment questions</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #355c75" x="7.2" y="34.958438" transform="rotate(-0 7.2 34.958438)">FINDINGS FROM THE LITERATURE</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4e6247" x="244.8" y="34.958438" transform="rotate(-0 244.8 34.958438)">AUTHORS' INTERPRETATION</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="16.56" y="61.050328" transform="rotate(-0 16.56 61.050328)">RQ1  Reported problems</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(16.56 75.202453)">Artifacts, manifestations, provenance</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(16.56 86.66441)">Encountered vs. constructed evidence</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="16.56" y="117.210328" transform="rotate(-0 16.56 117.210328)">RQ2  Assessment methods</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(16.56 131.362453)">Generation, oracles, analysis, proof</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(16.56 142.82441)">Verdicts depend on target and context</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="16.56" y="173.370328" transform="rotate(-0 16.56 173.370328)">RQ3  Represented information</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(16.56 187.522453)">Entities, relations, state abstractions</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(16.56 198.98441)">Family and role coverage are partial</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="16.56" y="229.530328" transform="rotate(-0 16.56 229.530328)">RQ4  Validation conditions</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(16.56 243.682453)">Obligations and reported checkability</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(16.56 255.14441)">Reported mechanisms and their premises</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="254.16" y="61.410328" transform="rotate(-0 254.16 61.410328)">What does a verdict address?</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526547" x="254.16" y="75.922453" transform="rotate(-0 254.16 75.922453)">Perspectives: RQ1, RQ2, RQ4</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(254.16 91.042453)">Distinguish the reported problem,</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(254.16 102.50441)">condition, and assessment target.</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="254.16" y="136.290328" transform="rotate(-0 254.16 136.290328)">Which information is needed?</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526547" x="254.16" y="150.802453" transform="rotate(-0 254.16 150.802453)">Perspectives: RQ2, RQ3, RQ4</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(254.16 165.922453)">Contrast represented information with</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(254.16 177.38441)">needed premises or observations.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="254.16" y="211.170328" transform="rotate(-0 254.16 211.170328)">What transfers across artifacts?</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526547" x="254.16" y="225.682453" transform="rotate(-0 254.16 225.682453)">Perspectives: RQ2, RQ3, RQ4</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(254.16 240.802453)">Artifact-level results alone do not</text>
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; fill: #203648" transform="translate(254.16 252.26441)">establish transformation preservation.</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="7.2" y="281.842453" transform="rotate(-0 7.2 281.842453)">These questions support interpretation across complementary evidence dimensions.</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 10.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="7.2" y="304.770328" transform="rotate(-0 7.2 304.770328)">RQ5  Literature-informed opportunities</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #355c75" x="16.56" y="326.842453" transform="rotate(-0 16.56 326.842453)">Source-explicit candidates</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4e6247" x="254.16" y="326.842453" transform="rotate(-0 254.16 326.842453)">Author-derived candidates</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #7c6137" x="16.56" y="358.238438" transform="rotate(-0 16.56 358.238438)">PROSPECTIVE: INDEPENDENT EVALUATION</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203648" x="16.56" y="374.002453" transform="rotate(-0 16.56 374.002453)">Expressibility does not establish implementation or effectiveness.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc21bd65601">
+   <rect x="0" y="0" width="468" height="388.8"/>
+  </clipPath>
+ </defs>
+</svg>

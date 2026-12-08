@@ -1,0 +1,353 @@
+{
+  "imports": [
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "bc2c017eb225a576c3f7ceabc65a1701d9b0ffac95154d118b75d1653aba8828",
+      "public_file": "originals/search_protocol.md",
+      "source_file": "literature/search_protocol.md",
+      "source_sha256": {
+        "literature/search_protocol.md": "bc2c017eb225a576c3f7ceabc65a1701d9b0ffac95154d118b75d1653aba8828"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "915fc815fbad5a4f732e7b264b5111df43b0371ba30e6825c0839056f408f72e",
+      "public_file": "originals/QCC-TA-1.0.md",
+      "source_file": "literature/screening/title_abstract/protocol/screening_protocol.md",
+      "source_sha256": {
+        "literature/screening/title_abstract/protocol/screening_protocol.md": "915fc815fbad5a4f732e7b264b5111df43b0371ba30e6825c0839056f408f72e"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "fdf62c8238ade50a4b998e413959816cbd81b8831e3fa8c5b83128f0d47aef75",
+      "public_file": "originals/QCC-FT-1.0.md",
+      "source_file": "literature/screening/fulltext/protocol/fulltext_protocol.md",
+      "source_sha256": {
+        "literature/screening/fulltext/protocol/fulltext_protocol.md": "fdf62c8238ade50a4b998e413959816cbd81b8831e3fa8c5b83128f0d47aef75"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "1f3b4d9e517c814c49782a6cbdbc133f8e2d92235c5ca68b095968683a547693",
+      "public_file": "originals/QCC-FT-1.1.md",
+      "source_file": "literature/screening/fulltext/protocol/fulltext_protocol_qcc_ft_1_1.md",
+      "source_sha256": {
+        "literature/screening/fulltext/protocol/fulltext_protocol_qcc_ft_1_1.md": "1f3b4d9e517c814c49782a6cbdbc133f8e2d92235c5ca68b095968683a547693"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "2f658039ddd5b37e365e9cbc70ce53f3677737af5db5dc4d71cfa65a0b93be56",
+      "public_file": "originals/QCC-FT-1.1_amendments.md",
+      "source_file": "literature/screening/fulltext/protocol/qcc_ft_1_1_deviation_log.md",
+      "source_sha256": {
+        "literature/screening/fulltext/protocol/qcc_ft_1_1_deviation_log.md": "2f658039ddd5b37e365e9cbc70ce53f3677737af5db5dc4d71cfa65a0b93be56"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "55d2cb47c9fcd690aa760f472977623015d2da6b24617dabe15aca9d5ebde3e3",
+      "public_file": "originals/QCC-DE-1.0.md",
+      "source_file": "literature/extraction/protocol/frozen/data_extraction_protocol_qcc_de_1_0.md",
+      "source_sha256": {
+        "literature/extraction/protocol/frozen/data_extraction_protocol_qcc_de_1_0.md": "55d2cb47c9fcd690aa760f472977623015d2da6b24617dabe15aca9d5ebde3e3"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "72affacea71a547b3211e539902fd0b53b4fa9935eabb73b89c274565b2247c3",
+      "public_file": "originals/QCC-DE-1.0_codebook.csv",
+      "source_file": "literature/extraction/protocol/frozen/data_extraction_codebook_qcc_de_1_0.csv",
+      "source_sha256": {
+        "literature/extraction/protocol/frozen/data_extraction_codebook_qcc_de_1_0.csv": "72affacea71a547b3211e539902fd0b53b4fa9935eabb73b89c274565b2247c3"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "0ea49a5fa2ec5cc9d8ff271de0715043a2075e7998a5ba54ea7247d76714fbcb",
+      "public_file": "originals/QCC-DE-1.0_publication_template.csv",
+      "source_file": "literature/extraction/protocol/frozen/data_extraction_template_qcc_de_1_0.csv",
+      "source_sha256": {
+        "literature/extraction/protocol/frozen/data_extraction_template_qcc_de_1_0.csv": "0ea49a5fa2ec5cc9d8ff271de0715043a2075e7998a5ba54ea7247d76714fbcb"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "64e1c19c56b4971630d767ae2154a49112b238a100c3217010a5658e2b6989b1",
+      "public_file": "originals/RQ1_template.csv",
+      "source_file": "literature/extraction/protocol/frozen/rq1_quality_phenomena_template_qcc_de_1_0.csv",
+      "source_sha256": {
+        "literature/extraction/protocol/frozen/rq1_quality_phenomena_template_qcc_de_1_0.csv": "64e1c19c56b4971630d767ae2154a49112b238a100c3217010a5658e2b6989b1"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "cb291bde2efabfab2a26d4f6421996ca535160e44ba14fea94b1cf22b0e3a494",
+      "public_file": "originals/RQ2_template.csv",
+      "source_file": "literature/extraction/protocol/frozen/rq2_vv_techniques_template_qcc_de_1_0.csv",
+      "source_sha256": {
+        "literature/extraction/protocol/frozen/rq2_vv_techniques_template_qcc_de_1_0.csv": "cb291bde2efabfab2a26d4f6421996ca535160e44ba14fea94b1cf22b0e3a494"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "ddf09d2c58a69f709fc6df634d350841b080c22b0b8134376b0ddef492b6da80",
+      "public_file": "originals/RQ3_template.csv",
+      "source_file": "literature/extraction/protocol/frozen/rq3_representations_template_qcc_de_1_0.csv",
+      "source_sha256": {
+        "literature/extraction/protocol/frozen/rq3_representations_template_qcc_de_1_0.csv": "ddf09d2c58a69f709fc6df634d350841b080c22b0b8134376b0ddef492b6da80"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "bfd756f40dedba3c4c41276894bae9a1b27ba5b94418b95c68ede0c85a837b15",
+      "public_file": "originals/RQ4_template.csv",
+      "source_file": "literature/extraction/protocol/frozen/rq4_constraints_template_qcc_de_1_0.csv",
+      "source_sha256": {
+        "literature/extraction/protocol/frozen/rq4_constraints_template_qcc_de_1_0.csv": "bfd756f40dedba3c4c41276894bae9a1b27ba5b94418b95c68ede0c85a837b15"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "03acd0667ed62c90e17ae8f9cd6586c8326677c6113ddf5a3492262a004a6f4f",
+      "public_file": "originals/RQ5_template.csv",
+      "source_file": "literature/extraction/protocol/frozen/rq5_operationalization_candidates_template_qcc_de_1_0.csv",
+      "source_sha256": {
+        "literature/extraction/protocol/frozen/rq5_operationalization_candidates_template_qcc_de_1_0.csv": "03acd0667ed62c90e17ae8f9cd6586c8326677c6113ddf5a3492262a004a6f4f"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "16add53c2af2c63cb115f9fd57a9448d1015997cea0a7aac4c5a33f8b463248f",
+      "public_file": "search_strings/scopus_s1.txt",
+      "source_file": "literature/search_strings/scopus_s1.txt",
+      "source_sha256": {
+        "literature/search_strings/scopus_s1.txt": "16add53c2af2c63cb115f9fd57a9448d1015997cea0a7aac4c5a33f8b463248f"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "836c8fc2ef3b025552abd96d9c6f29c3f7a88c0283e9355fb928ae1b7646761d",
+      "public_file": "search_strings/scopus_s2.txt",
+      "source_file": "literature/search_strings/scopus_s2.txt",
+      "source_sha256": {
+        "literature/search_strings/scopus_s2.txt": "836c8fc2ef3b025552abd96d9c6f29c3f7a88c0283e9355fb928ae1b7646761d"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "af17eba6a88950d0a382653faee9f9567d42571e19ced70319a2c60577d7ed9b",
+      "public_file": "search_strings/scopus_s3.txt",
+      "source_file": "literature/search_strings/scopus_s3.txt",
+      "source_sha256": {
+        "literature/search_strings/scopus_s3.txt": "af17eba6a88950d0a382653faee9f9567d42571e19ced70319a2c60577d7ed9b"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "57747ebc59e3372ae3716738f72fe13ed273da5f5b2044f43ec4fde0b496bfe8",
+      "public_file": "search_strings/scopus_s4.txt",
+      "source_file": "literature/search_strings/scopus_s4.txt",
+      "source_sha256": {
+        "literature/search_strings/scopus_s4.txt": "57747ebc59e3372ae3716738f72fe13ed273da5f5b2044f43ec4fde0b496bfe8"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "79e1fb06b3a0b2d4cc818c6d0c5406b422110e701b769a371ab14012e7484f79",
+      "public_file": "search_strings/wos_s1.txt",
+      "source_file": "literature/search_strings/wos_s1.txt",
+      "source_sha256": {
+        "literature/search_strings/wos_s1.txt": "79e1fb06b3a0b2d4cc818c6d0c5406b422110e701b769a371ab14012e7484f79"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "81c55334ea0351f7d83e6ada8a3dade5f708bdb8c0be9bc07e24b48e3116bb66",
+      "public_file": "search_strings/wos_s2.txt",
+      "source_file": "literature/search_strings/wos_s2.txt",
+      "source_sha256": {
+        "literature/search_strings/wos_s2.txt": "81c55334ea0351f7d83e6ada8a3dade5f708bdb8c0be9bc07e24b48e3116bb66"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "3f159b408f0435f825e447f5cd2efb87a12144d144bccbef9ec660605798a585",
+      "public_file": "search_strings/wos_s3.txt",
+      "source_file": "literature/search_strings/wos_s3.txt",
+      "source_sha256": {
+        "literature/search_strings/wos_s3.txt": "3f159b408f0435f825e447f5cd2efb87a12144d144bccbef9ec660605798a585"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "historical_sha256": "d2c6860b29b316b98856e362edb67227cdda3acccac6980d92fa1d7c99000804",
+      "public_file": "search_strings/wos_s4.txt",
+      "source_file": "literature/search_strings/wos_s4.txt",
+      "source_sha256": {
+        "literature/search_strings/wos_s4.txt": "d2c6860b29b316b98856e362edb67227cdda3acccac6980d92fa1d7c99000804"
+      },
+      "transformation": "byte-exact project-authored method authority"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "public_file": "records/search_runs.csv",
+      "source_file": "literature/search_protocol.md; notes/final_search_corpus_report.md; literature/searches/raw/{database}_s{1..4}.bib",
+      "source_sha256": {
+        "literature/search_protocol.md": "bc2c017eb225a576c3f7ceabc65a1701d9b0ffac95154d118b75d1653aba8828",
+        "notes/final_search_corpus_report.md": "85da935beac4fa21fa0d5e5a1ffe869fc84033b0be8f29a3b74574c394a959e0"
+      },
+      "transformation": "structured field projection; no abstracts, evidence prose, reviewer identities or private notes"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "public_file": "records/title_abstract.csv",
+      "source_file": "literature/screening/title_abstract/reconciliation/ta_screening_reconciled_343.csv",
+      "source_sha256": {
+        "literature/screening/title_abstract/reconciliation/ta_screening_reconciled_343.csv": "53779e18eb085fb387389fc948c55b80b58353a977c14de830f4bf0db014aa41"
+      },
+      "transformation": "structured field projection; no abstracts, evidence prose, reviewer identities or private notes"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "public_file": "records/fulltext.csv",
+      "source_file": "literature/screening/fulltext/final/fulltext_screening_final_256.csv",
+      "source_sha256": {
+        "literature/screening/fulltext/final/fulltext_screening_final_256.csv": "d793e79dbafb2cb5b1014f91667ccba832301c956145822bc4eca5b11c92071d"
+      },
+      "transformation": "structured field projection; no abstracts, evidence prose, reviewer identities or private notes"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "public_file": "records/search_inventory.csv",
+      "source_file": "literature/metadata/corpus.csv; literature/metadata/corpus_extended.csv",
+      "source_sha256": {
+        "literature/metadata/corpus.csv": "e2cca49efd7079e6f2ccbb5224f896663446014bfc224be33a3be7168bcf8771",
+        "literature/metadata/corpus_extended.csv": "fa0383b6a93954556036292873bd221ec52889d6ec2b1878fe8e51c9540cffde"
+      },
+      "transformation": "structured field projection; no abstracts, evidence prose, reviewer identities or private notes"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "public_file": "records/primary_duplicates.csv",
+      "source_file": "literature/metadata/duplicates.csv",
+      "source_sha256": {
+        "literature/metadata/duplicates.csv": "b454bc5cf45de7f1274efa4b7fff628fd67e8fcda71bec298b585dad7bd17126"
+      },
+      "transformation": "structured field projection; no abstracts, evidence prose, reviewer identities or private notes"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "public_file": "records/s4_occurrences.csv",
+      "source_file": "literature/metadata/s4_duplicates.csv",
+      "source_sha256": {
+        "literature/metadata/s4_duplicates.csv": "0b58ac348d36d9b075fc887c78b189a6ab24a3e769e0df1d5c0a1f1ddc61fc72"
+      },
+      "transformation": "structured field projection; no abstracts, evidence prose, reviewer identities or private notes"
+    },
+    {
+      "historical_seal_basis": "numerical_verification.input_sha256 or extraction_freeze protected_sha256_before/created_sha256",
+      "public_file": "records/selection_inventory_bridge.csv",
+      "source_file": "literature/screening/fulltext/final/data_extraction_worklist.csv; literature/extraction/data_extraction_population_qcc_de_1_0.csv; data/publications.csv; data/items.csv",
+      "source_sha256": {
+        "literature/extraction/data_extraction_population_qcc_de_1_0.csv": "5d36d3c76fe0428eb8a379b3084e3828adf454a5ebb62040e7a368a38ce328ee",
+        "literature/screening/fulltext/final/data_extraction_worklist.csv": "2f75e4a1832d69092834918da0f858b4dd7764401acb8480402176141afdfa9b"
+      },
+      "transformation": "structured field projection; no abstracts, evidence prose, reviewer identities or private notes"
+    },
+    {
+      "historical_seal_basis": "FT pilot hash from extraction freeze; numerical report records its own earlier input seals",
+      "historical_sha256": {
+        "literature/screening/fulltext/pilot/research_team_ft1_independent_agreement.json": "045ae41f7828cef4052bd26a837d55667ec8b5cab642ea135585d1629abaa6cf"
+      },
+      "public_file": "records/historical_accounting.json",
+      "source_file": "literature/methodology/numerical_verification.json; literature/screening/fulltext/pilot/research_team_ft1_independent_agreement.json",
+      "source_sha256": {
+        "literature/methodology/numerical_verification.json": "a73a52f191b44c084d8d3a908311cfc0e7737c04944d1b2989995d59ebba8d15",
+        "literature/screening/fulltext/pilot/research_team_ft1_independent_agreement.json": "045ae41f7828cef4052bd26a837d55667ec8b5cab642ea135585d1629abaa6cf"
+      },
+      "transformation": "aggregate accounting only; excludes reviewer evaluation rows and private evidence"
+    },
+    {
+      "public_file": "records/title_abstract_original.csv",
+      "source_file": "literature/screening/title_abstract/reconciliation/ta_screening_reconciled_343.csv",
+      "source_sha256": {
+        "literature/screening/title_abstract/reconciliation/ta_screening_reconciled_343.csv": "53779e18eb085fb387389fc948c55b80b58353a977c14de830f4bf0db014aa41"
+      },
+      "transformation": "original structured decisions only, projected from preserved columns in final TA record"
+    }
+  ],
+  "schema_version": 1,
+  "selected_source_sha256": {
+    "literature/extraction/data_extraction_population_qcc_de_1_0.csv": "5d36d3c76fe0428eb8a379b3084e3828adf454a5ebb62040e7a368a38ce328ee",
+    "literature/extraction/protocol/frozen/data_extraction_codebook_qcc_de_1_0.csv": "72affacea71a547b3211e539902fd0b53b4fa9935eabb73b89c274565b2247c3",
+    "literature/extraction/protocol/frozen/data_extraction_protocol_qcc_de_1_0.md": "55d2cb47c9fcd690aa760f472977623015d2da6b24617dabe15aca9d5ebde3e3",
+    "literature/extraction/protocol/frozen/data_extraction_template_qcc_de_1_0.csv": "0ea49a5fa2ec5cc9d8ff271de0715043a2075e7998a5ba54ea7247d76714fbcb",
+    "literature/extraction/protocol/frozen/qcc_de_1_0_freeze_report.md": "1b4c3d62a0232be6c4340845561774b26ef1f1284580a5e1a863bb2d201fa1a5",
+    "literature/extraction/protocol/frozen/rq1_quality_phenomena_template_qcc_de_1_0.csv": "64e1c19c56b4971630d767ae2154a49112b238a100c3217010a5658e2b6989b1",
+    "literature/extraction/protocol/frozen/rq2_vv_techniques_template_qcc_de_1_0.csv": "cb291bde2efabfab2a26d4f6421996ca535160e44ba14fea94b1cf22b0e3a494",
+    "literature/extraction/protocol/frozen/rq3_representations_template_qcc_de_1_0.csv": "ddf09d2c58a69f709fc6df634d350841b080c22b0b8134376b0ddef492b6da80",
+    "literature/extraction/protocol/frozen/rq4_constraints_template_qcc_de_1_0.csv": "bfd756f40dedba3c4c41276894bae9a1b27ba5b94418b95c68ede0c85a837b15",
+    "literature/extraction/protocol/frozen/rq5_operationalization_candidates_template_qcc_de_1_0.csv": "03acd0667ed62c90e17ae8f9cd6586c8326677c6113ddf5a3492262a004a6f4f",
+    "literature/metadata/corpus.csv": "e2cca49efd7079e6f2ccbb5224f896663446014bfc224be33a3be7168bcf8771",
+    "literature/metadata/corpus_extended.csv": "fa0383b6a93954556036292873bd221ec52889d6ec2b1878fe8e51c9540cffde",
+    "literature/metadata/duplicates.csv": "b454bc5cf45de7f1274efa4b7fff628fd67e8fcda71bec298b585dad7bd17126",
+    "literature/metadata/s4_duplicates.csv": "0b58ac348d36d9b075fc887c78b189a6ab24a3e769e0df1d5c0a1f1ddc61fc72",
+    "literature/methodology/literature_review_protocol.tex": "6d2f6c1056164cad6991d541a2c2d348e91424d719117f6cca530553eeeddb2b",
+    "literature/methodology/numerical_verification.json": "a73a52f191b44c084d8d3a908311cfc0e7737c04944d1b2989995d59ebba8d15",
+    "literature/screening/fulltext/final/data_extraction_worklist.csv": "2f75e4a1832d69092834918da0f858b4dd7764401acb8480402176141afdfa9b",
+    "literature/screening/fulltext/final/fulltext_screening_final_256.csv": "d793e79dbafb2cb5b1014f91667ccba832301c956145822bc4eca5b11c92071d",
+    "literature/screening/fulltext/pilot/research_team_ft1_independent_agreement.json": "045ae41f7828cef4052bd26a837d55667ec8b5cab642ea135585d1629abaa6cf",
+    "literature/screening/fulltext/protocol/fulltext_protocol.md": "fdf62c8238ade50a4b998e413959816cbd81b8831e3fa8c5b83128f0d47aef75",
+    "literature/screening/fulltext/protocol/fulltext_protocol_qcc_ft_1_1.md": "1f3b4d9e517c814c49782a6cbdbc133f8e2d92235c5ca68b095968683a547693",
+    "literature/screening/fulltext/protocol/qcc_ft_1_1_deviation_log.md": "2f658039ddd5b37e365e9cbc70ce53f3677737af5db5dc4d71cfa65a0b93be56",
+    "literature/screening/title_abstract/protocol/screening_protocol.md": "915fc815fbad5a4f732e7b264b5111df43b0371ba30e6825c0839056f408f72e",
+    "literature/screening/title_abstract/reconciliation/ta_screening_reconciled_343.csv": "53779e18eb085fb387389fc948c55b80b58353a977c14de830f4bf0db014aa41",
+    "literature/search_protocol.md": "bc2c017eb225a576c3f7ceabc65a1701d9b0ffac95154d118b75d1653aba8828",
+    "literature/search_strings/scopus_s1.txt": "16add53c2af2c63cb115f9fd57a9448d1015997cea0a7aac4c5a33f8b463248f",
+    "literature/search_strings/scopus_s2.txt": "836c8fc2ef3b025552abd96d9c6f29c3f7a88c0283e9355fb928ae1b7646761d",
+    "literature/search_strings/scopus_s3.txt": "af17eba6a88950d0a382653faee9f9567d42571e19ced70319a2c60577d7ed9b",
+    "literature/search_strings/scopus_s4.txt": "57747ebc59e3372ae3716738f72fe13ed273da5f5b2044f43ec4fde0b496bfe8",
+    "literature/search_strings/wos_s1.txt": "79e1fb06b3a0b2d4cc818c6d0c5406b422110e701b769a371ab14012e7484f79",
+    "literature/search_strings/wos_s2.txt": "81c55334ea0351f7d83e6ada8a3dade5f708bdb8c0be9bc07e24b48e3116bb66",
+    "literature/search_strings/wos_s3.txt": "3f159b408f0435f825e447f5cd2efb87a12144d144bccbef9ec660605798a585",
+    "literature/search_strings/wos_s4.txt": "d2c6860b29b316b98856e362edb67227cdda3acccac6980d92fa1d7c99000804",
+    "literature/searches/raw/scopus_s1.bib": "8058cdf981fd6031a814c26f0cfe3d76b91e664c17a50511fd3257bef1112609",
+    "literature/searches/raw/scopus_s2.bib": "ef1b224a711e022dd99b3d9e200fd061d125c4ca2b0657ffcbe7b3083510d5b8",
+    "literature/searches/raw/scopus_s3.bib": "e273d09269b850e46657fb8059921e6dcfa56aa918161bcb8fbbff79974e18ca",
+    "literature/searches/raw/scopus_s4.bib": "0521939c353dd49c89f68a834b1e2e2bdb13e839faa9ac73db84b65c30ca8111",
+    "literature/searches/raw/wos_s1.bib": "f511539c67d3024a7ada3a1583fedad377e0c9e94b7f7be32760220cd17e535e",
+    "literature/searches/raw/wos_s2.bib": "cd251bc4827fac406a0362431cc8737f4838a73d3186fcf1c7d636c026180cc4",
+    "literature/searches/raw/wos_s3.bib": "2ee8f39ea908d59645d316fa7bcd3e9f093f89d86640f849404bdcfaba445646",
+    "literature/searches/raw/wos_s4.bib": "302e7cbcf26662d4b327514d97851be78a21ac1496032d336256e760f9736960",
+    "notes/final_search_corpus_report.md": "85da935beac4fa21fa0d5e5a1ffe869fc84033b0be8f29a3b74574c394a959e0",
+    "notes/literature_corpus_report.md": "86075edd5d0724cee3488bad6691e8cb4472b30393092bc444212c2193565b04",
+    "notes/manual_deduplication_report.md": "92478ea18be7420278ca651fe839cad0bdbcf9b10d61054702b4ff15f21af920",
+    "notes/s4_scopus_analysis.md": "e5142d82ec28d263fa827f17ab82f6b47ff1fb95ea1f1aa7e088e30ca1050d19"
+  },
+  "source_authorities": [
+    "literature/methodology/numerical_verification.json",
+    "literature/extraction/protocol/frozen/qcc_de_1_0_freeze_provenance.json"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "publication_names": {
+    "P01": "Analyzability model: family of experiments",
+    "P02": "Hybrid-software analyzability model",
+    "P03": "SonarQiskit",
+    "P04": "Hybrid quantum--classical fault taxonomy",
+    "P06": "Q-PAC",
+    "P07": "QuMu mutation-based testing",
+    "P08": "Hybrid-system maintainability metrics"
+  },
+  "coding_locators": {
+    "C01": "p.~11, Section~3; pp.~5--8, Section~2",
+    "C03": "p.~11, Figure~4a--b",
+    "C04": "p.~11, Figure~4b",
+    "C05": "p.~5, Figure~2; p.~6, Section~4",
+    "C06": "pp.~5--6, Sections~4--4.3",
+    "C07": "p.~4, Figure~4; p.~5, Section~4.1",
+    "C08": "p.~4, Sections~3--4; p.~6",
+    "C09": "pp.~5--6, Section~4.2",
+    "C10": "p.~18, Section~5, Figure~3; pp.~19--21"
+  },
+  "source_versions_and_dependencies": "\\paragraph{Source versions and evidence dependencies.}\nThe hybrid quantum--classical fault taxonomy uses the September 2026 ACM TOSEM\nversion of record, volume 35(9), Article 291, DOI 10.1145/3788677. Its related\nauthor version is \\href{https://arxiv.org/abs/2502.08739v3}{arXiv:2502.08739v3},\ndated January 20, 2026; no complete textual comparison with that version is\nclaimed. No additional independent full-text verification is claimed here.\nThe SonarQiskit analysis uses the complete author version identified by its\neditorial DOI; no word-for-word comparison with the final publisher layout is\nasserted.\nQ-PAC extends \\emph{Automatic Diagnosis of Quantum Software Bug-Fix Motifs}\n(Kher et al., SEKE 2023)~\\citep{LC0070}, increasing three detectors to seven.\nThat antecedent is distinct from the ASE 2021 differential-testing work\n\\emph{QDiff}~\\citep{LC0214}. The SEKE paper also calls its own framework\n\\emph{Q-Diff}; the shared name does not identify the two publications.\nDetector counts are not defect counts. The contradictory combined $p$-value\nin the analyzability family of experiments is not used. The family of\nexperiments and the earlier IQSOFT analyzability paper share the 4-BScNov\ncohort ($N=109$). SonarQiskit, the hybrid-system maintainability metrics paper,\nand the historically selected \\emph{Implementing an environment for hybrid\nsoftware evaluation} share a metrics/plugin lineage, not three independent\nreplications. The mutation-testing paper's 143- and 144-mutant scenarios remain\nseparate; neither denominator is selected for a pooled result.",
+  "technical_note": "\\paragraph{Technical coding register.}\nThe accompanying reproducibility package retains the complete technical coding\nregister (Table S23 in the archived supplement), including exact category\nidentifiers, versions, and source locators. Its nine positive observations and\nthe contextual SonarQiskit representation example remain distinct, with the\ninterpretation limits summarized above. The register is available at\n\\path{paper/supplement/complementary_bd/v1_1_2/evidence_register.tex}."
+}

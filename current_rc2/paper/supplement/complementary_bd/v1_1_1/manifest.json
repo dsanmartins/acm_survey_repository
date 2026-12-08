@@ -1,0 +1,21 @@
+{
+  "version": "1.1.1-integrated-2026-12-04",
+  "authority": "incoming/INSTRUCCIONES_CODEX_INTEGRACION_QCC_BD_2026-12-04.md",
+  "input_zip_sha256": "e95ebb41f4870343d22c9d6432816e13c8b15126a8ae1b949e21e42e7d3a248c",
+  "historical_manifest_modified": false,
+  "input_package_validated": true,
+  "integration_scope": "Separate layer only; see report for blocked global checks",
+  "hashes": {
+    "P04_TOSEM_original_sha256.txt": "133a7f6474861794471cfbf0fbb40ba46bf2bea6784aebf2541a51fdec8d54f1",
+    "README.md": "fda1901f78a63625323527b0f7730f86f48d3aad29bce9da747c430f3e3fa4c6",
+    "codifications_BD.csv": "3e7a778bc20beca3dde0516c7766e0a80fbb1c1853d723e2ad55adf714353501",
+    "controls_BD.csv": "a2df541aacc6b2639351655604ba1dbe2c70c370ea0c3fd0c8a0e387a7f1499a",
+    "evidence_register.tex": "bb78c0e9369050da11f16a74eb9e1411ce1de87d7d8cfe27919f75129d3a6357",
+    "p04_rq1_mappings.csv": "2204071aa5864d1456bee6c0c37d466f8b34d90db99470985f1b2d7605c2da01",
+    "publications_BD.csv": "00c177253a566c7782f9631003bbc95b41ea054a183382bdfcd44af3d6f8ea34",
+    "references.bib": "ab602deecec001f0d5826b994521292cbce45d14e619fe1b4dd733d64cfa4de0",
+    "section.tex": "d5c7404aad44d7a417974b04aa3ab42dbe793e350a8df874de59f926627e4d0f",
+    "source_fingerprints.csv": "d02691a9c8f27336ae5bc850a5679fe357f7d494d8d5c41fcf345e21b176a06b",
+    "validation.py": "3401d1251906b8145418c79f8adb4d68e1fcbf00c51322dce2fd233656998083"
+  }
+}

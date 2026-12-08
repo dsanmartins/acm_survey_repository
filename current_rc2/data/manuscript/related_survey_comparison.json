@@ -1,0 +1,157 @@
+[
+  {
+    "source_id": "LC0058",
+    "citation_key": "LC0058",
+    "title": "A Survey of Functional Testing and Validation of Quantum Circuits",
+    "pdf_sha256": "4bb8f82184e61b922a0259796b4f5252b12adc992ddec3a45c6cddaf98cbe134",
+    "source_record_ref": "literature/metadata/corpus_extended.csv#LC0058",
+    "scope_and_method": "Circuit testing; technique-led survey",
+    "analytical_dimensions": "Classical-to-quantum testing families",
+    "evidence_and_synthesis": "Compares coverage, assertions, relational and formal techniques",
+    "artifact": "Unverified",
+    "passages": {
+      "scope_and_method": "PDF pp. 1–2, survey highlights",
+      "analytical_dimensions": "PDF pp. 3–13, technique sections",
+      "evidence_and_synthesis": "PDF pp. 12–13, relational testing and conclusions",
+      "artifact": "PDF pp. 1–15; no survey-owned package established"
+    },
+    "boundary": "Positive source descriptions only. No binary omission, novelty, or comparative-effectiveness claim. Artifact availability is not independently verified."
+  },
+  {
+    "source_id": "LC0060",
+    "citation_key": "LC0060",
+    "title": "A Survey on Fuzz Testing for Quantum Computing",
+    "pdf_sha256": "1224d8ffd69d93fb12ccbda39a99baf54796eeb4c9de92f1f29e760fb9842bc9",
+    "source_record_ref": "literature/metadata/corpus_extended.csv#LC0060",
+    "scope_and_method": "Quantum fuzzing; technical survey",
+    "analytical_dimensions": "Generation/mutation; programs and software stacks",
+    "evidence_and_synthesis": "Relates input generation, validity, and differential/metamorphic oracles",
+    "artifact": "Unverified",
+    "passages": {
+      "scope_and_method": "PDF p. 1, Introduction and Section II",
+      "analytical_dimensions": "PDF pp. 1–5, Sections II–IV",
+      "evidence_and_synthesis": "PDF pp. 4–5, compilers, simulators, and challenges",
+      "artifact": "PDF pp. 1–6; cited tool artifacts are not treated as a survey package"
+    },
+    "boundary": "Positive source descriptions only. No binary omission, novelty, or comparative-effectiveness claim. Artifact availability is not independently verified."
+  },
+  {
+    "source_id": "LC0061",
+    "citation_key": "LC0061",
+    "title": "A systematic exploration of quantum software engineering in the NISQ era: Methods, lifecycle practices, and a taxonomy of challenges",
+    "pdf_sha256": "eb0aaa75f9955d549ca02155e537bc25884a2f6e6df3efd9941da371ad18a11d",
+    "source_record_ref": "literature/metadata/corpus_extended.csv#LC0061",
+    "scope_and_method": "General/NISQ engineering; structured search and screening",
+    "analytical_dimensions": "Lifecycle phases; general versus NISQ practices",
+    "evidence_and_synthesis": "Integrates tooling, quality, hardware limits, and research challenges",
+    "artifact": "Unverified",
+    "passages": {
+      "scope_and_method": "PDF pp. 6–8, Section 5",
+      "analytical_dimensions": "PDF pp. 7–8, data extraction; p. 30, Fig. 10",
+      "evidence_and_synthesis": "PDF pp. 24–30, quality comparison and taxonomy",
+      "artifact": "PDF pp. 6–8 and 29–34; no survey-owned package established"
+    },
+    "boundary": "Positive source descriptions only. No binary omission, novelty, or comparative-effectiveness claim. Artifact availability is not independently verified. The source includes preprints in one inclusion statement and excludes non-peer-reviewed work elsewhere; this comparison does not resolve that internal methodological ambiguity."
+  },
+  {
+    "source_id": "LC0152",
+    "citation_key": "LC0152",
+    "title": "Let's do it right the first time: Survey on security concerns in the way to quantum software engineering",
+    "pdf_sha256": "701c81475a5ea12ca1cf3c64e81226b84181b31ea8b5336712895caeb26e7105",
+    "source_record_ref": "literature/metadata/corpus_extended.csv#LC0152",
+    "scope_and_method": "Security; review of languages, platforms, and testing",
+    "analytical_dimensions": "Language features; platforms; bugs and testing",
+    "evidence_and_synthesis": "Connects engineering and testing concerns to security risks",
+    "artifact": "Unverified",
+    "passages": {
+      "scope_and_method": "PDF pp. 2–3, outline and language review",
+      "analytical_dimensions": "PDF pp. 3–7, Sections 3–6",
+      "evidence_and_synthesis": "PDF pp. 6–8, security-oriented extension of testing review and conclusions",
+      "artifact": "PDF pp. 1–10; no survey-owned package established"
+    },
+    "boundary": "Positive source descriptions only. No binary omission, novelty, or comparative-effectiveness claim. Artifact availability is not independently verified."
+  },
+  {
+    "source_id": "LC0161",
+    "citation_key": "LC0161",
+    "title": "Methods and tools to improve quantum software quality: a survey",
+    "pdf_sha256": "6cf3fdbfd2421625f4a669a300b12a19fb29f82c5b1aceda1e329c02cd18d6fe",
+    "source_record_ref": "literature/metadata/corpus_extended.csv#LC0161",
+    "scope_and_method": "Software quality; topic-oriented chapter survey",
+    "analytical_dimensions": "Bug patterns; testing; debugging",
+    "evidence_and_synthesis": "Compares defect resources and assurance methods; identifies challenges",
+    "artifact": "Unverified",
+    "passages": {
+      "scope_and_method": "PDF pp. 1–3, Abstract and Section 12.1",
+      "analytical_dimensions": "PDF pp. 4–16, Sections 12.2–12.4",
+      "evidence_and_synthesis": "PDF pp. 4–8, bug patterns/resources; pp. 17–22, challenges",
+      "artifact": "PDF pp. 1–27; referenced primary artifacts are not a chapter-owned package"
+    },
+    "boundary": "Positive source descriptions only. No binary omission, novelty, or comparative-effectiveness claim. Artifact availability is not independently verified."
+  },
+  {
+    "source_id": "LC0278",
+    "citation_key": "LC0278",
+    "title": "Software architecture for quantum computing systems — A systematic review",
+    "pdf_sha256": "eddf56edc61ed950c50b79cebe28ab5ecc43e8567087a8b7976c9f6de8400c59",
+    "source_record_ref": "literature/metadata/corpus_extended.csv#LC0278",
+    "scope_and_method": "Software architecture; SLR and backward snowballing",
+    "analytical_dimensions": "Architecting activities; notations; patterns; tools",
+    "evidence_and_synthesis": "Study-quality scores; thematic analysis and an architecture toolchain",
+    "artifact": "Package cited",
+    "passages": {
+      "scope_and_method": "PDF pp. 5–8, Section 3",
+      "analytical_dimensions": "PDF pp. 6 and 9–21, RQs and Sections 4–5",
+      "evidence_and_synthesis": "PDF pp. 8–9, quality scoring; pp. 19–21, architecture toolchain/challenges",
+      "artifact": "PDF pp. 7 and 9, replication-package statements; p. 28, package reference"
+    },
+    "boundary": "Positive source descriptions only. No binary omission, novelty, or comparative-effectiveness claim. Artifact availability is not independently verified. The package citation is retained alongside the separate p. 25 statement that no data were used; neither statement establishes that the linked package currently runs or is accessible."
+  },
+  {
+    "source_id": "LC0299",
+    "citation_key": "LC0299",
+    "title": "The quantum frontier of software engineering: A systematic mapping study",
+    "pdf_sha256": "f53de8834fc60820edd90bf1d563dc5c2003cd147b98b9f42124e73bb84ae6db",
+    "source_record_ref": "literature/metadata/corpus_extended.csv#LC0299",
+    "scope_and_method": "QSE field; systematic mapping and snowballing",
+    "analytical_dimensions": "Research types; topics; tools; community; venues",
+    "evidence_and_synthesis": "Quality checklist; cross-tabulated research and technology dimensions",
+    "artifact": "Appendix linked",
+    "passages": {
+      "scope_and_method": "PDF pp. 3–5, Section 3",
+      "analytical_dimensions": "PDF p. 6, Table 2; pp. 7–12, results",
+      "evidence_and_synthesis": "PDF p. 4, appraisal checklist; pp. 7–9, cross-dimensional results",
+      "artifact": "PDF p. 16, Appendix footnote and Data availability"
+    },
+    "boundary": "Positive source descriptions only. No binary omission, novelty, or comparative-effectiveness claim. Artifact availability is not independently verified."
+  },
+  {
+    "source_id": "CP019",
+    "citation_key": "Serrano2022Components",
+    "title": "Quantum Software Components and Platforms: Overview and Quality Assessment",
+    "pdf_sha256": "9d0f5c55431aa31f12f857b143cfc537b1e65201af38581cd4ee5744b832dfbe",
+    "source_record_ref": "literature/metadata/control_papers.csv#CP019",
+    "scope_and_method": "Components/platforms; technology review and appraisal",
+    "analytical_dimensions": "Software-stack components; platforms; quality requirements",
+    "evidence_and_synthesis": "Preliminary requirements-based characterization of platforms",
+    "artifact": "Unverified",
+    "passages": {
+      "scope_and_method": "PDF pp. 1–2, contributions and outline",
+      "analytical_dimensions": "PDF pp. 3–19, component and platform review",
+      "evidence_and_synthesis": "PDF pp. 19–21, Section 4 and Tables 5–6",
+      "artifact": "PDF pp. 1–24; no review-owned package established"
+    },
+    "boundary": "Positive source descriptions only. No binary omission, novelty, or comparative-effectiveness claim. Artifact availability is not independently verified. CP019 is recorded as not recovered in the existing control inventory, has no LC identifier, and is used only as contextual related work; it is not added to the selected review corpus.",
+    "metadata": {
+      "author": "Serrano, Manuel A. and Cruz-Lemus, José A. and Perez-Castillo, Ricardo and Piattini, Mario",
+      "title": "{Quantum Software Components and Platforms: Overview and Quality Assessment}",
+      "journal": "ACM Computing Surveys",
+      "year": "2022",
+      "volume": "55",
+      "number": "8",
+      "articleno": "164",
+      "numpages": "30",
+      "doi": "10.1145/3548679"
+    }
+  }
+]

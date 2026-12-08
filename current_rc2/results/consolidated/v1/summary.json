@@ -1,0 +1,21 @@
+{
+  "activation_authorized": true,
+  "analytical_evidence_groups": 241,
+  "bibliographic_analytical": 242,
+  "bibliographic_item_bearing": 240,
+  "bibliographic_selected": 243,
+  "categories": 86,
+  "category_changes": 0,
+  "classification_transfers": 0,
+  "figure4_cells": 28,
+  "figure4_evidence_group_union": 160,
+  "figure4_items": 381,
+  "independence_of_other_groups": "NOT_ASSERTED",
+  "item_bearing_evidence_groups": 239,
+  "items": 1554,
+  "memberships": 3700,
+  "scopes": 5492,
+  "selected_evidence_groups": 242,
+  "selection_decisions_changed": 0,
+  "status": "PASS_CONSOLIDATED_VIEW_V1"
+}

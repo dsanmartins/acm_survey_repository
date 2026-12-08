@@ -1,0 +1,124 @@
+{
+  "status": "EDITORIAL_SCIENTIFIC_FIGURE_PROPOSALS_NOT_FINAL_APPROVAL",
+  "kind": "a",
+  "parameters": {
+    "width_in": 6.5,
+    "height_in": 5.4,
+    "dpi": 300,
+    "font": "DejaVu Sans",
+    "body_pt": 9.9,
+    "heading_pt": 10.7,
+    "title_pt": 11.5,
+    "small_pt": 9.9,
+    "ink": "#203648",
+    "blue": "#edf5fa",
+    "line": "#7294aa",
+    "amber": "#fff3df",
+    "amber_line": "#b77b25",
+    "gray": "#f1f3f5",
+    "interpretation": "#f0f5ef",
+    "margin_in": 0.1,
+    "stroke_pt": 0.8,
+    "reported_fill": "#f3f7fa",
+    "reported_edge": "#7893a4",
+    "interpretation_fill": "#f4f7f1",
+    "interpretation_edge": "#82947b",
+    "prospective_fill": "#fbf7ef",
+    "prospective_edge": "#b6a082",
+    "reported_heading": "#355c75",
+    "interpretation_heading": "#4e6247",
+    "prospective_heading": "#7c6137",
+    "metadata_ink": "#526547",
+    "reported_line": "solid",
+    "interpretation_line": [
+      0,
+      [
+        1.2,
+        1.6
+      ]
+    ],
+    "prospective_line": [
+      0,
+      [
+        4,
+        2
+      ]
+    ],
+    "border_pt": 0.65,
+    "corner_radius_in": 0.025,
+    "box_pad_in": 0.012,
+    "category_heading_pt": 10.0,
+    "left_width_in": 3.12,
+    "right_width_in": 3.0,
+    "column_left_in": 0.1,
+    "column_right_in": 3.4,
+    "epistemic_legend": "Solid blue: findings from the literature; dotted green: author interpretation; dashed amber: prospective evaluation"
+  },
+  "relationship_policy": "Analytical groupings are reviewer interpretations; no causal edges, category pairings or approved cross-item links.",
+  "inputs": {
+    "data/manuscript/phase3d_integration_design.json": "5f67e38a546f60baef08b001fc50623e37829c140a734b467465c1d8c4b289c8",
+    "results/consolidated/v1/coverage.csv": "fb964134ae09bf5a6fc03138e88c63e687c75e632086a9b585dcc43e5431c7b1",
+    "results/consolidated/v1/category_support.csv": "6edce7f5d8a9f06e9feda2ec47eab4237da1ab1b47c9001dc1fcca8092732261",
+    "results/consolidated/v1/summary.json": "49b53169fa2e67e1d5af0e7f819ac0dd83a97b9edf619863172849cea15f8f61",
+    "paper/sections/05_results.tex": "526e08d14fb0741e9687d34dc7f57858681cb5e9e1103bb11a519f3c697b78ce",
+    "paper/sections/06_cross_rq_synthesis.tex": "24d968319313fd1957ba556c58cbeb57627cc923db89a0ddeec110ba796c3f20",
+    "paper/sections/07_discussion.tex": "6c6e3975aa81656ad93ef161e00fa69ea6905780182184d026f8d403a67c9b47",
+    "paper/presentation_tables/rq_synthesis_overview.tex": "835178ec237f6f7a726630840639ceae0c3c9e9506bea706feeaa22546b10099",
+    "data/manuscript/representation_comparison.json": "cfe0cf9e4150053053cf1938fb8777c5791a1267862bea353b5e98996dd81af2",
+    "paper/CROSS_RQ_CLAIM_EVIDENCE_MATRIX.csv": "f177a2ebfd58eeea8de1f8e7fe3eb0379fa0d14f46410ac7f93d64f282abded7"
+  },
+  "code": {
+    "paper/figure_sources/rq_integration_common.py": "c4e8310bd811359af72cb66e4ca04f46202e2b6c19eee9ec379db54fc3f7fd66",
+    "paper/figure_sources/rq_integration_a.py": "5a262efe9301d41aa8022ee91f514c1bbd7c0ea99abeba8dceeb24d8e557358d"
+  },
+  "environment": {
+    "python": "3.14.8",
+    "matplotlib": "3.10.8",
+    "font_file": "DejaVuSans.ttf",
+    "font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+  },
+  "outputs": {
+    "rq_integration_a.pdf": "3df8ae08baa0c4171651a0b4f17a40f91dd94aa825a4d5a93b42e16deccfa5de",
+    "rq_integration_a.svg": "5872ec8c54ea58bf2972173b4880988ca3912576e9ec91498e8b7ac1119639cf",
+    "rq_integration_a.png": "55bc9f8b27063d2fcb82ccb305a86978d4d62b8d152717b939c64fb80e184076"
+  },
+  "layout": {
+    "canvas_inches": [
+      6.5,
+      5.4
+    ],
+    "minimum_font_pt": 9.9,
+    "text_overlap_count": 0,
+    "text_outside_canvas": 0,
+    "text_outside_panels": 0,
+    "arrowheads": 0,
+    "labels": [
+      "Complementary evidence, shared assessment questions",
+      "FINDINGS FROM THE LITERATURE",
+      "AUTHORS' INTERPRETATION",
+      "RQ1  Reported problems",
+      "Artifacts, manifestations, provenance\nEncountered vs. constructed evidence",
+      "RQ2  Assessment methods",
+      "Generation, oracles, analysis, proof\nVerdicts depend on target and context",
+      "RQ3  Represented information",
+      "Entities, relations, state abstractions\nFamily and role coverage are partial",
+      "RQ4  Validation conditions",
+      "Obligations and reported checkability\nReported mechanisms and their premises",
+      "What does a verdict address?",
+      "Perspectives: RQ1, RQ2, RQ4",
+      "Distinguish the reported problem,\ncondition, and assessment target.",
+      "Which information is needed?",
+      "Perspectives: RQ2, RQ3, RQ4",
+      "Contrast represented information with\nneeded premises or observations.",
+      "What transfers across artifacts?",
+      "Perspectives: RQ2, RQ3, RQ4",
+      "Artifact-level results alone do not\nestablish transformation preservation.",
+      "These questions support interpretation across complementary evidence dimensions.",
+      "RQ5  Literature-informed opportunities",
+      "Source-explicit candidates",
+      "Author-derived candidates",
+      "PROSPECTIVE: INDEPENDENT EVALUATION",
+      "Expressibility does not establish implementation or effectiveness."
+    ]
+  }
+}

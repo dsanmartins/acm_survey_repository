@@ -1,0 +1,89 @@
+\section{Survey Methodology}
+\label{sec:methodology}
+To compare assessment claims, we first needed publications relevant to the five perspectives and then source-located evidence that retained their differences. Database searches and eligibility assessment assembled the corpus; extraction and synthesis organized its findings. The following account distinguishes those procedures and their evidential limits.
+
+\subsection{Survey objectives and research questions}
+Our aim is to characterize the evidence available for assessing quantum-software quality. Problems identify what is at issue, mechanisms how it is assessed, representations what information is available, and conditions what must hold. Considering these perspectives together makes it possible to examine the support for a conclusion and the information still needed for model-level checking. These concerns lead to five questions:
+\begin{description}
+\item[RQ1] What quality problems are reported in quantum software, and what is known about their manifestations, affected artifacts, and supporting evidence?
+\item[RQ2] What techniques and mechanisms are reported for assessing quantum-software quality, and which artifacts, properties, and contexts do they address?
+\item[RQ3] What information do representations of quantum software make explicit, and how are these representations used?
+\item[RQ4] What validation conditions are reported for quantum software, and what is known about their formulation and checkability?
+\item[RQ5] What opportunities for model-level quality checking arise from the surveyed evidence, and what remains to be evaluated?
+\end{description}
+RQ1 covers reported faults, smells, diagnostic indicators, and constructed examples, distinguishing their supporting evidence from general causal explanations of naturally occurring defects. RQ2 retains the targets and contexts of testing, debugging, program analysis, and formal reasoning, including lifecycle phases and execution environments. RQ3 examines represented information and its reported uses, providing context for the conditions considered in RQ4. These questions do not presume a general correspondence between their categories. RQ5 distinguishes source-explicit conditions from author-derived opportunities, including proposed mutations and benchmark scenarios whose implementation and evaluation remain separate questions.
+
+\subsection{Search strategy and study identification}
+Figure~\ref{fig:selection} summarizes the identification and selection process. We conducted three complementary thematic search strategies, designated S1--S3, in Scopus and Web of Science on September 30, 2026. Each addressed a different aspect of quantum software engineering through database-specific queries. S1 combined quantum-software and programming terms with faults, testing, static analysis, and validation; S2 addressed modeling, model-driven engineering, metamodels, domain-specific languages, and the Unified Modeling Language (UML); and S3 targeted constraints, invariants, and structural or model-level validation within a software-engineering or modeling context. The queries used Scopus's \texttt{TITLE-ABS-KEY} and Web of Science's \texttt{TS} search fields. The eight complete database-specific queries for S1--S4, together with their recorded execution dates, are provided in the supplement under \emph{Verbatim query strings} and preserved in the companion repository.
+
+The primary searches returned 508 database entries, representing 320 unique candidates after removal of 188 duplicates. A search-coverage check against 33 known references found that the primary searches recovered 14, providing the context for a fourth, supplementary strategy (S4) on October 1, 2026. S4 expanded vocabulary to bug-fix patterns, smells, feature and variability models, modeling strategies, and model-level, structural, or configuration constraints. Its 41 entries represented 26 unique publications after 15 duplicates were removed; three overlapped the primary set, leaving 23 new candidates. Four more known references were recovered. The resulting 18/33 recovery characterizes that comparison set rather than search completeness; S4 expanded database queries rather than performing citation snowballing.
+
+The 508 primary and 41 supplementary search results therefore yielded 549 database entries and 343 unique candidate publications. Deduplication used normalized digital object identifier (DOI) or database accession identity, or an exact normalized title with compatible year and first-author information. Ambiguous identities were not merged automatically. The PRISMA 2020 (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) correspondence concerns retrospective reporting~\cite{Page2021PRISMA}. The protocol specified no publication-year restriction; the supplement documents the limits of the retained interface settings and execution-time information.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=.94\linewidth]{figures/study_selection_clean.pdf}
+	\caption{Identification and selection of 243 publications from 549 database entries and 343 unique candidates. The flow distinguishes title-and-abstract screening, full-text scientific exclusions, and three retrieval or bibliographic-identity exceptions.}
+	\Description{Flow from 549 database entries to 343 unique candidates, with 87 excluded at title-and-abstract screening and 256 considered for full-text review. Two unavailable full texts and one bibliographic-identity exception leave 253 scientifically assessed publications, with ten scientific exclusions and 243 selected publications. Retrieval and identity exceptions are not scientific exclusions.}
+	\label{fig:selection}
+\end{figure}
+
+A subsequent targeted corpus-coverage assessment identified seven additional eligible primary publications, documented separately in the supplement under \emph{Complementary source evidence and coverage sensitivity}. It was not an exhaustive rerun of S1--S4. The historical 243-publication selection and summaries remain unchanged.
+
+\subsection{Eligibility criteria and study selection}
+\paragraph{Eligibility criteria.}
+Eligibility required a quantum-software subject, a relevant survey contribution, and a software-engineering perspective (Table~\ref{tab:eligibility-criteria}). All three were necessary, but the evidence required differed by stage: potential relevance sufficed for title-and-abstract screening, while full-text assessment required substantive support. Primary research, conceptual work, and substantive secondary studies could qualify. This scope allowed relevant contributions without requiring empirical evaluation or compatibility with a model-level checker.
+
+\begin{table}[!htbp]
+\caption{Eligibility criteria for the original screening process.}
+\label{tab:eligibility-criteria}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}p{.065\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{ID} & \textbf{Condition applied to the publication}\\
+\midrule
+I1 & The publication substantively addresses quantum software, programs, or circuits from a software perspective, including hybrid quantum--classical systems.\\
+I2 & It contributes findings, methods, or reasoned synthesis on software-quality phenomena, assessment techniques, software representations, or validation conditions.\\
+I3 & The relevant contribution takes a software-development, analysis, testing, modeling, validation, or software-quality perspective.\\
+\midrule
+E1 & The work concerns quantum physics, information theory, chemistry, or mathematics without a substantive quantum-software engineering contribution.\\
+E2 & Quantum computing appears only as an application, workload, example, or peripheral context, without a substantive quantum-software contribution.\\
+E3 & The contribution is limited to hardware, physical-error control, or device assessment, including hardware-oriented simulation, without an independently substantive software-level contribution.\\
+E4 & Compilation, transpilation, optimization, routing, mapping, scheduling, synthesis, or allocation is the sole focus, without a substantive contribution to software faults, testing, modeling, validation, or quality.\\
+E5 & A search term has a non-software or otherwise out-of-scope meaning in the publication.\\
+E6 & The record is an aggregate or non-study item, such as a proceedings volume, index, or front matter, without its own identifiable contribution relevant to the survey.\\
+E7 & The same bibliographic publication is already represented by another candidate record.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+I3 concerns the perspective of the contribution; E1 identifies quantum research without that substantive software contribution, whereas E2 applies when quantum computing supplies only an application or incidental context. Application, hardware, compilation, or publication-format labels alone did not determine eligibility. For exclusions, the most directly supported reason was recorded as the primary code. Retrieval or unresolved identity problems remained separate from scientific exclusion. E7 concerned the identity of a bibliographic publication, not distinct publications later found to repeat scientific evidence.
+
+\paragraph{Screening and selection.}
+Initial title-and-abstract assessments were automated. A researcher reviewed all 36 initially uncertain records and a targeted sample of 40 definitive assessments: 20 initial inclusions and 20 initial exclusions. The retained audit summary records 33 agreements and seven reconciled cases in that sample; the supplement describes the available annotations and their limits. After reconciliation, 87 candidates were excluded and 256 advanced to full-text assessment, comprising 255 retained publications and one unresolved case.
+
+Two full texts were unavailable and one bibliographic-identity problem prevented assessment, leaving 253 assessable publications. A separate 12-record full-text calibration compared initial automated and researcher judgments before the main assessment of the other 241 publications. The pilot recorded agreement on 11 decisions, with Cohen's $\kappa=47/59\approx0.797$. This is researcher--automated agreement within that pilot, not agreement between two human reviewers or corpus-wide screening accuracy. These checks and the extraction pilot below provided targeted human oversight, not independent double assessment of every publication.
+
+The final full-text screening round is dated October 9, 2026. One record remained uncertain because none of the original exclusion reasons covered its documented lack of a substantive contribution to the survey topics. On November 5, an additional exclusion reason was documented and applied to that record using the existing evidence, without another full-text assessment. This resolved the pending case without changing the 243 selected publications. Effective accounting comprises ten scientific exclusions and 243 selected publications among the 253 assessed, alongside the same three retrieval or identity exceptions. Figure~\ref{fig:selection} summarizes these selection outcomes. Classification coverage of the extracted evidence is reported in Supplementary Table~S8.
+
+\subsection{Data extraction and synthesis}
+A reconciled 20-publication pilot informed extraction and coding. To retain the basis for each classification, we recorded what publications report, with supporting passages and locators (pages, sections, tables, and figures) for problems, methods, representations, conditions, and potential model-level checks. Distinguishing not reported, not applicable, and unclear information preserved different evidence states. Automated drafts and candidate classifications received the researcher oversight described in Section~3.5.
+
+Findings were organized under Section~\ref{sec:taxonomic-framework}'s categories. An extracted item is a source-located finding or mechanism. An item--axis scope is a classification opportunity; a membership is an approved positive assignment to an exact category and version. Category frequencies count distinct evidence groups and overlap across questions. The historical selection contains 243 publications. Two conference publications repeat the same MorphQ++ evidence; both remain selected, but that evidence forms one group, represented by the Automated Software Engineering Workshops (ASEW) publication~\cite{LC0173}. This consolidation applies only to that pair and assumes no broader statistical independence. The supplement details classification and quantitative summaries: Table~S8 covers counting units and classification coverage; Table~S10 describes publication composition.
+
+The complementary layer separates publication, coding, issue, and experiment units. Shared cohorts and tool lineages are not independent replications. Four complementary RQ1 family assignments are approved, while one remains pending. Nine RQ2--RQ4 codings retain their reservations. The complementary layer adds no implemented RQ5 validators.
+
+Synthesis used source-specific examples to compare quality properties, mechanisms, representations, and support for validation claims. This approach permits conceptual contrasts while retaining the distinction between co-reporting and a direct association. RQ5 likewise separates source-explicit conditions from author-proposed mutations and benchmarks. The contrasts informed the seven-field reporting proposal in Section~\ref{sec:synthesis-representation}, whose status follows from interpretive synthesis rather than empirical validation.
+
+\subsection{AI-assisted research activities and researcher oversight}
+\label{sec:ai-research-usage}
+This study was predominantly conceived, executed, and synthesized by the human authors, who employed generative AI in a strictly circumscribed supporting role. To streamline early workflow stages, an AI tool assisted with preliminary title-and-abstract screening (a 30-record pilot plus 313 records), initial full-text assessments, draft extraction forms, and candidate classifications. Rather than relying on automated outputs as standalone judgments, the authors established targeted human verification gates: a researcher independently resolved all 36 borderline screening cases, audited stratified samples (20 inclusions and 20 exclusions), conducted a 12-record independent full-text comparison, and reconciled a 20-publication extraction pilot using versioned protocols and explicit source locators before approving the final classifications. These quality-control measures represent structured, bounded audits rather than exhaustive dual-human screening or extraction across the entire corpus.
+
+Generative AI was also used to assist with Python analytical and plotting scripts, unit tests, and the assembly of the replication package, whereas the overarching seven-field interpretive framework was formulated by the authors during manuscript refinement. Deterministic execution checks and author inspections verified the computational pipeline, though without retrospectively reconstructing unlogged prompt histories or constituting a formal appraisal of primary study quality. Throughout the investigation, the human authors maintained intellectual control and assume complete responsibility for all methodological choices, results, and conclusions.
+
+\subsection{Evidence boundaries and reproducibility}
+The companion materials provide queries, selection records, bibliographic identifiers, source-located classifications, and aggregate-reconstruction scripts. Licensed exports, copyrighted full texts, and complete private reviewer histories are not redistributed. Numerical reconstruction of the curated evidence does not repeat the historical searches or assessments. Versioned complementary approvals, locators, and pending assignments remain separate from historical aggregates.
+
+The reproducibility scope follows the synthesis units: source findings support documented observations, conceptual comparisons relate their obligations, and proposals identify subsequent evaluation questions. Counts describe the curated evidence rather than defect prevalence or comparative effectiveness. Section~\ref{sec:threats} develops the resulting corpus-coverage, classification, and interpretation limits.

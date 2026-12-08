@@ -1,0 +1,11 @@
+# Bounded RC2 reproduction and historical controls
+
+The current researcher instruction explicitly approves RC2. Its accepted provisional ACM metadata is retained without review. The 35-page main and 53-page e2 supplement are the document baselines; no scientific or editorial change is part of this repository update.
+
+The existing public analytical workflow and root scientific CSVs are retained. The additive current_rc2/ namespace preserves native inputs and the approved consolidated projection without overwriting historical authorities. `make verify-rc2` checks exact consolidated outputs and current table presentation separately. Full-context historical controls can still fail for original literal expectations, reference-label differences, the context bibliography seal, omitted operating documents, and the private approval receipt. None is edited or converted into a PASS. `make historical-rc2` records actual exits; it is not an all-green certification target.
+
+Exact Python 3.14.8 is not installed in the tested environment (3.14.10 is used). The first older RC1 native pdfLaTeX SIGSEGV remains undiagnosed; later successful attempts do not erase it. The old candidate.zip anomaly remains a historical observation unrelated to the newly inventoried archive. Native historical source reassessment, licensed database retrieval, private reviewer histories and primary-study experiments are outside public reconstruction.
+
+Conceptual F4 is pending; the RQ2 family–level relation remains blocked and its null cells are not observed zeros; 58 proposed RQ5 associations remain undecided; CASE-06 remains pending while four P04 canonical memberships are retained. Unperformed independent evaluation of the seven-field schema remains explicit in the unchanged manuscript. None of these is resolved by packaging or a successful numerical comparison.
+
+The original published-witness manifest remains under history/published_v2.0.0/MANIFEST_SHA256.csv, with its original file identities. The new root MANIFEST_SHA256.csv inventories only this prepared public distribution. It is a distinct derived delivery manifest, not a reseal of scientific input hashes. The outer package has its own complete SHA256SUMS.

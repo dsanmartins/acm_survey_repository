@@ -1,0 +1,126 @@
+{
+  "status": "EDITORIAL_SCIENTIFIC_FIGURE_PROPOSALS_NOT_FINAL_APPROVAL",
+  "relationship_policy": "Analytical groupings are reviewer interpretations; no causal edges, category pairings or approved cross-item links.",
+  "inputs": [
+    "results/consolidated/v1/coverage.csv",
+    "results/consolidated/v1/category_support.csv",
+    "results/consolidated/v1/summary.json",
+    "paper/sections/05_results.tex",
+    "paper/sections/06_cross_rq_synthesis.tex",
+    "paper/sections/07_discussion.tex",
+    "paper/presentation_tables/rq_synthesis_overview.tex",
+    "data/manuscript/representation_comparison.json",
+    "paper/CROSS_RQ_CLAIM_EVIDENCE_MATRIX.csv"
+  ],
+  "lenses": [
+    {
+      "rq": "RQ1",
+      "title": "Reported problems",
+      "items": 490,
+      "groups": 119,
+      "body": [
+        "Artifacts, manifestations, provenance",
+        "Encountered vs. constructed evidence"
+      ],
+      "support": "Section 5.1; Supplementary Table S1"
+    },
+    {
+      "rq": "RQ2",
+      "title": "Assessment methods",
+      "items": 449,
+      "groups": 181,
+      "body": [
+        "Generation, oracles, analysis, proof",
+        "Verdicts depend on target and context"
+      ],
+      "support": "Section 5.2; Supplementary Table S2"
+    },
+    {
+      "rq": "RQ3",
+      "title": "Represented information",
+      "items": 197,
+      "groups": 140,
+      "body": [
+        "Entities, relations, state abstractions",
+        "Family and role coverage are partial"
+      ],
+      "support": "Section 5.3; Supplementary Tables S3 and S8"
+    },
+    {
+      "rq": "RQ4",
+      "title": "Validation conditions",
+      "items": 371,
+      "groups": 142,
+      "body": [
+        "Obligations and reported checkability",
+        "100/371: checkability not reported"
+      ],
+      "support": "Section 5.4; Supplementary Table S4"
+    }
+  ],
+  "joint_questions": [
+    {
+      "title": "What does a verdict address?",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ4"
+      ],
+      "body": [
+        "Distinguish the reported problem,",
+        "condition, and assessment target."
+      ],
+      "status": "GROUNDED_ANALYTICAL_COMPARISON_NOT_ITEM_MAPPING",
+      "support": "Sections 6.1 and 6.2"
+    },
+    {
+      "title": "Which information is needed?",
+      "rqs": [
+        "RQ2",
+        "RQ3",
+        "RQ4"
+      ],
+      "body": [
+        "Contrast represented information with",
+        "needed premises or observations."
+      ],
+      "status": "GROUNDED_ANALYTICAL_COMPARISON_NOT_ITEM_MAPPING",
+      "support": "Sections 6.2 and 7.2"
+    },
+    {
+      "title": "What transfers across artifacts?",
+      "rqs": [
+        "RQ2",
+        "RQ3",
+        "RQ4"
+      ],
+      "body": [
+        "Artifact-level results alone do not",
+        "establish transformation preservation."
+      ],
+      "status": "GROUNDED_ANALYTICAL_COMPARISON_NOT_ITEM_MAPPING",
+      "support": "Sections 6.3 and 7.2"
+    }
+  ],
+  "rq5": {
+    "items": 47,
+    "groups": 39,
+    "source_explicit": 18,
+    "author_derived": 29,
+    "support": "Section 5.5; Supplementary Table S5",
+    "pending_pairings": 58,
+    "pending_status": "UNDECIDED_NOT_APPROVED_LINKS"
+  },
+  "case_b": {
+    "publication": "LC0110",
+    "name": "QASMInfer",
+    "problem": "Incorrect commutation analysis",
+    "problem_support": "LC0110-RQ1-001; PDF p. 10, Table III bug 1",
+    "assessment_support": "LC0110-RQ2-002; PDF pp. 8\u20139, Figure 11b; Section 6.2 worked profile",
+    "relationship": "SAME_PUBLICATION_ONLY_NO_DEFECT_TO_MECHANISM_MAPPING",
+    "samples": 1024,
+    "rejection_threshold": 0.01,
+    "observed_verdict": "NOT_REPORTED_HERE",
+    "prospective_status": "SURVEY_AUTHOR_INTERPRETATION_NOT_NEW_CLASSIFIED_ITEM_OR_IMPLEMENTED_CHECK"
+  }
+}

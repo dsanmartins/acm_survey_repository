@@ -1,0 +1,145 @@
+
+\section*{Complementary source evidence and coverage sensitivity}
+\label{sec:complementary-evidence}
+
+\paragraph{Scope and provenance.}
+The historical Scopus and Web of Science identification and selection records (S1--S4,
+30 September--1 October 2026) are preserved without modification: 243 publication
+records remain in the original selected corpus. A later, explicitly separated
+coverage inspection identified seven additional primary publication records
+satisfying the study's substantive quantum-software quality criteria. The
+complementary bibliographic inventory therefore contains seven publications,
+which gives 243 historical and seven supplementary publications (250 in total).
+These are publication records, not 250 statistically independent empirical
+studies. The supplementary inspection was targeted to sources identified during
+coverage reconciliation; it must not be construed as a repeat of the original
+searches or an exhaustive replacement search strategy.
+
+\paragraph{Source contributions.}
+Table~\ref{tab:bd-sources} lists the seven publications and their distinct
+contributions. A publication can inform more than one research question;
+reported findings and the mechanisms used to assess them are not treated as
+interchangeable evidence units.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.45\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}@{}}
+\caption{Additional primary sources in the complementary evidence inventory.}\label{tab:bd-sources}\\
+\toprule
+Source & Evidence relevant to the survey & Main limitation or overlap\\
+\midrule\endfirsthead
+\multicolumn{3}{l}{\emph{Table continued}}\\\toprule
+Source & Evidence relevant to the survey & Main limitation or overlap\\\midrule\endhead
+Analyzability model: family of experiments~\citep{BDP01}, Empirical Software Engineering; \href{https://doi.org/10.1007/s10664-026-10825-3}{DOI} & Family of four experiments on the quantum component of an analyzability model. & One cohort overlaps the 2025 paper; not four independent replications of the entire hybrid model.\\
+Hybrid-software analyzability model~\citep{BDP02}, IQSOFT; \href{https://doi.org/10.5220/0013533800004525}{DOI} & Initial comprehension-based assessment of the model's quantum component. & The 109-participant cohort is reused in the 2026 report.\\
+SonarQiskit~\citep{BDP03}, SoftwareX; \href{https://doi.org/10.1016/j.softx.2026.102767}{DOI} & SonarQiskit static source analysis and operational Quality Gate examples. & Functional checks do not establish empirical validity of the chosen thresholds.\\
+Hybrid quantum--classical fault taxonomy~\citep{BDP04}, ACM TOSEM; \href{https://doi.org/10.1145/3788677}{DOI} & Taxonomy of hybrid software faults supported by 133 GitHub records and 52 interview-sourced reports. & Provenance groups remain distinct; the five examples below are not the full dataset.\\
+Q-PAC~\citep{BDP06}; \href{https://doi.org/10.48550/arXiv.2311.17705}{DOI} & AST-based comparison of buggy/fixed Qiskit pairs, with seven detectors. & Proof of concept; a source-reported false positive prevents claims of complete semantic checking.\\
+QuMu mutation-based testing~\citep{BDP07}, IQSOFT; \href{https://doi.org/10.5220/0013561000004525}{DOI} & Mutation-based assessment using Quirk/Qiskit and operational distribution-comparison rules. & Mutation examples are not naturally observed faults; 143 and 144 mutants refer to different scenarios and are not combined.\\
+Hybrid-system maintainability metrics~\citep{BDP08}, Journal of Universal Computer Science; \href{https://doi.org/10.3897/jucs.99348}{DOI} & Quantum/hybrid maintainability measures and an early SonarQube/Qiskit prototype. & Technical continuity with the already-selected evaluation environment and later SonarQiskit.\\
+\bottomrule
+\end{longtable}
+
+\subsection*{RQ1: source-linked examples and phenomenon categories}
+\label{sec:bd-rq1}
+
+The TOSEM taxonomy distinguishes the architectural location of a fault from its
+symptom and the provenance of the supporting evidence. We retain the survey's
+original axes rather than substituting TOSEM's seven architectural categories
+for the survey's phenomenon-family categories. The five cases in
+Table~\ref{tab:bd-rq1-cases} are \emph{illustrative, purposively traced GitHub
+reports} linked from the article's publisher PDF (pp.~17--21, Tables~4, 7--10).
+Each public issue has a distinct repository identifier. Four reports have confirmed
+phenomenon-family assignments in the complementary layer; the remaining report
+has no confirmed assignment because the underlying mechanism is unresolved.
+These are classifications of existing illustrative reports, not additional
+publications or independent experiments. The research team has not independently
+reproduced these defects.
+
+\input{supplement/complementary_bd_editorial/v1_1_2_e2/p04_family_table}
+
+Two other TOSEM subcategories were retained only as contextual evidence in
+this targeted crosswalk: conceptualisation/Ansatz, for which the article
+reports interview-sourced cases, and API deprecation, for which the article
+provides an aggregate distribution and a linked example. Neither is
+promoted to an additional positive item in the present five-case analysis.
+The full TOSEM record comprises 133 GitHub-mined faults and 52 reports elicited
+by interview. Those are distinct provenance strata and cannot be summed as
+185 independently reproduced failures. The five linked instances above are a
+subset of the GitHub evidence, not five additional cases on top of 133.
+
+\subsection*{RQ2--RQ4: complementary coded evidence}
+\label{sec:bd-rq2-rq4}
+
+Table~\ref{tab:bd-codings} summarizes the evidence-bearing mechanisms,
+representations, and conditions in the complementary sources. Labels denote
+existing taxonomy families or descriptors. The table contains nine classified observations with the interpretation limits shown. SonarQiskit's input programs provide contextual evidence only, not a positive representation assignment (author version, pp.~7--8, Section~2.2). A row is a coded observation,
+not an independently verified experimental finding. An input program
+inspected by sensors is not, by itself, a distinct substantive representation.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}>{\raggedright\arraybackslash}p{0.18\linewidth}@{}}
+\caption{Additional reported evidence organized under the existing RQ2--RQ4 taxonomy.}\label{tab:bd-codings}\\
+\toprule
+Source/RQ & Reported mechanism or condition & Taxonomic reading & Interpretation limit\\
+\midrule\endfirsthead
+\multicolumn{4}{l}{\emph{Table continued}}\\\toprule
+Source/RQ & Reported mechanism or condition & Taxonomic reading & Interpretation limit\\\midrule\endhead
+SonarQiskit / RQ2\newline p.~11, Section~3; pp.~5--8, Section~2 & Source sensors compute quantum circuit metrics. & Static analysis and linting; static mode. & Functional correctness of metric calculation is not construct validity.\\
+SonarQiskit / RQ4\newline p.~11, Figure~4a--b & Example Quality Gate fails above 30 total qubits. & Resource constraint; checkability reported as yes. & Configured threshold, not empirically calibrated quality boundary.\\
+SonarQiskit / RQ4\newline p.~11, Figure~4b & Example Quality Gate fails above 50 quantum cyclomatic complexity. & Structural constraint; checkability reported as yes. & Same illustrative gate, not an independent validation.\\
+Q-PAC / RQ2\newline p.~5, Figure~2; p.~6, Section~4 & AST and syntax filters classify changes in before/after Qiskit files. & Static analysis and linting; static mode. & Heuristic pattern detection, not guaranteed semantic repair.\\
+Q-PAC / RQ3\newline pp.~5--6, Sections~4--4.3 & ASTs provide an intermediate representation for comparing edits. & Substantive program/intermediate representation; internal analysis and reasoning roles. & No new user-facing modeling language is claimed.\\
+QuMu / RQ2\newline p.~4, Figure~4; p.~5, Section~4.1 & Mutation operators are applied and mutants executed. & Mutation-based assessment; dynamic mode. & Mutants are constructed, not naturally observed defects.\\
+QuMu / RQ3\newline p.~4, Sections~3--4; p.~6 & Quirk/JSON circuits are transformed into Qiskit for tests. & Substantive program/intermediate representation; transformation and testing roles. & No formal equivalence proof of translation is reported.\\
+QuMu / RQ4\newline pp.~5--6, Section~4.2 & Frequency distributions are compared using a tolerance. & Probabilistic/statistical condition; checkability reported as yes. & Operational tolerance, not a demonstrated general hypothesis test.\\
+Maintainability metrics / RQ2\newline p.~18, Section~5, Figure~3; pp.~19--21 & Initial SonarQube/Qiskit plugin performs static metrics analysis. & Static analysis and linting; static mode. & Shared development lineage with the already-selected evaluation environment and SonarQiskit.\\
+\bottomrule
+\end{longtable}
+
+The corpus also includes experimental work on the analyzability of quantum
+circuits. The 109-participant \emph{4-BScNov} cohort reported in the IQSOFT
+paper is reused in the larger family of experiments and is therefore one
+cohort, not independent evidence twice. The articles' statistical results are
+not repurposed as software validation conditions without an explicitly
+assessed software-level rule. Similarly, configuration examples are not taken
+to validate universal quality thresholds. No implemented and independently
+evaluated model-level checker is added to RQ5 by these records.
+
+\paragraph{Quantitative boundary.}
+All original category frequencies and denominators remain unchanged and
+refer strictly to the historical selection. Complementary frequencies, if
+reported, must be explicitly labeled as supplementary and must state their
+units (publication, observation, GitHub issue, or experiment). The five linked
+RQ1 examples are not used to infer category prevalence, the nine additional
+RQ2--RQ4 observations are not nine independent evaluations, and the seven
+additional publications are not seven independent replications. Uncertainty
+and unreported conditions remain distinct from negative findings.
+
+\paragraph{Source versions and evidence dependencies.}
+The hybrid quantum--classical fault taxonomy uses the September 2026 ACM TOSEM
+version of record, volume 35(9), Article 291, DOI 10.1145/3788677. Its related
+author version is \href{https://arxiv.org/abs/2502.08739v3}{arXiv:2502.08739v3},
+dated January 20, 2026; no complete textual comparison with that version is
+claimed. No additional independent full-text verification is claimed here.
+The SonarQiskit analysis uses the complete author version identified by its
+editorial DOI; no word-for-word comparison with the final publisher layout is
+asserted.
+Q-PAC extends \emph{Automatic Diagnosis of Quantum Software Bug-Fix Motifs}
+(Kher et al., SEKE 2023)~\citep{LC0070}, increasing three detectors to seven.
+That antecedent is distinct from the ASE 2021 differential-testing work
+\emph{QDiff}~\citep{LC0214}. The SEKE paper also calls its own framework
+\emph{Q-Diff}; the shared name does not identify the two publications.
+Detector counts are not defect counts. The contradictory combined $p$-value
+in the analyzability family of experiments is not used. The family of
+experiments and the earlier IQSOFT analyzability paper share the 4-BScNov
+cohort ($N=109$). SonarQiskit, the hybrid-system maintainability metrics paper,
+and the historically selected \emph{Implementing an environment for hybrid
+software evaluation} share a metrics/plugin lineage, not three independent
+replications. The mutation-testing paper's 143- and 144-mutant scenarios remain
+separate; neither denominator is selected for a pooled result.
+
+\paragraph{Technical coding register.}
+The accompanying reproducibility package retains the complete technical coding
+register (Table S23 in the archived supplement), including exact category
+identifiers, versions, and source locators. Its nine positive observations and
+the contextual SonarQiskit representation example remain distinct, with the
+interpretation limits summarized above. The register is available at
+\path{paper/supplement/complementary_bd/v1_1_2/evidence_register.tex}.

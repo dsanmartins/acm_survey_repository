@@ -1,0 +1,44 @@
+\section{Introduction}
+\label{sec:introduction}
+Quantum-software engineering must establish what can be trusted about software that specifies, constructs, transforms, and executes quantum computations. Functional behavior, reliability, maintainability, and compatibility concern an identified product in its context~\cite{Piattini2020Talavera,Serrano2022Components}. That context includes programs, circuit representations, compiler transformations, and simulators, as well as the interaction of classical control with quantum operations in hybrid systems~\cite{Dwivedi2024,LC0061}. The range of targets makes quality assessment a question about a particular artifact and property rather than overall trust in a computation.
+
+The difficulty is both obtaining evidence and determining what it supports. Structural predicates inspect represented relationships, static analyses reason from program information, formal methods establish conclusions under semantics, and testing judges observations against an oracle or relation~\cite{LC0034,LC0315,LC0020,LC0058}. Quantum measurement, state dependencies, noise, and transformations affect the information and premises available to these methods. Interpreting their contributions therefore requires connecting the assessment mechanism to the property and scope of its evidence.
+
+This interpretation changes how results are used. Gate Branch Coverage measures exercised controlled-gate branches, while its relationship with mutation scores remains future work~\cite{LC0125}; the defined measure and its fault-detection value are distinct questions. QASMInfer combines exact-distribution transformation comparison, sampled simulator testing, and a proof of inference operations~\cite{LC0110}. Here the distinction is among subjects and premises: the proof concerns its inference operations, while simulator testing supports a statistical judgment, including nonrejection with its limited scope. A survey must explain these relationships to connect representations and conditions to warranted quality conclusions.
+
+\subsection{State of the Art and Research Gap}
+\label{sec:research-gap}
+Existing reviews establish complementary levels of context for this problem. De Stefano et al. map topics, contributions, technologies, and communities in quantum-software engineering~\cite{LC0299}. Lifecycle- and NISQ-oriented reviews place assessment within development practices, tooling, quality assurance, and hardware constraints~\cite{Dwivedi2024,LC0061}. These perspectives situate individual assessments within the software-engineering activity they serve.
+
+Within assessment, testing surveys organize coverage, assertions, mutation, relational testing, and formal validation~\cite{LC0058,LC0252}. Andrews et al. connect specification to execution~\cite{LC0058}, while fuzzing reviews focus on generator validity and oracles~\cite{LC0060}. Dolcetti et al. distinguish semantic analysis from pattern-based linters and propose connections between them~\cite{Dolcetti2026Static}. Their complementary scopes explain mechanisms together with the assumptions needed to interpret them.
+
+Paltenghi and Pradel connect semantic representations, checkable properties, and automation across programs and platforms~\cite{PaltenghiPradel2024Survey}. Their discussion of oracles, assertions, semantic preservation, benchmarks, and methodological challenges already relates information, mechanisms, and guarantees. We build on these connections through source-specific assessment claims, including structural-model conditions.
+
+The evaluation side is developed by Radnejad et al., whose review of bug patterns, benchmarks, testing, and debugging examines reported evaluations and limitations and illustrates interactive inspection~\cite{LC0161}. These contributions inform our attention to how assessment evidence supports a conclusion and what further support it requires.
+
+Quality and measurement research clarifies what those assessments seek to establish. Serrano et al. frame component/platform requirements and a preliminary appraisal using ISO/IEC 25010:2011~\cite{Serrano2022Components}; Maci\`a and Oriol map 19 requirements from 16 publications to ISO/IEC 25010:2023~\cite{MaciaOriol2026Quality}. Measurement then raises a further question about operationalization: Hacaloglu et al. examine size across abstraction levels and purposes, with validation and industrial-use limitations~\cite{Hacaloglu2026Size}, while circuit-metric research investigates understandability through bounded correlation and exploratory analysis~\cite{CruzLemus2024QualityMetrics}. Attribute vocabularies, measure definitions, and empirical quality interpretations thus contribute distinct forms of support.
+
+Li et al. examine 59 empirical program-testing studies through ten questions on subjects, buggy variants, inputs, oracles, metrics, baselines, repetitions, backends, and tools~\cite{Li2026Methodological}. Their specification--oracle and study-design analysis excludes stack testing, static analysis, and formal verification without dynamic program testing. Table~\ref{tab:related-surveys} compares these complementary purposes and units.
+
+\input{presentation_tables/related_surveys}
+
+These accounts motivate a source-traceable comparison of the evidence behind particular assessment conclusions~\cite{PaltenghiPradel2024Survey,LC0161}. Our taxonomy organizes the findings for that comparison. Cross-RQ contrasts then distinguish QASMInfer's transformation, simulation, and inference-operation guarantees, Twist's conservative rejection and conditional guarantees, and structural-condition expressibility from implemented or evaluated checks~\cite{LC0034,LC0315,LC0110}. The resulting contribution is an explicit account of the support and open obligations of those claims, building on the connections already established in the literature.
+
+\FloatBarrier
+\subsection{Scope and Contributions}
+\label{sec:scope-contributions}
+Our contribution is a critical, source-traceable comparison of the evidence and limits of particular quantum-software quality claims. A taxonomy organizes 243 selected publications through five perspectives: problems, mechanisms, represented information, validation conditions, and model-level opportunities. Section~\ref{sec:methodology} states the research questions and selection procedure.
+
+The scope covers software products---programs, circuits, models, transformations, and supporting tools---and execution conditions affecting their properties or evidence. Physical-error control and process maturity are not independent objectives. Quality-model terminology contextualizes the evidence; the reporting schema interprets source-specific claims.
+
+\Needspace{4\baselineskip}
+The contributions follow that reasoning: the taxonomy organizes source evidence, the reporting schema connects it to particular assessment claims, and model-level candidates expose questions for implementation and evaluation. We make six contributions:
+\begin{enumerate}
+\item \textbf{Quality problems and their supporting evidence.} We organize affected artifacts, manifestations, and evidence provenance, distinguishing encountered problems, diagnostic indicators, and constructed faults.
+\item \textbf{Assessment methods in context.} We distinguish test generation, outcome oracles, analysis, and proof by their targets, information requirements, and the premises supporting their conclusions.
+\item \textbf{Representations and validation conditions.} We compare the information exposed by representations with the structural, semantic, consistency, and observational obligations reported in the literature, retaining incomplete classifications as such.
+\item \textbf{Model-level research opportunities.} We identify conditions grounded in the reviewed literature and proposed mutation or benchmark scenarios, separating source-explicit evidence from our interpretations and the evaluations still required.
+\item \textbf{A reporting schema for assessment claims.} We propose seven fields: target artifact and property, available representation, required information and observations, assessment mechanism, assumptions, supported verdict, and limits. Worked examples apply the fields to source-specific assessments.
+\item \textbf{Traceable analytical materials.} We provide classifications with source locators and scripts for reconstructing aggregate summaries, within the documented coverage and reproducibility boundaries.
+\end{enumerate}
+Section~\ref{sec:background} establishes the conceptual foundations. Sections~\ref{sec:methodology}--\ref{sec:results} present the method, taxonomy, and findings. Sections~\ref{sec:cross-rq-synthesis}--\ref{sec:conclusions} develop the synthesis, implications, limitations, and conclusions.

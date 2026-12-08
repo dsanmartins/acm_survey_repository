@@ -1,0 +1,16 @@
+% RC1 is prepared for author review; no submission has occurred.
+% Keep the installed class's geometry, headers, folios and type sizes.
+\makeatletter
+\patchcmd{\maketitle}{Manuscript submitted to ACM}%
+  {Manuscript prepared for ACM Computing Surveys}%
+  {}{\PackageError{QCC-RC1}{Expected draft-status text unavailable}%
+    {Revalidate the installed acmart version before building RC1.}}
+\makeatother
+\AtBeginDocument{%
+  \fancypagestyle{qccRC1standard}[standardpagestyle]{%
+    \fancyfoot[RO,LE]{\footnotesize Manuscript prepared for ACM Computing Surveys}%
+  }%
+  \fancypagestyle{qccRC1first}[firstpagestyle]{%
+    \fancyfoot[RE,LO]{\footnotesize Manuscript prepared for ACM Computing Surveys}%
+  }%
+}

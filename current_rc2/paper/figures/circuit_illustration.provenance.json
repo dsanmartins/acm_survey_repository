@@ -1,0 +1,203 @@
+{
+  "A_C_same_computational_basis_probabilities": true,
+  "all_pairs_nonequivalent_up_to_global_phase": true,
+  "annotations": {
+    "A": {
+      "probabilities": "$P_A(00)=P_A(11)=1/2$",
+      "state": "$|\\psi_A\\rangle=(|00\\rangle+|11\\rangle)/\\sqrt{2}$"
+    },
+    "B": {
+      "probabilities": "$P_B(00)=P_B(01)=1/2$",
+      "state": "$|\\psi_B\\rangle=(|00\\rangle+|01\\rangle)/\\sqrt{2}$"
+    },
+    "C": {
+      "probabilities": "$P_C(00)=P_C(11)=1/2$",
+      "state": "$|\\psi_C\\rangle=(|00\\rangle-|11\\rangle)/\\sqrt{2}$"
+    }
+  },
+  "basis": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "circuits": {
+    "A": {
+      "amplitudes": [
+        [
+          0.7071067811865475,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.7071067811865475,
+          0.0
+        ]
+      ],
+      "probabilities": {
+        "00": 0.4999999999999999,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.4999999999999999
+      }
+    },
+    "B": {
+      "amplitudes": [
+        [
+          0.7071067811865475,
+          0.0
+        ],
+        [
+          0.7071067811865475,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "probabilities": {
+        "00": 0.4999999999999999,
+        "01": 0.4999999999999999,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    "C": {
+      "amplitudes": [
+        [
+          0.7071067811865475,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -0.7071067811865475,
+          0.0
+        ]
+      ],
+      "probabilities": {
+        "00": 0.4999999999999999,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.4999999999999999
+      }
+    }
+  },
+  "epistemic_status": "REVIEWER_CONSTRUCTED_ILLUSTRATION",
+  "generator_sha256": "a3d72a8c58621aae2a3325a5527415483fd04cc921bda0734c7f36979aea8315",
+  "initial_state": "|00>",
+  "ordering": "Basis index q0 + 2*q1; ket strings |q1 q0>",
+  "output_sha256": {
+    "circuit_illustration.pdf": "f17d223e53313a6834e4ddf60a476b2cc5fb83eb4b4437cce990dc099dbe376c",
+    "circuit_illustration.png": "026e3ae1443c2acd6824efd86e8862b87d6d22481817264626ddd5e3180342ed",
+    "circuit_illustration.svg": "fd2bec36c6161541b9a9e00a79abce56f32b21f20e304c6fc87940f48d929211"
+  },
+  "pairwise_fidelity": {
+    "A_B": 0.25,
+    "A_C": 0.0,
+    "B_C": 0.25
+  },
+  "primary_study_evidence": false,
+  "status": "PASS",
+  "tolerance": 1e-12,
+  "versions": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.5.4",
+    "qiskit": "2.2.3"
+  },
+  "visualization_parameters": {
+    "background": "white",
+    "column_start": 0.85,
+    "column_step": 0.9,
+    "control_radius": 0.055,
+    "dpi": 240,
+    "font_family": "DejaVu Sans",
+    "font_size": 12,
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ],
+    "gate_fill": "#edf3f6",
+    "gate_height": 0.44,
+    "gate_linewidth": 1.3,
+    "gate_width": 0.48,
+    "height": 3.5,
+    "ink": "#17324d",
+    "label_position": [
+      0.0,
+      1.03
+    ],
+    "label_size": 14,
+    "margins": {
+      "bottom": 0.4,
+      "left": 0.04,
+      "right": 0.99,
+      "top": 0.91,
+      "wspace": 0.16
+    },
+    "ordering_label": "Input: $|00\\rangle$; basis strings: $|q_1q_0\\rangle$; unlisted outcomes have probability zero.",
+    "ordering_position": [
+      0.5,
+      0.025
+    ],
+    "panel_labels": [
+      "A",
+      "B",
+      "C"
+    ],
+    "probability_position": [
+      0.5,
+      -0.3
+    ],
+    "probability_size": 11,
+    "qubit_label_x": 0.1,
+    "row_positions": [
+      1.0,
+      0.0
+    ],
+    "state_position": [
+      0.5,
+      -0.06
+    ],
+    "state_size": 12,
+    "summary_label": "$P_A=P_C,\\qquad \\langle\\psi_A|\\psi_C\\rangle=0$",
+    "summary_position": [
+      0.5,
+      0.13
+    ],
+    "summary_size": 11,
+    "svg_hashsalt": "qcc-reviewer-circuits",
+    "target_radius": 0.12,
+    "width": 9.0,
+    "wire_end": 3.0,
+    "wire_start": 0.35,
+    "wire_width": 1.4,
+    "x_limits": [
+      -0.1,
+      3.3
+    ],
+    "y_limits": [
+      -0.4,
+      1.5
+    ]
+  }
+}

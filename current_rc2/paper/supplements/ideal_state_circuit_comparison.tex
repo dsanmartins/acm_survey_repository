@@ -1,0 +1,38 @@
+\paragraph{Ideal-state circuit comparison.}
+Figure~\ref{fig:reviewer-circuits-supp} provides an independently reproducible ideal-state illustration of the distinction between structure, state, and observation. It is constructed for this review and is not primary-study evidence, an extraction item, or a corpus benchmark. Figure annotations report the ideal states and nonzero computational-basis probabilities from input $|00\rangle$. Qiskit indexes amplitudes by $q_0+2q_1$ and writes kets as $|q_1q_0\rangle$; wire $q_0$ appears above $q_1$. Reversing the controlled gate in B leaves its control $q_1$ at zero, whereas adding $Z(0)$ in C changes A's relative phase.
+
+A and C are orthogonal despite their identical probabilities in this basis. All three pairs are nonequivalent even up to global phase; their pairwise state fidelities are $F(A,B)=F(B,C)=1/4$ and $F(A,C)=0$. This illustrates the measurement-basis limitation motivating phase-sensitive tests. In a different empirical setting, Oldfield et al. use reduced specifications and projective measurements in mixed Hadamard bases to assess faults, including phase changes missed by computational-basis sampling~\cite{LC0116}. The Python source verifies these statements using \texttt{Statevector}, without shot sampling. Thus gate and operand validity alone does not establish the intended state, and equality of computational-basis distributions for this input does not establish state equivalence. These are input-specific ideal-state conclusions, not tests of arbitrary-input circuit equivalence, hardware behavior, or detection effectiveness. The illustration changes no extraction record, taxonomy frequency, selected publication, or pairing decision.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.88\linewidth]{figures/circuit_illustration.pdf}
+\caption{Ideal two-qubit circuits with input $|00\rangle$. Circuit A prepares $(|00\rangle+|11\rangle)/\sqrt{2}$; reversing the controlled gate in B gives $(|00\rangle+|01\rangle)/\sqrt{2}$, while the added $Z$ gate in C produces $(|00\rangle-|11\rangle)/\sqrt{2}$. A and C have the same computational-basis outcome probabilities but orthogonal output states. State labels use the $|q_1q_0\rangle$ order; omitted outcomes have probability zero.}
+\label{fig:reviewer-circuits-supp}
+\end{figure}
+
+\paragraph{Explicit ideal-state derivation.}
+All circuits start in $|q_1q_0\rangle=|00\rangle$. Applying $H$ to $q_0$ gives $(|00\rangle+|01\rangle)/\sqrt{2}$. In A, CNOT with control $q_0$ and target $q_1$ maps $|01\rangle$ to $|11\rangle$. In B, the reversed CNOT has control $q_1=0$ in both components and leaves them unchanged. In C, $Z$ on $q_0$ after A's CNOT changes the sign of the $|11\rangle$ component. Hence
+\[
+|\psi_A\rangle=\frac{|00\rangle+|11\rangle}{\sqrt{2}},\qquad
+|\psi_B\rangle=\frac{|00\rangle+|01\rangle}{\sqrt{2}},\qquad
+|\psi_C\rangle=\frac{|00\rangle-|11\rangle}{\sqrt{2}}.
+\]
+Computational-basis probabilities are squared amplitude magnitudes, so
+\[
+P_A(00)=P_A(11)=\frac12,\qquad
+P_B(00)=P_B(01)=\frac12,\qquad
+P_C(00)=P_C(11)=\frac12,
+\]
+with all other outcomes having probability zero. Thus $P_A=P_C$. Orthogonality of the basis kets gives
+\[
+\langle\psi_A|\psi_B\rangle=\frac12,\qquad
+\langle\psi_B|\psi_C\rangle=\frac12,\qquad
+\langle\psi_A|\psi_C\rangle=\frac{1-1}{2}=0.
+\]
+For these normalized pure states, $F(X,Y)=|\langle\psi_X|\psi_Y\rangle|^2$, yielding
+\[
+F(A,B)=F(B,C)=\frac14,\qquad F(A,C)=0.
+\]
+Two pure states represent the same physical state up to global phase only when one is a unit-modulus scalar multiple of the other, equivalently when their fidelity is one. None of these pairs satisfies that condition; C changes A's relative phase, not merely a global phase. The editable Python generator constructs the same gates, checks the amplitudes and probabilities with \texttt{Statevector.from\_instruction}, evaluates \texttt{state\_fidelity}, and rejects global-phase equivalence for each pair with \texttt{Statevector.equiv}, using tolerance $10^{-12}$. The compact main-article illustration uses those same circuit objects and verification routine, while Figure~\ref{fig:reviewer-circuits-supp} retains the detailed state and probability annotations.
+
+

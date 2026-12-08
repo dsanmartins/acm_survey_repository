@@ -1,0 +1,90 @@
+{
+  "audit_records": 76,
+  "controls": {
+    "additional": [
+      "CP011",
+      "CP015",
+      "CP026",
+      "CP029"
+    ],
+    "after_S4": 18,
+    "inventory": 33,
+    "primary_recovered": 14,
+    "unrecovered": 15
+  },
+  "decision_sources": {
+    "CODEX1_AUDIT_AGREEMENT": 33,
+    "CODEX1_NOT_AUDITED": 267,
+    "RECONCILED": 43
+  },
+  "definitive_audited": 40,
+  "definitive_disagreements": 7,
+  "extended_records": 343,
+  "final_ta": {
+    "EXCLUDE": 87,
+    "INCLUDE": 255,
+    "UNCERTAIN": 1
+  },
+  "ft_pilot": {
+    "agreement_count": 11,
+    "confusion_rows_codex_columns_researcher": [
+      [
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "kappa": 0.7966101694915254,
+    "kappa_fraction": "47/59",
+    "labels": [
+      "INCLUDE",
+      "EXCLUDE",
+      "UNCERTAIN"
+    ],
+    "n": 12
+  },
+  "next_stage_records": 256,
+  "original_ta": {
+    "EXCLUDE": 60,
+    "INCLUDE": 247,
+    "UNCERTAIN": 36
+  },
+  "primary_duplicate_occurrences": 188,
+  "primary_records": 320,
+  "raw_exact_definitive_agreements": 33,
+  "raw_export_counts": {
+    "scopus_s1": 206,
+    "scopus_s2": 91,
+    "scopus_s3": 50,
+    "scopus_s4": 25,
+    "wos_s1": 83,
+    "wos_s2": 57,
+    "wos_s3": 21,
+    "wos_s4": 16
+  },
+  "reconciliation_outcomes": {
+    "EXCLUDE": 33,
+    "INCLUDE": 9,
+    "UNCERTAIN": 1
+  },
+  "reconciliation_types": {
+    "DEFINITIVE_DISAGREEMENT": 7,
+    "ORIGINAL_UNCERTAIN": 36
+  },
+  "s4_additions": 23,
+  "s4_cross_database_duplicates": 15,
+  "s4_primary_overlap": 3,
+  "s4_unique": 26,
+  "sole_uncertain": "LC0282",
+  "status": "PASS"
+}

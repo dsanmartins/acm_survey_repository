@@ -1,0 +1,14 @@
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}@{}}
+\caption{Illustrative repository reports from the complementary fault taxonomy: four classified examples and one without a confirmed family assignment; historical counts unchanged.}\label{tab:bd-rq1-cases}\\
+\toprule
+Architectural category & Repository evidence and reported manifestation & Complementary phenomenon family & TOSEM localizer\\
+\midrule\endfirsthead
+\multicolumn{4}{l}{\emph{Table continued}}\\\toprule
+Architectural category & Repository evidence and reported manifestation & Complementary phenomenon family & TOSEM localizer\\\midrule\endhead
+Parametrisation & \href{https://github.com/PennyLaneAI/pennylane/issues/900}{PennyLaneAI/pennylane\#900}: Non-differentiable tensor argument produces a reported execution error on a plugin device. & \textbf{Classified as:} Program, state, or dependency consistency problem. & pp.~17--18, Table~4\\
+Optimisation & \href{https://github.com/tensorflow/quantum/issues/321}{tensorflow/quantum\#321}: Incompatible parameters or tensor shapes in TensorFlow/Cirq use; no confirmed internal TFQ defect. & \textbf{Classified as:} Program, state, or dependency consistency problem. & p.~19, Table~7\\
+Quantum circuit & \href{https://github.com/tensorflow/quantum/issues/176}{tensorflow/quantum\#176}: Missing initial Hadamard preparation and a different circuit passed to Sample; construction/input error, not a confirmed internal TFQ defect. & \textbf{Classified as:} Structural, design, representation, or integration adequacy problem. & pp.~19--20, Table~8\\
+Measurement & \href{https://github.com/tensorflow/quantum/issues/235}{tensorflow/quantum\#235}: Reported simulator discrepancy increases with circuit size; possible qsim mismatch does not establish an underlying stability mechanism. & \textbf{Unresolved: no confirmed family assignment.} Insufficient evidence for an underlying numerical stability mechanism. & p.~20, Table~9\\
+GPU & \href{https://github.com/Qiskit/qiskit-aer/issues/1647}{Qiskit/qiskit-aer\#1647}: Fused unitary exceeds the allocated GPU matrix buffer and causes a segfault; software integration/sizing scope. & \textbf{Classified as:} Structural, design, representation, or integration adequacy problem. & pp.~20--21, Table~10\\
+\bottomrule
+\end{longtable}

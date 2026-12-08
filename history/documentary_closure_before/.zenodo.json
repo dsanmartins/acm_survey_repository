@@ -1,0 +1,24 @@
+{
+  "title": "From Evidence to Supported Claims: A Survey of Quantum Software Quality Assessment — Reproducibility Repository",
+  "upload_type": "dataset",
+  "description": "Local RC2 preparation, not a published deposit. Historical v2.0.0 DOI 10.5281/zenodo.24349998 and concept DOI 10.5281/zenodo.24168010 identify earlier public artifacts. Component licenses and existing metadata-source contractual reservations remain documented. No new DOI or release date is asserted.",
+  "version": "RC2-preparation",
+  "creators": [
+    {
+      "name": "San Martín, Daniel",
+      "orcid": "0000-0001-5274-0148",
+      "affiliation": "Universidad Católica del Norte, Chile"
+    },
+    {
+      "name": "Leger, Paul",
+      "orcid": "0000-0003-0969-5139",
+      "affiliation": "Universidad Católica del Norte, Chile"
+    },
+    {
+      "name": "Vieira de Camargo, Valter",
+      "orcid": "0000-0002-6439-4649",
+      "affiliation": "Universidade Federal de São Carlos, Brazil"
+    }
+  ],
+  "license": "cc-by-4.0"
+}
