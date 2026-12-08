@@ -2,13 +2,13 @@
 
 **Author-approved repository version: 2.1.0. Planned GitHub tag: v2.1.0.**
 
-**BLOCKED_FOR_PUBLICATION:** the four CSV sharing conditions are still unverified. Do not push this public distribution, create/publish its tag/release, or publish its Zenodo version until the authors document the applicable sharing basis and any permission actually required. Approval of the version number does not supply third-party permission. Local technical review/reproduction can proceed.
+**Metadata redistribution: CLOSED ON THE BASIS OF THE RESPONSIBLE RESEARCHER'S DECLARATION (2026-12-07).** All four active CSV entries are CONFIRMED and their underlying scientific bytes remain unchanged. This records author-confirmed redistribution under applicable sharing conditions, not an independent audit of provider contracts. Before any release, the authors must review repository integrity and historical commit/tag continuity, the current manifest, test results, the exact archive, and Zenodo ownership/routing.
 
-**All mutation steps below are for the authors after the publication gate is resolved. None has been executed by this preparation.** Only the contents of `02_REPRODUCIBILITY_REPOSITORY/` belong in the public repository. The outer LaTeX submission component, approved PDFs and validation dossier are not the public repository archive.
+**All Git and publication actions below remain for the authors.** Use only the contents of the extracted repository root (`01_REPOSITORIO/`) as the public repository tree. Preserve an existing `.git/` directory in the author-controlled checkout; this ZIP is a file snapshot and cannot restore historical commits or tags. The separate LaTeX delivery, approved PDFs and validation dossier are not part of this repository archive.
 
 ## 1. Establish the effective base and author decisions
 
-Repository: `dsanmartins/acm_survey_repository`. A read-only API observation on **2026-12-06** found default branch **main**, commit **6b6c5c26713991d965ff81fc72a07ef29a1b8a88**; published `v2.0.0` was also observed. This dated observation matches the audit reference but is **not a guarantee of future HEAD**. See `docs/REMOTE_BASE_OBSERVATION_2026-12-06.json`.
+Repository: `dsanmartins/acm_survey_repository`. An earlier read-only API observation (2026-12-06) recorded `main` at `6b6c5c26713991d965ff81fc72a07ef29a1b8a88`; see `docs/REMOTE_BASE_OBSERVATION_2026-12-06.json`. A subsequent read-only inspection on **2026-12-08** observed `main` at **599593b4c244e6a549d5d718c1f8a135719b9240**, with a root commit (no parents), no releases returned, and important root files absent. These remote observations must be reconfirmed and Git history continuity investigated before tagging. The attached ZIP does not contain `.git` and cannot restore a missing historical repository lineage.
 
 In a new author-controlled clone, or a clean existing checkout after safeguarding unrelated work, re-read the remote default branch and latest commit immediately before incorporating changes. For example, the authors may run `git remote show origin`, `git ls-remote --symref origin HEAD`, `git fetch origin`, `git status --short` and `git log -1 origin/main`. If the base moved, review intervening changes; do not reset to the old observation, overwrite another author's work or force-push. Use the verified current default branch and the repository's review/merge workflow.
 
@@ -19,13 +19,17 @@ Before release, record author decisions for:
 | Repository version | **2.1.0, author-approved** | Keep this exact version in current metadata; no new scientific manuscript version |
 | Planned Git tag | **v2.1.0, author-approved; not created** | Confirm availability locally/remotely and create only manually after the publication gate is closed |
 | Exact source commit | Unassigned | Final reviewed/merged commit containing the public tree; do not assume the preparation SHA remains HEAD |
-| Four CSV terms | RIGHTS_REVIEW_REQUIRED | Document actual applicable institutional retrieval/sharing terms or appropriate confirmation; obtain permission only if those terms require it |
+| Four CSV terms | **CONFIRMED (responsible-researcher declaration, 2026-12-07)** | Maintain the declaration and preserve all CSV data bytes; do not imply independent provider-contract verification |
 | Zenodo ownership/routing | Not established by a GitHub read | Authorized account and exactly one archival route in the existing concept lineage |
 | New version DOI / record ID | Unassigned | Obtain from Zenodo, never generate or recycle a historical identifier |
 | Publication date | Unassigned | Record the actual date when publication occurs; do not invent it now |
 | Title/authors/ORCIDs | Approved RC2 values | Preserve and compare all displayed fields; no new scientific/authorship decision inferred |
 
 The final public version string must agree in `CITATION.cff`, `.zenodo.json`, README and CHANGELOG. The approved mapping is repository version `2.1.0` to planned GitHub tag `v2.1.0`. Do not replace it with a historical tag or another number without a new author decision. Journal DOI, volume, issue and acceptance metadata remain outside this repository preparation.
+
+### Historical Git continuity safeguard
+
+A ZIP with source files does not include the Git object database. The remote `main` inspected on 2026-12-08 appeared to be a new root commit, with no reachable parent and no GitHub releases returned; the earlier `v2.0.0` lineage therefore could not be confirmed from that remote snapshot. Before the new version is tagged, compare `git log --all --oneline --decorate`, `git reflog --all` and `git ls-remote --tags origin` in the author's original local clone and verify the original release archives. If the original history is present locally but not reachable remotely, agree on a non-destructive history recovery procedure with collaborators. Copying the ZIP files into a checkout does not restore commits, and `git push --force` must not be used as an automatic remedy.
 
 ## 2. Incorporate the public tree and inspect the diff
 
@@ -35,7 +39,7 @@ Review `git status --short`, `git diff --stat`, `git diff --name-status` and the
 
 The two XLSX companions are absent from this distribution. If a current remote checkout still tracks them, authors must review their previously approved exclusion, confirm that the complete CSV counterparts remain, and remove only those obsolete companions explicitly. Do not delete scientific CSVs, historical records, manifests or unrelated upstream files to make a tree comparison pass. Keep the immutable historical schedules under `history/`.
 
-Inspect all metadata and the four unchanged CSV rights rows. `LICENSE` and legal notices remain unchanged; a new delivery inventory is not a rights grant. Selectively stage only reviewed paths when the authors are ready; review `git diff --cached` before committing. This document is not an instruction for an automated agent to stage anything.
+Inspect the current metadata and four author-confirmed CSV rights entries. `LICENSE` and legal notices remain unchanged; a new delivery inventory is not a rights grant. Selectively stage only reviewed paths when the authors are ready; review `git diff --cached` before committing. This document is not an instruction for an automated agent to stage anything.
 
 ## 3. Reproduce and preserve the approved source contract
 
@@ -60,7 +64,7 @@ In the separate delivery source component, `make all` must still yield **35/53 p
 
 ## 4. Finalize metadata and the active inventory before sealing
 
-The authors have approved `2.1.0` and planned tag `v2.1.0`; these values are already set consistently in the active current metadata and release documentation. No new number selection is needed. Leave historical files under `history/` untouched. Confirm the complete approved title and three creators/ORCIDs match the current manuscript. Keep component license exceptions and the four CSV reservations visible until their documentary basis is established.
+The authors have approved `2.1.0` and planned tag `v2.1.0`; these values are consistently set in the active current metadata and release documentation. The bibliographic metadata-rights reservation is documented as closed by author declaration. No new number selection is needed. Leave historical files under `history/` untouched. Confirm the complete approved title and three creators/ORCIDs match the current manuscript. Keep component license exceptions and the four CSV reservations visible until their documentary basis is established.
 
 For the preferred **manual Zenodo route**, first verify the authenticated account can create a new version in the existing concept lineage and that the same GitHub release will not also be archived automatically. If Zenodo provides an actual reserved DOI in the new-version draft, authors may record that genuine identifier before freezing the repository archive, clearly distinguishing reservation from publication. Do not type a guessed DOI, journal identifier or future publication date. Do not assume a local `.zenodo.json` file has configured an account, upload, ownership or integration.
 
@@ -95,7 +99,7 @@ Run `make verify` again after this refresh. Do **not** update `data/provenance/`
 
 Review staged content, test results and rights/version decisions. Authors then create the commit and push the review branch or complete their normal review/merge process. Record the **final merged source commit** after any squash/rebase; a reviewed branch SHA is not necessarily the final default-branch SHA.
 
-Authors may create an annotated tag at that exact approved commit and push that distinct tag. Check for an existing name first and never move/reuse `v2.0.0`. The following remains an author-run template after the publication gate is closed: set `QCC_RELEASE_VERSION=2.1.0` and `QCC_RELEASE_TAG=v2.1.0`; set `QCC_RELEASE_COMMIT` to the actual final reviewed/merged commit, which is not assigned here.
+Authors may create an annotated tag at that exact approved commit and push that distinct tag. Check for an existing name first and never move/reuse `v2.0.0`. The following remains an author-run template after the documentary checks and history review are complete: set `QCC_RELEASE_VERSION=2.1.0` and `QCC_RELEASE_TAG=v2.1.0`; set `QCC_RELEASE_COMMIT` to the actual final reviewed/merged commit, which is not assigned here.
 
 ```sh
 git tag -a "$QCC_RELEASE_TAG" "$QCC_RELEASE_COMMIT" -m "$QCC_RELEASE_VERSION"

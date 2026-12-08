@@ -1,0 +1,2 @@
+# Optional Figure 1 vector derivative; not required for LaTeX compilation.
+PyMuPDF==2.1
